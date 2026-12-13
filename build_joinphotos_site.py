@@ -1428,25 +1428,48 @@ def build_legal_pages(en):
             },
         ],
     }
-    about_body = f"""      <h1>About Us | {en["brand_name"]}</h1>
+    about_body = f"""      <h1>About {en["brand_name"]} Darkroom Studio &amp; Creator</h1>
       <p><em>Last updated: {LAST_UPDATED}</em></p>
-      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) is built and maintained by <strong>Akshay Pimple</strong>, an independent software developer creating fast, privacy-first browser tools. Too many online photo combiners force users to upload personal family photos, ID cards, or signatures onto external servers, wait through slow queues, or sign up for paid accounts just to remove watermarks. Join2Photos solves that gap with zero-dependency HTML5 Canvas tools that execute completely inside your browser.</p>
+      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) was created by independent web developer <strong>Akshay Pimple</strong> so families, exam candidates, and sellers can stitch two photos cleanly in seconds without shipping private ID documents, wedding frames, or Before/After shots across unknown third-party servers.</p>
 
-      <h2>1. Client-Side Engineering &amp; Verification Methodology</h2>
-      <p>Every workflow inside <code>canvas-engine.js</code> is deterministic, verifiable in browser DevTools, and covered by automated unit checks:</p>
-      <ul>
-        <li><strong>Proportional Seam Alignment:</strong> <code>computeLayout()</code> scales two photos cleanly to matched heights or widths without distorting faces, while offering equal-tile cover cropping and native pixel rendering.</li>
-        <li><strong>Offline PDF 1.4 Generation:</strong> Our pure JavaScript PDF builder writes ISO 216 A4, US Letter, and exact 85.6 x 54 mm CR80 ID-card dimensions directly in memory with zero third-party libraries.</li>
-        <li><strong>Exam Paper Cleaning &amp; Exact KB Compression:</strong> Luminance paper whitening and binary-search JPEG encoding keep combined photos and signatures strictly under portal byte caps (such as 20 KB or 50 KB).</li>
-      </ul>
+      <div class="studio-metrics-bar">
+        <div class="studio-metric">
+          <strong>Local Canvas Memory</strong>
+          <span>Zero server queues, zero cloud retention, zero account sign-ups</span>
+        </div>
+        <div class="studio-metric">
+          <strong>4 Specialized Tools</strong>
+          <span>Photo Joiner, 2-to-PDF, Before/After Frame, Exam Photo+Sign</span>
+        </div>
+        <div class="studio-metric">
+          <strong>Worldwide SLA</strong>
+          <span>Remote developer support within 24 to 48 hours</span>
+        </div>
+      </div>
 
-      <h2>2. Zero Uploads &amp; Advertising Disclosure</h2>
-      <p>Your images never leave your device RAM. The site is free to use without registration and may display clearly labeled Google AdSense ads to support hosting and maintenance. Bug reports and format requests are reviewed promptly.</p>
+      <h2>How the 3-Stage Compositor Pipeline Works</h2>
+      <div class="pipeline-steps">
+        <div class="pipeline-step">
+          <span class="pipeline-tag">Stage 01</span>
+          <h3>Proportional Seam Matching</h3>
+          <p><code>computeLayout()</code> scales two photos to matched heights, matched widths, equal-tile 1:1 covers, or native pixel resolution so portraits and front/back cards align cleanly without face stretching.</p>
+        </div>
+        <div class="pipeline-step">
+          <span class="pipeline-tag">Stage 02</span>
+          <h3>Paper Whitening &amp; Framing</h3>
+          <p>Notebook shadow suppression turns dingy cream or gray signature scans crisp white before exporting exam sheets, rounded collage frames, or split Before/After comparisons.</p>
+        </div>
+        <div class="pipeline-step">
+          <span class="pipeline-tag">Stage 03</span>
+          <h3>PDF 1.4 &amp; Exact KB Writer</h3>
+          <p>Our pure JavaScript PDF generator lays out A4, US Letter, and actual 85.6 x 54 mm CR80 ID cards while binary-search JPG encoding keeps files safely beneath strict 20 KB or 50 KB portal caps.</p>
+        </div>
+      </div>
 
-      <h2>3. Worldwide Remote Support</h2>
-      <p>We provide worldwide remote support via <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> or our <a href="/contact/">Contact Us</a> page with a 24 to 48 hour response SLA. Connect with Akshay Pimple on <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, or <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>"""
+      <h2>Why No-Watermark Independence Matters</h2>
+      <p>Every utility runs free of charge with zero overlays or subscription locks. Hosting, maintenance, and 72-language coverage are sustained through clearly labeled Google AdSense placements. Reach Akshay Pimple via <a href="/contact/">Contact Us</a>, email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>, or connect on <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, and <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>"""
     sanity_check_text(about_body, "about", is_html=True)
-    write_file("about/index.html", legal_shell("about", "", "About Us", f'About Us | {en["brand_name"]}', "Meet Akshay Pimple and review Join2Photos client-side HTML5 Canvas image combining and privacy standards.", about_schema, about_body))
+    write_file("about/index.html", legal_shell("about", "", "About Us", f'About {en["brand_name"]} | Canvas Photo Combiner & Studio Specs', "Meet Akshay Pimple and explore the 3-stage browser HTML5 Canvas pipeline powering Join2Photos.", about_schema, about_body))
 
     contact_schema = {
         "@context": "https://schema.org",
@@ -1460,7 +1483,7 @@ def build_legal_pages(en):
                 "isPartOf": {"@id": f"{BASE}/#website"},
                 "datePublished": LAST_UPDATED_ISO,
                 "dateModified": LAST_UPDATED_ISO,
-                "description": f"Contact Akshay Pimple at {CONTACT_EMAIL} for Worldwide remote support (24 to 48 hour SLA) on Join2Photos.",
+                "description": f"Reach Akshay Pimple at {CONTACT_EMAIL} for Join2Photos support, PDF card templates, or collage bug reports.",
             },
             {
                 "@type": "BreadcrumbList",
@@ -1472,38 +1495,54 @@ def build_legal_pages(en):
             },
         ],
     }
-    contact_body = f"""      <h1>Contact Us &amp; Bug Reports</h1>
+    contact_body = f"""      <h1>Studio Support &amp; Collage Feedback</h1>
       <p><em>Last updated: {LAST_UPDATED}</em></p>
-      <p>Found a browser quirk, exam dimension request, or translation improvement? Email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> directly or prepare your message below. We provide Worldwide remote support with a 24 to 48 hour response SLA. Please never attach private ID scans or sensitive personal documents to support messages.</p>
+      <p>Need a new collage ratio, exam signature size preset, or browser fix? Use the quick troubleshooting tips on the left or compose a direct message on the right.</p>
 
-      <form id="contact-form">
-        <div class="field">
-          <label for="cf-name">Your Name</label>
-          <input id="cf-name" type="text" required placeholder="Enter your name">
+      <div class="studio-split-flip">
+        <aside class="studio-panel" aria-label="Quick collage help and email details">
+          <h2>Quick Studio Notes</h2>
+          <p><strong>1. Uneven Seam Sizes?</strong> Toggle <em>Auto-Match Seam</em> or switch between Side-by-Side, Top-Bottom, and Cover Crop.</p>
+          <p><strong>2. ID Card PDF Print Size?</strong> Pick <code>85.6 x 54 mm (ID Card)</code> inside <a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a> for actual wallet-scale cards.</p>
+          <p><strong>3. Privacy Rule:</strong> Never attach sensitive Aadhaar, driver licenses, or passports to emails.</p>
+          <hr style="border:none;border-top:1px solid var(--border);margin:14px 0">
+          <p style="margin-bottom:6px"><strong>Direct Desk:</strong> <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><br><strong>Worldwide Support:</strong> 24 to 48 hour response SLA</p>
+          <p style="margin-bottom:0"><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a></p>
+        </aside>
+
+        <div class="studio-panel">
+          <h2>Draft Support Email Locally</h2>
+          <form id="contact-form">
+            <div class="field">
+              <label for="cf-name">Your Name</label>
+              <input id="cf-name" type="text" required placeholder="Enter your name">
+            </div>
+            <div class="field">
+              <label for="cf-email">Reply Email</label>
+              <input id="cf-email" type="email" required placeholder="you@example.com">
+            </div>
+            <div class="field field--full">
+              <label for="cf-topic">Category</label>
+              <select id="cf-topic">
+                <option value="Photo Joiner Seam or Layout Quirk">Photo Joiner Seam or Layout Quirk</option>
+                <option value="2 Photos to PDF / ID Card Sizing">2 Photos to PDF / ID Card Sizing</option>
+                <option value="Before & After Frame Issue">Before &amp; After Frame Issue</option>
+                <option value="Photo & Signature Exam Preset">Photo &amp; Signature Exam Preset</option>
+                <option value="72-Language Translation Fix">72-Language Translation Fix</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="cf-msg">Message Details</label>
+              <textarea id="cf-msg" required placeholder="Share your device, browser, layout mode, and feedback..."></textarea>
+            </div>
+            <div class="field--full" style="display:flex;flex-wrap:wrap;gap:10px">
+              <button type="submit" class="btn-primary">Open Email Draft</button>
+              <button id="btn-copy-email" type="button" class="btn-secondary" data-copy-email="{CONTACT_EMAIL}">Copy Support Email</button>
+            </div>
+            <div id="cf-status" hidden role="status"></div>
+          </form>
         </div>
-        <div class="field">
-          <label for="cf-email">Your Email</label>
-          <input id="cf-email" type="email" required placeholder="you@example.com">
-        </div>
-        <div class="field field--full">
-          <label for="cf-topic">Topic</label>
-          <select id="cf-topic">
-            <option value="Photo Joiner Bug or Browser Issue">Photo Joiner Bug or Browser Issue</option>
-            <option value="PDF or Exam Preset Request">PDF or Exam Preset Request</option>
-            <option value="72-Language Translation Feedback">72-Language Translation Feedback</option>
-            <option value="General Inquiry">General Inquiry</option>
-          </select>
-        </div>
-        <div class="field field--full">
-          <label for="cf-msg">Message</label>
-          <textarea id="cf-msg" required placeholder="Describe your browser, device, or feature feedback..."></textarea>
-        </div>
-        <div class="field--full" style="display:flex;flex-wrap:wrap;gap:10px">
-          <button type="submit" class="btn-primary">Prepare Email Locally</button>
-          <button id="btn-copy-email" type="button" class="btn-secondary" data-copy-email="{CONTACT_EMAIL}">Copy Support Email</button>
-        </div>
-        <div id="cf-status" hidden role="status"></div>
-      </form>
+      </div>
       <script>
       (function(){{
         var f=document.getElementById("contact-form"), s=document.getElementById("cf-status");
@@ -1516,27 +1555,12 @@ def build_legal_pages(en):
           var ms=(document.getElementById("cf-msg")||{{}}).value||"";
           var mail="mailto:{CONTACT_EMAIL}?subject="+encodeURIComponent("[Join2Photos] "+tp)+"&body="+encodeURIComponent("Name: "+n+"\\nReply-To: "+em+"\\n\\n"+ms);
           s.hidden=false;
-          s.innerHTML='Prepared locally with zero server upload. <a href="'+mail+'">Open in your email app</a> or send to {CONTACT_EMAIL}.';
+          s.innerHTML='Prepared locally inside your browser. <a href="'+mail+'">Open in Email Client</a> or send to {CONTACT_EMAIL}.';
         }});
       }})();
-      </script>
-
-      <div class="trust-strip" style="margin-top:20px">
-        <div class="trust-item">
-          <strong>Direct Support Email</strong>
-          <p><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></p>
-        </div>
-        <div class="trust-item">
-          <strong>Worldwide Support SLA</strong>
-          <p>Remote worldwide response within 24 to 48 hours</p>
-        </div>
-        <div class="trust-item">
-          <strong>Maintainer</strong>
-          <p><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a></p>
-        </div>
-      </div>"""
+      </script>"""
     sanity_check_text(contact_body, "contact", is_html=True)
-    write_file("contact/index.html", legal_shell("contact", "contact", "Contact Us", f'Contact Us | {en["brand_name"]}', f"Contact Akshay Pimple at {CONTACT_EMAIL} for 24-48h Worldwide remote support.", contact_schema, contact_body))
+    write_file("contact/index.html", legal_shell("contact", "contact", "Contact Us", f'Contact Us | {en["brand_name"]}', f"Reach Akshay Pimple at {CONTACT_EMAIL} for Join2Photos support and 24-48h Worldwide replies.", contact_schema, contact_body))
 
     priv_schema = {
         "@context": "https://schema.org",
@@ -1550,7 +1574,7 @@ def build_legal_pages(en):
                 "isPartOf": {"@id": f"{BASE}/#website"},
                 "datePublished": LAST_UPDATED_ISO,
                 "dateModified": LAST_UPDATED_ISO,
-                "description": "Privacy Policy explaining zero server photo uploads, local HTML5 Canvas processing, Google Partner Sites disclosure, GDPR, CCPA, and COPPA.",
+                "description": "How Join2Photos merges images strictly inside local HTML5 Canvas memory, plus Google Partner Sites ad cookies, GDPR, CCPA/CPRA, and COPPA.",
             },
             {
                 "@type": "BreadcrumbList",
@@ -1562,24 +1586,39 @@ def build_legal_pages(en):
             },
         ],
     }
-    priv_body = f"""      <h1>Privacy Policy</h1>
+    priv_body = f"""      <h1>{en["brand_name"]} Privacy &amp; Local Canvas Guarantees</h1>
       <p><em>Effective Date: {LAST_UPDATED} &bull; Last updated: {LAST_UPDATED}</em></p>
-      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) is built to protect your image privacy. This Privacy Policy explains how local browser photo compositing, local storage preferences, and third-party advertising cookies operate on this website.</p>
+      <p>Personal portraits, identity-card fronts and backs, and before/after frames deserve offline security. Here is exactly how image bytes and preferences behave when you visit <code>{BASE}/</code>.</p>
 
-      <h2>1. Zero Server Uploads of Your Photos or PDFs</h2>
-      <p>Every image you select, drop, or paste (<code>Ctrl+V</code>) is read strictly inside your browser using local JavaScript and rendered on an HTML5 Canvas in device RAM. We never upload, store, inspect, or log your photographs, ID scans, or signatures on any remote server. Only your Light/Dark theme preference remains saved locally in browser <code>localStorage</code>.</p>
+      <h2>Local Browser Compositing (Expanded Breakdown)</h2>
+      <div class="faq-list" style="margin-bottom:20px">
+        <details class="faq-item" open>
+          <summary>Image Pairs, Clipboard Pastes &amp; PDF Documents</summary>
+          <p>Both Photo A and Photo B decode locally via browser File/Blob APIs and paint onto an HTML5 Canvas inside device memory. No raw uploads, cropped previews, or generated A4/ID PDFs are transmitted to our hosting servers or stored in cloud buckets.</p>
+        </details>
+        <details class="faq-item" open>
+          <summary>Theme &amp; Language Navigation Preferences</summary>
+          <p>Switching between Light Daylight mode and Dark mode saves one tiny boolean key in your own browser <code>localStorage</code>. Changing languages navigates directly to static localized folders without tracking profiles.</p>
+        </details>
+        <details class="faq-item" open>
+          <summary>Google AdSense &amp; Third-Party Cookies</summary>
+          <p>Third-party vendors, including Google, use cookies (such as the DoubleClick cookie) to serve ads based on a visitor's prior visits to this site or other sites across the web. Review how Google handles partner data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and adjust ad personalization anytime via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p>
+        </details>
+      </div>
 
-      <h2>2. Google AdSense &amp; Partner Sites Disclosure</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites on the internet.</li>
-        <li>Learn how Google uses data when you use our partners' sites or apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>Users may opt out of personalized advertising anytime by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
-
-      <h2>3. GDPR, CCPA &amp; COPPA Compliance</h2>
-      <p>Under GDPR (EEA/UK) and CCPA/CPRA (California), we do not sell personal data, and visitors may request deletion of any direct support emails sent to <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>. Under COPPA, this utility is not directed to children under age 13, and we do not knowingly collect personal registration information from minors.</p>"""
+      <h2>Regional Rights Summary (GDPR, CCPA/CPRA &amp; COPPA)</h2>
+      <div class="clause-grid">
+        <div class="clause-box">
+          <h3>EEA / UK GDPR &amp; Direct Email Control</h3>
+          <p>We store zero account databases. Visitors in the EEA or UK control ad-cookie consent natively in browser/consent tools and may email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> to erase any optional support threads.</p>
+        </div>
+        <div class="clause-box">
+          <h3>California CCPA / CPRA &amp; Children (&lt; 13)</h3>
+          <p>{en["brand_name"]} never sells or brokers personal data. Per COPPA guidelines, our photo-stitching utilities are built for general audiences and do not knowingly gather personal details from anyone under age 13.</p>
+        </div>
+      </div>"""
     sanity_check_text(priv_body, "privacy-policy", is_html=True)
-    write_file("privacy-policy/index.html", legal_shell("privacy-policy", "", "Privacy Policy", f'Privacy Policy | {en["brand_name"]}', "Privacy Policy covering local HTML5 Canvas photo processing, Google Partner Sites disclosure, GDPR, CCPA, and COPPA.", priv_schema, priv_body))
+    write_file("privacy-policy/index.html", legal_shell("privacy-policy", "", "Privacy Policy", f'Privacy Policy | {en["brand_name"]}', "Privacy guarantees covering local HTML5 Canvas image joining, Google Partner Sites disclosure, GDPR, CCPA, and COPPA.", priv_schema, priv_body))
 
     disc_schema = {
         "@context": "https://schema.org",
@@ -1593,7 +1632,7 @@ def build_legal_pages(en):
                 "isPartOf": {"@id": f"{BASE}/#website"},
                 "datePublished": LAST_UPDATED_ISO,
                 "dateModified": LAST_UPDATED_ISO,
-                "description": "Disclaimer covering exam portal acceptance, print scaling verification, and explicit non-affiliation for Join2Photos.",
+                "description": "Print margin notices, exam portal dimension limits, and independent non-affiliation disclosure for Join2Photos.",
             },
             {
                 "@type": "BreadcrumbList",
@@ -1605,17 +1644,25 @@ def build_legal_pages(en):
             },
         ],
     }
-    disc_body = f"""      <h1>Disclaimer</h1>
+    disc_body = f"""      <h1>Studio Print, Scan &amp; Portal Disclaimer</h1>
       <p><em>Effective Date: {LAST_UPDATED} &bull; Last updated: {LAST_UPDATED}</em></p>
-      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) is provided free as a general-purpose browser image combining, PDF layout, and file-size optimization utility.</p>
+      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) supplies client-side canvas merging, PDF layout, and file optimization utilities free of charge.</p>
 
-      <h2>1. Official Portal &amp; Print Verification</h2>
-      <p>Government examination boards, passport agencies, banks, and print shops enforce changing pixel, DPI, background, and file-size rules. Always inspect your downloaded JPG, PNG, WebP, or PDF output visually and verify that it matches the latest official instructions before submitting an application or printing physical documents.</p>
+      <div class="clause-grid">
+        <div class="clause-box">
+          <h3>ID &amp; Print Margin Verification</h3>
+          <p>Desktop and shop printers apply hardware margins or "fit-to-page" scaling unless set to <em>Actual Size (100%)</em>. Always verify physical dimensions before cutting laminated ID cards or submitting scanned A4 forms.</p>
+        </div>
+        <div class="clause-box">
+          <h3>Exam Signature &amp; KB Rules</h3>
+          <p>Government boards update pixel width, aspect ratio, and file-size caps periodically. Inspect merged photos and signatures visually and verify file properties prior to final portal submission.</p>
+        </div>
+      </div>
 
-      <h2>2. Explicit Non-Affiliation Statement</h2>
-      <p>{en["brand_name"]} is an independent static web project built by Akshay Pimple and is <strong>not affiliated with, endorsed by, or sponsored by Google, Apple, Microsoft, Adobe, Canva, PineTools, IMGonline, SSC, UPSC, or any government passport or identity authority</strong>.</p>"""
+      <h2>Independent Tool Status &amp; Non-Affiliation</h2>
+      <p>{en["brand_name"]} is independently operated by Akshay Pimple and is <strong>not affiliated with, endorsed by, or partnered with Google, Apple, Microsoft, Adobe, Canva, PineTools, IMGonline, SSC, UPSC, or any passport, tax, or testing agency</strong>.</p>"""
     sanity_check_text(disc_body, "disclaimer", is_html=True)
-    write_file("disclaimer/index.html", legal_shell("disclaimer", "", "Disclaimer", f'Disclaimer | {en["brand_name"]}', "Disclaimer covering portal rule verification and explicit non-affiliation.", disc_schema, disc_body))
+    write_file("disclaimer/index.html", legal_shell("disclaimer", "", "Disclaimer", f'Disclaimer | {en["brand_name"]}', "Studio print notices, exam upload verification rules, and non-affiliation statement for Join2Photos.", disc_schema, disc_body))
 
     terms_schema = {
         "@context": "https://schema.org",
@@ -1629,7 +1676,7 @@ def build_legal_pages(en):
                 "isPartOf": {"@id": f"{BASE}/#website"},
                 "datePublished": LAST_UPDATED_ISO,
                 "dateModified": LAST_UPDATED_ISO,
-                "description": "Terms and Conditions for Join2Photos governed by the laws of India.",
+                "description": "Studio Terms of Use, creative copyright ownership, and governing law of India for Join2Photos.",
             },
             {
                 "@type": "BreadcrumbList",
@@ -1641,20 +1688,30 @@ def build_legal_pages(en):
             },
         ],
     }
-    terms_body = f"""      <h1>Terms &amp; Conditions</h1>
+    terms_body = f"""      <h1>{en["brand_name"]} Terms of Use</h1>
       <p><em>Effective Date: {LAST_UPDATED} &bull; Last updated: {LAST_UPDATED}</em></p>
-      <p>By accessing or using <strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>), you agree to these Terms along with our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/disclaimer/">Disclaimer</a>.</p>
+      <p>Using <strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) constitutes acceptance of these Terms alongside our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/disclaimer/">Disclaimer</a>.</p>
 
-      <h2>1. Acceptable Use &amp; User Content</h2>
-      <p>You retain full ownership and responsibility for all images you process locally in your browser. Automated scraping, cloning site source files for mirror sites, or unlawful use is prohibited.</p>
-
-      <h2>2. Limitation of Liability &amp; As-Is Warranty</h2>
-      <p>All tools and exports are provided strictly <strong>"as is"</strong> and <strong>"as available"</strong> without warranty of fitness for any specific application portal or commercial print job. In no event shall the maintainer be liable for rejected uploads, formatting issues, or data loss resulting from browser usage.</p>
-
-      <h2>3. Governing Law &amp; Remote Support</h2>
-      <p>These Terms are governed by the <strong>laws of India</strong>. Worldwide remote user support is provided via <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>"""
+      <div class="clause-grid">
+        <div class="clause-box">
+          <h3>01. Full Image Copyright Ownership</h3>
+          <p>You keep 100% ownership and creative rights over every collage, before/after comparison, ID sheet, and PDF generated locally on your screen. We impose zero watermarks or commercial royalty restrictions.</p>
+        </div>
+        <div class="clause-box">
+          <h3>02. No Mirroring or Scraping</h3>
+          <p>Automated scraping, hotlinking JS/CSS modules, cloning source files into mirror portals, or illegal forgery using merged ID layouts is strictly forbidden.</p>
+        </div>
+        <div class="clause-box">
+          <h3>03. As-Is Export Warranty</h3>
+          <p>All canvas combiners and PDF encoders operate <strong>"as is"</strong> and <strong>"as available"</strong> without liability for browser memory limits, rejected uploads, or print shop variances.</p>
+        </div>
+        <div class="clause-box">
+          <h3>04. Governing Law (India) &amp; Support</h3>
+          <p>These Terms are governed under the <strong>laws of India</strong>. Worldwide user support and legal inquiries are handled via <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
+        </div>
+      </div>"""
     sanity_check_text(terms_body, "terms", is_html=True)
-    write_file("terms/index.html", legal_shell("terms", "", "Terms & Conditions", f'Terms & Conditions | {en["brand_name"]}', "Terms and Conditions for Join2Photos governed by the laws of India.", terms_schema, terms_body))
+    write_file("terms/index.html", legal_shell("terms", "", "Terms & Conditions", f'Terms & Conditions | {en["brand_name"]}', "Terms of Use, ownership guarantees, and governing law of India for Join2Photos.", terms_schema, terms_body))
 
     return ["about", "contact", "privacy-policy", "disclaimer", "terms"]
 
