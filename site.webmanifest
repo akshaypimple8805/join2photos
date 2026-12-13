@@ -1,0 +1,21 @@
+{
+  "name": "Join2Photos",
+  "short_name": "Join2Photos",
+  "description": "Free client-side tool to combine 2 photos side by side, top to bottom, into PDF, or Photo + Signature.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#c2410c",
+  "background_color": "#fcfaf7",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

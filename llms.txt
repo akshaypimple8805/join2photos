@@ -1,0 +1,13 @@
+# Join2Photos
+> Free 100% client-side browser tool to join 2 photos side by side, top and bottom, into a single PDF, as a Before & After comparison, or as a Photo + Signature sheet under exact KB caps with zero server uploads.
+
+## Core Tools
+- [Join 2 Photos Studio](https://join2photos.maharashtraboardsolutions.net/): Side by side, vertical, 2-in-1 square (1:1), and ID card front and back merging with Auto-Match Seam scaling, rounded corners, PNG/JPG/WebP, and max KB compression.
+- [Combine 2 Photos to PDF](https://join2photos.maharashtraboardsolutions.net/combine-2-photos-to-pdf/): Pure JavaScript PDF 1.4 writer supporting A4 Portrait, A4 Landscape, US Letter, and actual 85.6 x 54 mm ID Card size.
+- [Before and After Photo Maker](https://join2photos.maharashtraboardsolutions.net/before-and-after-photo-maker/): Interactive split slider preview and exportable 1:1, 4:5, and 16:9 Before/After frames with zero watermark.
+- [Photo and Signature Joiner](https://join2photos.maharashtraboardsolutions.net/photo-and-signature-joiner/): SSC/UPSC/RTPS/Passport presets with gray-paper whitener and binary-search 20 KB / 50 KB / 100 KB compression.
+
+## Policies
+- Zero server uploads: all HTML5 Canvas and PDF work runs locally in browser RAM.
+- Contact: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
