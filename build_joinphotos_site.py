@@ -264,12 +264,9 @@ def slots_block_html(t, label_a_val="", label_b_val="", show_labels=True, slot_a
 def home_workbench_html(t):
     return f"""    <section id="calculator" data-tool-mode="home" aria-label="Join 2 Photos Workbench">
       <div class="hero-strip">
-        <span class="hero-eyebrow">{html_lib.escape(t['eyebrow'])}</span>
         <h1>{html_lib.escape(t['h1'])}</h1>
         <p class="hero-subtitle">{html_lib.escape(t['subtitle'])}</p>
       </div>
-
-{micro_nav_html("home", "en" if t.get("_lang_code", "en") == "en" else t["_lang_code"], t)}
 
       <div class="studio-grid">
         <div class="controls-panel">
@@ -278,7 +275,7 @@ def home_workbench_html(t):
             <span class="privacy-badge">{html_lib.escape(t['privacy_badge'])}</span>
           </div>
 
-{slots_block_html(t, show_labels=True)}
+{slots_block_html(t, show_labels=False)}
 
           <div class="control-section">
             <div class="control-block">
@@ -287,75 +284,150 @@ def home_workbench_html(t):
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">{html_lib.escape(t['layout_horiz'])}</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">{html_lib.escape(t['layout_vert'])}</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">{html_lib.escape(t['layout_square'])}</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">{html_lib.escape(t['layout_blend'])}</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">{html_lib.escape(t['layout_id'])}</button>
               </div>
             </div>
 
-            <div class="controls-2col">
+            <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
-                <label class="control-label" for="size-mode">{html_lib.escape(t['lbl_size_mode'])}</label>
-                <select id="size-mode" class="studio-select">
-                  <option value="match-auto" selected>{html_lib.escape(t['opt_match_auto'])}</option>
-                  <option value="original">{html_lib.escape(t['opt_original'])}</option>
-                  <option value="cover-crop">{html_lib.escape(t['opt_cover_crop'])}</option>
-                </select>
+                <div class="control-label-row">
+                  <label class="control-label" for="blend-mix-range">{html_lib.escape(t['lbl_blend_opacity'])}</label>
+                  <span id="blend-mix-val" class="range-val">55%</span>
+                </div>
+                <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
               </div>
               <div class="control-block">
-                <label class="control-label" for="export-format">{html_lib.escape(t['lbl_format'])}</label>
-                <select id="export-format" class="studio-select">
-                  <option value="image/jpeg" selected>{html_lib.escape(t['opt_jpg'])}</option>
-                  <option value="image/png">{html_lib.escape(t['opt_png'])}</option>
-                  <option value="image/webp">{html_lib.escape(t['opt_webp'])}</option>
+                <label class="control-label" for="blend-mode-select">{html_lib.escape(t['lbl_blend_mode'])}</label>
+                <select id="blend-mode-select" class="studio-select">
+                  <option value="source-over" selected>{html_lib.escape(t['opt_blend_normal'])}</option>
+                  <option value="screen">{html_lib.escape(t['opt_blend_screen'])}</option>
+                  <option value="multiply">{html_lib.escape(t['opt_blend_multiply'])}</option>
+                  <option value="overlay">{html_lib.escape(t['opt_blend_overlay'])}</option>
                 </select>
               </div>
             </div>
 
-            <div class="controls-2col">
-              <div class="control-block">
-                <div class="control-label-row">
-                  <label class="control-label" for="gap-range">{html_lib.escape(t['lbl_gap'])}</label>
-                  <span id="gap-val" class="range-val">12px</span>
+            <details id="more-options-drawer" class="more-options-drawer">
+              <summary class="more-options-summary">{html_lib.escape(t['more_options_title'])}</summary>
+              <div class="more-options-body">
+                <div class="controls-2col">
+                  <div class="control-block">
+                    <label class="control-label" for="size-mode">{html_lib.escape(t['lbl_size_mode'])}</label>
+                    <select id="size-mode" class="studio-select">
+                      <option value="match-auto" selected>{html_lib.escape(t['opt_match_auto'])}</option>
+                      <option value="original">{html_lib.escape(t['opt_original'])}</option>
+                      <option value="cover-crop">{html_lib.escape(t['opt_cover_crop'])}</option>
+                    </select>
+                  </div>
+                  <div class="control-block">
+                    <label class="control-label" for="output-max-width">{html_lib.escape(t['lbl_max_width'])}</label>
+                    <select id="output-max-width" class="studio-select">
+                      <option value="0" selected>{html_lib.escape(t['opt_width_native'])}</option>
+                      <option value="1920">1920 px (Full HD)</option>
+                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1080">1080 px (Instagram / WhatsApp)</option>
+                      <option value="800">800 px (Lightweight Web)</option>
+                    </select>
+                  </div>
                 </div>
-                <input id="gap-range" class="studio-range" type="range" min="0" max="60" step="2" value="12">
-              </div>
-              <div class="control-block">
-                <div class="control-label-row">
-                  <label class="control-label" for="radius-range">{html_lib.escape(t['lbl_radius'])}</label>
-                  <span id="radius-val" class="range-val">0px</span>
-                </div>
-                <input id="radius-range" class="studio-range" type="range" min="0" max="60" step="2" value="0">
-              </div>
-            </div>
 
-            <div class="control-block">
-              <span class="control-label">{html_lib.escape(t['lbl_bg_color'])}</span>
-              <div id="bg-color-pills" class="pill-group" role="group" aria-label="{html_lib.escape(t['lbl_bg_color'])}">
-                <button type="button" class="pill-btn active" data-bg="#ffffff" aria-pressed="true"><span class="color-swatch" style="background:#ffffff"></span>{html_lib.escape(t['bg_white'])}</button>
-                <button type="button" class="pill-btn" data-bg="#111111" aria-pressed="false"><span class="color-swatch" style="background:#111111"></span>{html_lib.escape(t['bg_dark'])}</button>
-                <button type="button" class="pill-btn" data-bg="transparent" aria-pressed="false"><span class="color-swatch color-swatch--transparent"></span>{html_lib.escape(t['bg_transparent'])}</button>
-                <button type="button" class="pill-btn" data-bg="#fcfaf7" aria-pressed="false"><span class="color-swatch" style="background:#fcfaf7"></span>{html_lib.escape(t['bg_ivory'])}</button>
-              </div>
-            </div>
-
-            <div class="controls-2col">
-              <div class="control-block">
-                <div class="control-label-row">
-                  <label class="control-label" for="quality-range">{html_lib.escape(t['lbl_quality'])}</label>
-                  <span id="quality-val" class="range-val">92%</span>
+                <div class="control-block">
+                  <span class="control-label">{html_lib.escape(t['lbl_filter'])}</span>
+                  <div id="photo-filter-pills" class="pill-group" role="group" aria-label="{html_lib.escape(t['lbl_filter'])}">
+                    <button type="button" class="pill-btn active" data-filter="none" aria-pressed="true">{html_lib.escape(t['filter_none'])}</button>
+                    <button type="button" class="pill-btn" data-filter="bright" aria-pressed="false">{html_lib.escape(t['filter_bright'])}</button>
+                    <button type="button" class="pill-btn" data-filter="bw" aria-pressed="false">{html_lib.escape(t['filter_bw'])}</button>
+                    <button type="button" class="pill-btn" data-filter="warm" aria-pressed="false">{html_lib.escape(t['filter_warm'])}</button>
+                    <button type="button" class="pill-btn" data-filter="contrast" aria-pressed="false">{html_lib.escape(t['filter_contrast'])}</button>
+                  </div>
                 </div>
-                <input id="quality-range" class="studio-range" type="range" min="15" max="100" step="1" value="92">
+
+                <div class="controls-2col">
+                  <div class="control-block">
+                    <div class="control-label-row">
+                      <label class="control-label" for="gap-range">{html_lib.escape(t['lbl_gap'])}</label>
+                      <span id="gap-val" class="range-val">12px</span>
+                    </div>
+                    <input id="gap-range" class="studio-range" type="range" min="0" max="60" step="2" value="12">
+                  </div>
+                  <div class="control-block">
+                    <div class="control-label-row">
+                      <label class="control-label" for="padding-range">{html_lib.escape(t['lbl_padding'])}</label>
+                      <span id="padding-val" class="range-val">9 px</span>
+                    </div>
+                    <input id="padding-range" class="studio-range" type="range" min="0" max="60" step="2" value="9">
+                  </div>
+                </div>
+
+                <div class="controls-2col">
+                  <div class="control-block">
+                    <div class="control-label-row">
+                      <label class="control-label" for="radius-range">{html_lib.escape(t['lbl_radius'])}</label>
+                      <span id="radius-val" class="range-val">0px</span>
+                    </div>
+                    <input id="radius-range" class="studio-range" type="range" min="0" max="60" step="2" value="0">
+                  </div>
+                  <div class="control-block">
+                    <div class="control-label-row">
+                      <label class="control-label" for="quality-range">{html_lib.escape(t['lbl_quality'])}</label>
+                      <span id="quality-val" class="range-val">92%</span>
+                    </div>
+                    <input id="quality-range" class="studio-range" type="range" min="15" max="100" step="1" value="92">
+                  </div>
+                </div>
+
+                <div class="control-block">
+                  <span class="control-label">{html_lib.escape(t['lbl_bg_color'])}</span>
+                  <div class="quick-format-row">
+                    <div id="bg-color-pills" class="pill-group" role="group" aria-label="{html_lib.escape(t['lbl_bg_color'])}">
+                      <button type="button" class="pill-btn active" data-bg="#ffffff" aria-pressed="true"><span class="color-swatch" style="background:#ffffff"></span>{html_lib.escape(t['bg_white'])}</button>
+                      <button type="button" class="pill-btn" data-bg="#111111" aria-pressed="false"><span class="color-swatch" style="background:#111111"></span>{html_lib.escape(t['bg_dark'])}</button>
+                      <button type="button" class="pill-btn" data-bg="transparent" aria-pressed="false"><span class="color-swatch color-swatch--transparent"></span>{html_lib.escape(t['bg_transparent'])}</button>
+                      <button type="button" class="pill-btn" data-bg="#fcfaf7" aria-pressed="false"><span class="color-swatch" style="background:#fcfaf7"></span>{html_lib.escape(t['bg_ivory'])}</button>
+                    </div>
+                    <label class="custom-color-label" for="bg-custom-color">
+                      <input id="bg-custom-color" type="color" value="#ffffff" aria-label="{html_lib.escape(t['lbl_custom_color'])}">
+                      <span>{html_lib.escape(t['lbl_custom_color'])}</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="controls-2col">
+                  <div class="control-block">
+                    <label class="control-label" for="label-a">{html_lib.escape(t['lbl_label_a'])}</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="{html_lib.escape(t['ph_label_a'])}">
+                  </div>
+                  <div class="control-block">
+                    <label class="control-label" for="label-b">{html_lib.escape(t['lbl_label_b'])}</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="{html_lib.escape(t['ph_label_b'])}">
+                  </div>
+                </div>
+
+                <div class="controls-2col">
+                  <div class="control-block">
+                    <label class="control-label" for="export-format">{html_lib.escape(t['lbl_format'])}</label>
+                    <select id="export-format" class="studio-select">
+                      <option value="image/jpeg" selected>{html_lib.escape(t['opt_jpg'])}</option>
+                      <option value="image/png">{html_lib.escape(t['opt_png'])}</option>
+                      <option value="image/webp">{html_lib.escape(t['opt_webp'])}</option>
+                      <option value="application/pdf">{html_lib.escape(t['opt_pdf'])}</option>
+                    </select>
+                  </div>
+                  <div class="control-block">
+                    <label class="control-label" for="max-kb-select">{html_lib.escape(t['lbl_max_kb'])}</label>
+                    <select id="max-kb-select" class="studio-select">
+                      <option value="0" selected>{html_lib.escape(t['opt_no_limit'])}</option>
+                      <option value="20">{html_lib.escape(t['opt_20kb'])}</option>
+                      <option value="50">{html_lib.escape(t['opt_50kb'])}</option>
+                      <option value="100">{html_lib.escape(t['opt_100kb'])}</option>
+                      <option value="200">{html_lib.escape(t['opt_200kb'])}</option>
+                      <option value="500">{html_lib.escape(t['opt_500kb'])}</option>
+                    </select>
+                  </div>
+                </div>
               </div>
-              <div class="control-block">
-                <label class="control-label" for="max-kb-select">{html_lib.escape(t['lbl_max_kb'])}</label>
-                <select id="max-kb-select" class="studio-select">
-                  <option value="0" selected>{html_lib.escape(t['opt_no_limit'])}</option>
-                  <option value="50">{html_lib.escape(t['opt_50kb'])}</option>
-                  <option value="100">{html_lib.escape(t['opt_100kb'])}</option>
-                  <option value="200">{html_lib.escape(t['opt_200kb'])}</option>
-                  <option value="500">{html_lib.escape(t['opt_500kb'])}</option>
-                </select>
-              </div>
-            </div>
+            </details>
           </div>
         </div>
 
@@ -363,13 +435,21 @@ def home_workbench_html(t):
           <div class="result-header">
             <h2 class="panel-title">{html_lib.escape(t['res_title'])}</h2>
             <div class="result-meta">
-              <span id="output-dims" class="meta-pill">1636 x 624 px</span>
-              <span id="output-size-est" class="meta-pill">~145 KB</span>
+              <span id="output-dims" class="meta-pill">2030 x 978 px</span>
+              <span id="output-size-est" class="meta-pill">~115 KB</span>
             </div>
           </div>
           <div id="demo-notice">{html_lib.escape(t['demo_notice'])}</div>
           <div class="preview-stage">
             <canvas id="preview-canvas" width="960" height="540" aria-label="Live combined photo preview"></canvas>
+          </div>
+          <div class="quick-format-row">
+            <div id="quick-format-pills" class="quick-format-pills" role="group" aria-label="{html_lib.escape(t['lbl_format'])}">
+              <button type="button" class="pill-btn active" data-format="image/jpeg" aria-pressed="true">JPG</button>
+              <button type="button" class="pill-btn" data-format="image/png" aria-pressed="false">PNG</button>
+              <button type="button" class="pill-btn" data-format="image/webp" aria-pressed="false">WebP</button>
+              <button type="button" class="pill-btn" data-format="application/pdf" aria-pressed="false">PDF</button>
+            </div>
           </div>
           <div class="export-actions">
             <button id="btn-download" type="button">{html_lib.escape(t['btn_download'])}</button>
@@ -378,6 +458,16 @@ def home_workbench_html(t):
           <div id="export-status" class="export-status toast" hidden role="status">{html_lib.escape(t['toast_copied'])}</div>
         </div>
       </div>
+    </section>
+
+    <section id="quick-howto" class="helpful-tool-card" aria-label="{html_lib.escape(t['quick_howto_h2'])}">
+      <h2>{html_lib.escape(t['quick_howto_h2'])}</h2>
+      <ol class="helpful-steps">
+        <li><strong>1.</strong> {html_lib.escape(t['quick_howto_step1'])}</li>
+        <li><strong>2.</strong> {html_lib.escape(t['quick_howto_step2'])}</li>
+        <li><strong>3.</strong> {html_lib.escape(t['quick_howto_step3'])}</li>
+      </ol>
+      <p class="helpful-tool-note">{html_lib.escape(t['quick_howto_note'])}</p>
     </section>"""
 
 
@@ -393,11 +483,7 @@ def home_editorial_and_faqs_html(t):
         )
     faqs_html = "\n".join(faq_blocks)
 
-    return f"""    <section class="section-card">
-      <p>{html_lib.escape(t['intro_p'])}</p>
-    </section>
-
-    <section class="trust-strip" aria-label="Privacy and quality highlights">
+    return f"""    <section class="trust-strip" aria-label="Privacy and quality highlights">
       <div class="trust-item">
         <strong>{html_lib.escape(t['trust_1_t'])}</strong>
         <p>{html_lib.escape(t['trust_1_p'])}</p>
@@ -410,10 +496,6 @@ def home_editorial_and_faqs_html(t):
         <strong>{html_lib.escape(t['trust_3_t'])}</strong>
         <p>{html_lib.escape(t['trust_3_p'])}</p>
       </div>
-    </section>
-
-    <section class="section-card">
-      <p><strong>Author &amp; Engineering Verification:</strong> {html_lib.escape(t['author_bio'])} Read our <a href="/about/">About &amp; Canvas Methodology</a> page or open a dedicated tool below.</p>
     </section>
 
     <section aria-label="Dedicated photo joining tools">
@@ -453,10 +535,11 @@ def home_editorial_and_faqs_html(t):
 
     <article id="join-guide" class="editorial-article">
       <h2>{html_lib.escape(t['guide_h2'])}</h2>
-      <p>Putting two pictures into one image looks simple until one photo turns sideways, a portrait gets clipped at the forehead, or a government portal rejects your upload for exceeding 50 KB. Basic online image combiners force you through server upload queues, noisy ad bars, and signup popups before letting you download a clean file. This guide breaks down how client-side HTML5 Canvas joining handles layout geometry, aspect ratio scaling, DPI print math, and exact-KB compression in plain terms.</p>
+      <p>{html_lib.escape(t['intro_p'])} Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
+      <p><strong>Author &amp; Verification:</strong> {html_lib.escape(t['author_bio'])} See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
 
       <h2 id="sec-layouts">{html_lib.escape(t['guide_s1_h2'])}</h2>
-      <p>Pick Side by Side (horizontal) when both photos share vertical height or compare two states across a split seam, and pick Top &amp; Bottom (vertical) for wide landscapes, tall mobile screenshots, or front-and-back document sheets. Choosing the right frame before exporting prevents tiny unreadable thumbnails and wasted white margins.</p>
+      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
 
       <div class="table-wrap">
         <table>
@@ -465,14 +548,15 @@ def home_editorial_and_faqs_html(t):
               <th>Join2Photos Frame Mode</th>
               <th>Output Geometry</th>
               <th>Ideal Photo Pair</th>
-              <th>Recommended Gap &amp; Background</th>
+              <th>Recommended Export Setting</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfit comparisons, Before/After pairs</td><td>8 to 16 px white or warm ivory</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat threads, dual receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced social frame</td><td>Instagram carousels, WhatsApp DP, product shots</td><td>16 to 24 px with 12 px corner radius</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Driver license, Aadhaar, PAN, insurance cards</td><td>20 px gap on pure white (#ffffff)</td></tr>
+            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
+            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
+            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
+            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
+            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
           </tbody>
         </table>
       </div>
@@ -732,12 +816,9 @@ def build_split_pages(en):
             "app_name": "Join2Photos Combine 2 Photos to PDF Converter",
             "widget_html": f"""    <section id="calculator" data-tool-mode="pdf" aria-label="Combine 2 Photos to PDF Tool">
       <div class="hero-strip">
-        <span class="hero-eyebrow">Zero-Upload Browser PDF Writer</span>
         <h1>Combine 2 Photos Into 1 PDF Free</h1>
         <p class="hero-subtitle">Merge two JPG, PNG, or ID card front and back photos onto a single A4, US Letter, or actual-size 85.6 x 54 mm PDF page without uploading files.</p>
       </div>
-
-{micro_nav_html("pdf", "en", en)}
 
       <div class="studio-grid">
         <div class="controls-panel">
@@ -861,12 +942,9 @@ def build_split_pages(en):
             "app_name": "Join2Photos Before and After Photo Maker",
             "widget_html": f"""    <section id="calculator" data-tool-mode="before-after" aria-label="Before and After Photo Maker">
       <div class="hero-strip">
-        <span class="hero-eyebrow">Interactive Split &amp; Social Framing</span>
         <h1>Before and After Photo Maker Free</h1>
         <p class="hero-subtitle">Compare transformations with a live drag split slider, add crisp Before and After labels, and export clean 1:1, 4:5, or 16:9 images with zero watermark.</p>
       </div>
-
-{micro_nav_html("ba", "en", en)}
 
       <div class="studio-grid">
         <div class="controls-panel">
@@ -1018,12 +1096,9 @@ def build_split_pages(en):
             "app_name": "Join2Photos Photo and Signature Joiner",
             "widget_html": f"""    <section id="calculator" data-tool-mode="signature" aria-label="Photo and Signature Joiner">
       <div class="hero-strip">
-        <span class="hero-eyebrow">Exam &amp; Govt Portal Compressor</span>
         <h1>Photo and Signature Joiner Online Free</h1>
         <p class="hero-subtitle">Combine a passport photo and handwritten signature into one crisp sheet, clean gray paper backgrounds, and hit exact 20 KB, 50 KB, or 100 KB portal limits.</p>
       </div>
-
-{micro_nav_html("sig", "en", en)}
 
       <div class="studio-grid">
         <div class="controls-panel">

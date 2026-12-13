@@ -132,8 +132,8 @@
     var badgePos = o.badgePos || 'none';
     var labelA = typeof o.labelA === 'string' ? o.labelA.trim() : '';
     var labelB = typeof o.labelB === 'string' ? o.labelB.trim() : '';
-    var maxEdge = clamp(Number(o.maxEdge || DEFAULT_MAX_EDGE), 200, MAX_CANVAS_DIM);
-    var maxCanvasDim = clamp(Number(o.maxCanvasDim || MAX_CANVAS_DIM), 300, 4800);
+    var maxEdge = clamp(Number(o.outputMaxWidth || o.maxEdge || DEFAULT_MAX_EDGE), 200, MAX_CANVAS_DIM);
+    var maxCanvasDim = clamp(Number(o.outputMaxWidth || o.maxCanvasDim || MAX_CANVAS_DIM), 300, 4800);
     var sigPreset = o.sigPreset || 'custom';
     var baAspect = o.baAspect || 'auto';
 
@@ -147,7 +147,7 @@
     var wB = hasB ? dB.effW : 800;
     var hB = hasB ? dB.effH : 600;
 
-    var padding = o.padding != null
+    var padding = (o.padding != null && o.padding !== '')
       ? clamp(Math.round(Number(o.padding)), 0, 200)
       : (layout === 'square-frame' || layout === 'id-card' ? Math.max(24, gap) : Math.round(gap * 0.75));
 
@@ -161,7 +161,40 @@
     var slotA = null;
     var slotB = null;
 
-    if (layout === 'square-frame') {
+    if (layout === 'blend') {
+      // Blend / Double-Exposure / Overlay 2 Photos
+      var bTargetW = clamp(Math.max(wA, wB), 400, maxEdge);
+      var bTargetH = Math.round(bTargetW * (hA / Math.max(1, wA)));
+      if (sizeMode === 'original') {
+        bTargetW = clamp(Math.max(wA, wB), 200, maxCanvasDim);
+        bTargetH = clamp(Math.max(hA, hB), 200, maxCanvasDim);
+      } else if (sizeMode === 'cover-crop') {
+        bTargetH = bTargetW;
+      }
+      var bRawW = bTargetW + padding * 2;
+      var bRawH = bTargetH + padding * 2 + captionBarH;
+      if (bRawW > maxCanvasDim || bRawH > maxCanvasDim) {
+        var bScale = Math.min(
+          (maxCanvasDim - padding * 2) / Math.max(1, bTargetW),
+          (maxCanvasDim - padding * 2 - captionBarH) / Math.max(1, bTargetH)
+        );
+        bTargetW = Math.max(100, Math.round(bTargetW * bScale));
+        bTargetH = Math.max(100, Math.round(bTargetH * bScale));
+      }
+      canvasW = bTargetW + padding * 2;
+      canvasH = bTargetH + padding * 2 + captionBarH;
+      var cBlendA = computeCoverCrop(wA, hA, bTargetW, bTargetH);
+      var cBlendB = computeCoverCrop(wB, hB, bTargetW, bTargetH);
+      if (sizeMode === 'original') {
+        var fBlendA = fitContainRect(wA, hA, padding, padding, bTargetW, bTargetH);
+        var fBlendB = fitContainRect(wB, hB, padding, padding, bTargetW, bTargetH);
+        slotA = { x: fBlendA.x, y: fBlendA.y, w: fBlendA.w, h: fBlendA.h, cropX: 0, cropY: 0, cropW: wA, cropH: hA, fitMode: 'contain' };
+        slotB = { x: fBlendB.x, y: fBlendB.y, w: fBlendB.w, h: fBlendB.h, cropX: 0, cropY: 0, cropW: wB, cropH: hB, fitMode: 'contain' };
+      } else {
+        slotA = { x: padding, y: padding, w: bTargetW, h: bTargetH, cropX: cBlendA.cropX, cropY: cBlendA.cropY, cropW: cBlendA.cropW, cropH: cBlendA.cropH, fitMode: 'cover' };
+        slotB = { x: padding, y: padding, w: bTargetW, h: bTargetH, cropX: cBlendB.cropX, cropY: cBlendB.cropY, cropW: cBlendB.cropW, cropH: cBlendB.cropH, fitMode: 'cover' };
+      }
+    } else if (layout === 'square-frame') {
       canvasW = Number(o.targetWidth || 1200);
       canvasH = Number(o.targetHeight || 1200);
       var innerW = Math.max(100, canvasW - padding * 2);
@@ -577,7 +610,19 @@
     }
   }
 
-  function drawSlotImage(ctx, img, slot, radius, isEmptyBg) {
+  var FILTER_CSS_MAP = {
+    none: 'none',
+    bright: 'brightness(1.09) contrast(1.05) saturate(1.06)',
+    bw: 'grayscale(1) contrast(1.12)',
+    warm: 'sepia(0.24) saturate(1.16) brightness(1.03)',
+    contrast: 'contrast(1.22) saturate(1.12)'
+  };
+
+  function getFilterCss(preset) {
+    return FILTER_CSS_MAP[preset] || 'none';
+  }
+
+  function drawSlotImage(ctx, img, slot, radius, isEmptyBg, filterCss, globalAlpha, blendComp) {
     ctx.save();
     traceRoundedRect(ctx, slot.x, slot.y, slot.w, slot.h, radius);
     ctx.clip();
@@ -587,6 +632,16 @@
       ctx.fillRect(slot.x, slot.y, slot.w, slot.h);
       ctx.restore();
       return;
+    }
+
+    if (typeof globalAlpha === 'number') {
+      ctx.globalAlpha = clamp(globalAlpha, 0, 1);
+    }
+    if (blendComp) {
+      ctx.globalCompositeOperation = blendComp;
+    }
+    if (filterCss && filterCss !== 'none' && 'filter' in ctx) {
+      ctx.filter = filterCss;
     }
 
     var scaleX = slot.w / Math.max(1, slot.cropW);
@@ -747,8 +802,25 @@
       return plan;
     }
 
-    drawSlotImage(ctx, imgA, plan.slotA, plan.radius);
-    drawSlotImage(ctx, drawB, plan.slotB, plan.radius);
+    var filterCss = getFilterCss(o.filterPreset);
+
+    if (plan.layout === 'blend') {
+      drawSlotImage(ctx, imgA, plan.slotA, plan.radius, null, filterCss, 1, 'source-over');
+      var mixAlpha = o.blendOpacity != null ? clamp(Number(o.blendOpacity), 0.05, 1) : 0.55;
+      var compOp = o.blendMode || 'source-over';
+      drawSlotImage(ctx, drawB, plan.slotB, plan.radius, null, filterCss, mixAlpha, compOp);
+      if (plan.badgePos === 'top-corners') {
+        var bFontMix = clamp(Math.round(plan.width * 0.032), 18, 52);
+        if (plan.slotA.label) drawBadgePill(ctx, plan.slotA.label, plan.slotA.x + 14, plan.slotA.y + 14, plan.slotA.w * 0.42, bFontMix);
+        if (plan.slotB.label) drawBadgePill(ctx, plan.slotB.label, plan.slotA.x + plan.slotA.w - 160, plan.slotA.y + 14, plan.slotA.w * 0.42, bFontMix);
+      } else if (plan.badgePos === 'bottom-bar') {
+        drawBottomCaptions(ctx, plan);
+      }
+      return plan;
+    }
+
+    drawSlotImage(ctx, imgA, plan.slotA, plan.radius, null, filterCss);
+    drawSlotImage(ctx, drawB, plan.slotB, plan.radius, null, filterCss);
 
     if (plan.badgePos === 'top-corners') {
       var fontSize = clamp(Math.round(plan.width * 0.032), 18, 52);

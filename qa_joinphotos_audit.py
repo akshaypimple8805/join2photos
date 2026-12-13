@@ -116,10 +116,11 @@ def main():
         extra_tokens=(
             "Join2Photos", "JPG", "PNG", "WebP", "PDF", "KB", "DPI", "HTML5", "Canvas",
             "SSC", "UPSC", "RTPS", "ID", "A4", "Ctrl+V", "Akshay Pimple", "85.6 x 54 mm",
+            "Instagram", "WhatsApp", "iPhone", "Android", "Samsung", "Windows", "Chrome", "Safari", "B&W",
         ),
     )
 
-    if not (105 <= len(en) <= 135):
+    if not (105 <= len(en) <= 160):
         errors.append(f"EN_KEY_COUNT_OUT_OF_RANGE:{len(en)}")
     for k, v in en.items():
         if "\u2014" in v or "--" in v or "Direct Answer:" in v:

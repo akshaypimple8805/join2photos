@@ -497,8 +497,8 @@ main {
 .hero-header {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  margin-bottom: 12px;
+  gap: 4px;
+  margin-bottom: 10px;
 }
 
 .hero-eyebrow {
@@ -1045,6 +1045,8 @@ main {
 /* Range Sliders */
 input[type="range"].studio-range,
 #gap-range,
+#padding-range,
+#blend-mix-range,
 #radius-range,
 #quality-range,
 #ba-slider-range {
@@ -1061,6 +1063,8 @@ input[type="range"].studio-range,
 
 input[type="range"].studio-range::-webkit-slider-thumb,
 #gap-range::-webkit-slider-thumb,
+#padding-range::-webkit-slider-thumb,
+#blend-mix-range::-webkit-slider-thumb,
 #radius-range::-webkit-slider-thumb,
 #quality-range::-webkit-slider-thumb,
 #ba-slider-range::-webkit-slider-thumb {
@@ -1078,6 +1082,8 @@ input[type="range"].studio-range::-webkit-slider-thumb,
 
 input[type="range"].studio-range::-webkit-slider-thumb:hover,
 #gap-range::-webkit-slider-thumb:hover,
+#padding-range::-webkit-slider-thumb:hover,
+#blend-mix-range::-webkit-slider-thumb:hover,
 #radius-range::-webkit-slider-thumb:hover,
 #quality-range::-webkit-slider-thumb:hover,
 #ba-slider-range::-webkit-slider-thumb:hover {
@@ -1086,6 +1092,8 @@ input[type="range"].studio-range::-webkit-slider-thumb:hover,
 
 input[type="range"].studio-range::-moz-range-thumb,
 #gap-range::-moz-range-thumb,
+#padding-range::-moz-range-thumb,
+#blend-mix-range::-moz-range-thumb,
 #radius-range::-moz-range-thumb,
 #quality-range::-moz-range-thumb,
 #ba-slider-range::-moz-range-thumb {
@@ -1096,6 +1104,138 @@ input[type="range"].studio-range::-moz-range-thumb,
   border: 2px solid #ffffff;
   box-shadow: 0 1px 4px rgba(31, 26, 22, 0.28);
   cursor: pointer;
+}
+
+/* Progressive Collapsible Options Drawer */
+.more-options-drawer {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+  padding: 10px 12px;
+  margin-top: 8px;
+}
+
+.more-options-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+  list-style: none;
+}
+
+.more-options-summary::-webkit-details-marker {
+  display: none;
+}
+
+.more-options-summary::after {
+  content: "+";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  font-weight: 800;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.more-options-drawer[open] .more-options-summary::after {
+  content: "\2212";
+}
+
+.more-options-body {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.custom-color-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+}
+
+#bg-custom-color {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Quick Format Strip & Helpful Below-Tool Card */
+.quick-format-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.quick-format-pills {
+  display: inline-flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.helpful-tool-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.helpful-tool-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.helpful-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.helpful-steps li {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.helpful-tool-note {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--muted);
 }
 
 .toggle-chip {

@@ -597,9 +597,14 @@
         : (mode === 'signature' ? 'sig-vertical' : 'horizontal'),
       sizeMode: mode === 'before-after' ? 'cover-crop' : 'match-auto',
       gap: mode === 'signature' ? 10 : 12,
+      padding: null,
       radius: 0,
       bgColor: '#ffffff',
-      format: (mode === 'signature' || mode === 'pdf') ? 'image/jpeg' : 'image/jpeg',
+      filterPreset: 'none',
+      blendOpacity: 0.55,
+      blendMode: 'source-over',
+      outputMaxWidth: 0,
+      format: 'image/jpeg',
       quality: 0.92,
       maxKB: mode === 'signature' ? 50 : 0,
       labelA: mode === 'before-after' ? 'Before' : '',
@@ -770,10 +775,16 @@
     function updateRangeReadouts() {
       var gapVal = $('gap-val');
       if (gapVal) gapVal.textContent = state.gap + ' px';
+      var padVal = $('padding-val');
+      if (padVal) padVal.textContent = (state.padding != null ? state.padding : Math.round(state.gap * 0.75)) + ' px';
       var radVal = $('radius-val');
       if (radVal) radVal.textContent = state.radius + ' px';
       var qVal = $('quality-val');
       if (qVal) qVal.textContent = Math.round(state.quality * 100) + '%';
+      var mixVal = $('blend-mix-val');
+      if (mixVal) mixVal.textContent = Math.round(state.blendOpacity * 100) + '%';
+      var blendWrap = $('blend-controls-wrap');
+      if (blendWrap) blendWrap.hidden = getActiveLayout() !== 'blend';
 
       var baHandle = $('ba-slider-handle');
       var showSplitHandle = mode === 'before-after' && state.baView === 'split' && Boolean(state.imgA && state.imgB);
@@ -813,7 +824,7 @@
       }
 
       sizeEstimateTimer = setTimeout(function () {
-        var fmt = state.format || 'image/jpeg';
+        var fmt = state.format === 'application/pdf' ? 'image/jpeg' : (state.format || 'image/jpeg');
         var limit = state.maxKB > 0 ? state.maxKB : 0;
         Engine.encodeToTargetKB(previewCanvas, fmt, limit, state.quality).then(function (res) {
           var estEl = $('output-size-est');
@@ -885,8 +896,13 @@
         flipA: state.flipA,
         flipB: state.flipB,
         gap: state.gap,
+        padding: state.padding,
         radius: state.radius,
         bgColor: state.bgColor,
+        filterPreset: state.filterPreset,
+        blendOpacity: state.blendOpacity,
+        blendMode: state.blendMode,
+        outputMaxWidth: state.outputMaxWidth,
         badgePos: getActiveBadgePos(),
         labelA: state.labelA,
         labelB: state.labelB,
@@ -1133,6 +1149,92 @@
       state.bgColor = val;
     });
 
+    bindPillGroup('photo-filter-pills', ['data-filter', 'data-value'], function (val) {
+      state.filterPreset = val;
+    });
+
+    var customColorEl = $('bg-custom-color');
+    if (customColorEl) {
+      customColorEl.addEventListener('input', function () {
+        state.bgColor = customColorEl.value || '#ffffff';
+        var bgGroup = $('bg-color-pills');
+        if (bgGroup) {
+          qsa(bgGroup, 'button').forEach(function (b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
+        }
+        render();
+      });
+    }
+
+    var padEl = $('padding-range');
+    if (padEl) {
+      padEl.addEventListener('input', function () {
+        state.padding = Number(padEl.value || 0);
+        render();
+      });
+    }
+
+    var blendMixEl = $('blend-mix-range');
+    if (blendMixEl) {
+      blendMixEl.addEventListener('input', function () {
+        state.blendOpacity = Math.max(0.05, Math.min(1, Number(blendMixEl.value || 55) / 100));
+        render();
+      });
+    }
+
+    var blendModeEl = $('blend-mode-select');
+    if (blendModeEl) {
+      blendModeEl.addEventListener('change', function () {
+        state.blendMode = blendModeEl.value || 'source-over';
+        render();
+      });
+    }
+
+    var maxWidthEl = $('output-max-width');
+    if (maxWidthEl) {
+      maxWidthEl.addEventListener('change', function () {
+        state.outputMaxWidth = Math.max(0, Number(maxWidthEl.value || 0));
+        render();
+      });
+    }
+
+    function syncFormatUI(fmtVal) {
+      state.format = fmtVal;
+      var qEl = $('quality-range');
+      if (qEl) {
+        qEl.disabled = state.format === 'image/png';
+      }
+      var fmtSelect = $('export-format');
+      if (fmtSelect && fmtSelect.value !== fmtVal) {
+        for (var i = 0; i < fmtSelect.options.length; i++) {
+          if (fmtSelect.options[i].value === fmtVal) {
+            fmtSelect.value = fmtVal;
+            break;
+          }
+        }
+      }
+      var quickGroup = $('quick-format-pills');
+      if (quickGroup) {
+        qsa(quickGroup, 'button').forEach(function (b) {
+          var hit = (b.getAttribute('data-format') || b.getAttribute('data-value')) === fmtVal;
+          b.classList.toggle('active', hit);
+          b.setAttribute('aria-pressed', hit ? 'true' : 'false');
+        });
+      }
+      var dlBtn = $('btn-download');
+      if (dlBtn) {
+        if (!dlBtn.dataset.origLabel) dlBtn.dataset.origLabel = dlBtn.textContent;
+        dlBtn.textContent = fmtVal === 'application/pdf' ? 'Download Combined PDF' : dlBtn.dataset.origLabel;
+      }
+      refreshSizeEstimate();
+    }
+
+    bindPillGroup('quick-format-pills', ['data-format', 'data-value'], function (val) {
+      syncFormatUI(val);
+    });
+
     var sizeModeEl = $('size-mode');
     if (sizeModeEl) {
       if (sizeModeEl.tagName === 'SELECT') {
@@ -1166,12 +1268,7 @@
     var fmtEl = $('export-format');
     if (fmtEl) {
       fmtEl.addEventListener('change', function () {
-        state.format = fmtEl.value;
-        var qEl = $('quality-range');
-        if (qEl) {
-          qEl.disabled = state.format === 'image/png';
-        }
-        refreshSizeEstimate();
+        syncFormatUI(fmtEl.value);
       });
     }
 
@@ -1368,6 +1465,11 @@
         }
         state.maxKB = Math.max(0, Number(targetKbEl.value || 0));
       }
+      var dlBtn = $('btn-download');
+      if (dlBtn) {
+        if (!dlBtn.dataset.origLabel) dlBtn.dataset.origLabel = dlBtn.textContent;
+        dlBtn.textContent = fmtVal === 'application/pdf' ? 'Download Combined PDF' : dlBtn.dataset.origLabel;
+      }
       refreshSizeEstimate();
     }
     if (targetKbEl) {
@@ -1383,12 +1485,52 @@
       });
     }
 
-    // Download Combined Image
+    function exportPdfDownload() {
+      if (!state.imgA && !state.imgB) {
+        setStatusToast('Please add at least one photo before exporting PDF.', true);
+        return;
+      }
+      var pdfCanvas = makeCanvas(previewCanvas.width, previewCanvas.height);
+      var pCtx = pdfCanvas.getContext('2d');
+      pCtx.fillStyle = state.bgColor && state.bgColor !== 'transparent' ? state.bgColor : '#ffffff';
+      pCtx.fillRect(0, 0, pdfCanvas.width, pdfCanvas.height);
+      pCtx.drawImage(previewCanvas, 0, 0);
+
+      pdfCanvas.toBlob(function (jpegBlob) {
+        if (!jpegBlob) {
+          setStatusToast('Failed to encode PDF image stream.', true);
+          return;
+        }
+        jpegBlob.arrayBuffer().then(function (buf) {
+          var pdfBlob = Engine.buildPdfBlob(new Uint8Array(buf), pdfCanvas.width, pdfCanvas.height, {
+            paper: state.pdfPaper,
+            marginMm: state.pdfMargin
+          });
+          var url = URL.createObjectURL(pdfBlob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'join2photos-' + (mode === 'pdf' ? state.pdfPaper : mode) + '.pdf';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () {
+            URL.revokeObjectURL(url);
+          }, 1500);
+          setStatusToast('PDF downloaded (' + formatKB(pdfBlob.size) + ').', false);
+        });
+      }, 'image/jpeg', state.quality || 0.92);
+    }
+
+    // Download Combined Image (or 1-Click PDF when PDF selected)
     var btnDownload = $('btn-download');
     if (btnDownload) {
       btnDownload.addEventListener('click', function () {
         if (!state.imgA && !state.imgB) {
           setStatusToast('Please add at least one photo before downloading.', true);
+          return;
+        }
+        if (state.format === 'application/pdf') {
+          exportPdfDownload();
           return;
         }
         var fmt = state.format || 'image/jpeg';
@@ -1447,42 +1589,7 @@
     // Download PDF
     var btnPdf = $('btn-download-pdf');
     if (btnPdf) {
-      btnPdf.addEventListener('click', function () {
-        if (!state.imgA && !state.imgB) {
-          setStatusToast('Please add at least one photo before exporting PDF.', true);
-          return;
-        }
-        // Composite onto opaque white background for JPEG DCTDecode PDF stream
-        var pdfCanvas = makeCanvas(previewCanvas.width, previewCanvas.height);
-        var pCtx = pdfCanvas.getContext('2d');
-        pCtx.fillStyle = state.bgColor && state.bgColor !== 'transparent' ? state.bgColor : '#ffffff';
-        pCtx.fillRect(0, 0, pdfCanvas.width, pdfCanvas.height);
-        pCtx.drawImage(previewCanvas, 0, 0);
-
-        pdfCanvas.toBlob(function (jpegBlob) {
-          if (!jpegBlob) {
-            setStatusToast('Failed to encode PDF image stream.', true);
-            return;
-          }
-          jpegBlob.arrayBuffer().then(function (buf) {
-            var pdfBlob = Engine.buildPdfBlob(new Uint8Array(buf), pdfCanvas.width, pdfCanvas.height, {
-              paper: state.pdfPaper,
-              marginMm: state.pdfMargin
-            });
-            var url = URL.createObjectURL(pdfBlob);
-            var a = document.createElement('a');
-            a.href = url;
-            a.download = 'join2photos-' + state.pdfPaper + '.pdf';
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-            setTimeout(function () {
-              URL.revokeObjectURL(url);
-            }, 1500);
-            setStatusToast('PDF downloaded (' + formatKB(pdfBlob.size) + ').', false);
-          });
-        }, 'image/jpeg', 0.92);
-      });
+      btnPdf.addEventListener('click', exportPdfDownload);
     }
 
     // Startup sequence

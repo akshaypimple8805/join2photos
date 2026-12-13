@@ -1,9 +1,9 @@
-const CACHE_NAME = "join2photos-771413b3";
+const CACHE_NAME = "join2photos-b127721f";
 const PRECACHE = [
   "/",
-  "/styles.css?v=771413b3",
-  "/js/canvas-engine.js?v=771413b3",
-  "/js/photo-ui.js?v=771413b3",
+  "/styles.css?v=b127721f",
+  "/js/canvas-engine.js?v=b127721f",
+  "/js/photo-ui.js?v=b127721f",
   "/site.webmanifest"
 ];
 
