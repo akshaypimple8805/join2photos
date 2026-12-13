@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Фото у PDF</a>
         <a href="/before-and-after-photo-maker/">Перед і Після</a>
         <a href="/photo-and-signature-joiner/">Фото + Підписка</a>
-        <a href="#join-guide">Руководство</a>
+        <a href="#join-guide">Як це працює</a>
         <a href="/contact/">Контакти</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Виберіть або Перетягніть 2 Фото</h2>
+            <h2 class="panel-title">1. Виберіть або перетягніть 2 фото</h2>
             <span class="privacy-badge">100% Локальний браузер Canvas</span>
           </div>
 
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Виберіть Рамку Макету</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Виберіть Рамку Макету">
+              <span class="control-label">2. Виберіть рамку компонування</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Виберіть рамку компонування">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Бок о бік</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Зверху і знизу</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">Квадрат 2-в-1 (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Накладання / Надперекладання</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Змішування / Накладення</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">Передня і задня сторони картки</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Мікс Накладання (%)</label>
+                  <label class="control-label" for="blend-mix-range">Міксність накладання (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Стиль Накладання</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>М&#x27;яке Надперекладання</option>
-                  <option value="screen">Світлення / Смішний Надперекладання</option>
-                  <option value="multiply">Глибокий Надперекладання</option>
+                  <option value="source-over" selected>Плавне подвійне випромінювання</option>
+                  <option value="screen">Світлення / Смішний зміш</option>
+                  <option value="multiply">Глибокий множинний зміш</option>
                   <option value="overlay">Висококонтрастне Надперекладання</option>
                 </select>
               </div>
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">Максимальна ширина (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Повний HD (до 2000 px)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1920">1920 px (Повна HD)</option>
+                      <option value="1200">1200 px (Блог / Соціальні мережі)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Легке для вебу)</option>
                     </select>
                   </div>
                 </div>
@@ -300,11 +300,11 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Підпис Фото 1</label>
+                    <label class="control-label" for="label-a">Підпис фото 1</label>
                     <input id="label-a" class="studio-input" type="text" value="" placeholder="Підпис 1 (наприклад. До / Вперед)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Підпис Фото 2</label>
+                    <label class="control-label" for="label-b">Підпис фото 2</label>
                     <input id="label-b" class="studio-input" type="text" value="" placeholder="Підпис 2 (наприклад. Після / Назад)">
                   </div>
                 </div>
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Швидкий довідник</h2>
+      <h2 class="toc-title">Теми, що розглянуто</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Злиття зображень поруч, знизу вгору, фрейм 2-в-1 або Blend</a></li>
         <li><a href="#sec-aspect">2. Об&#x27;єднання зображень без обрізання або втрати якості (Математика відповідності аспектів)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Повний керівництво з злиття фото: поруч, вертикачно, двоповерхове фрейм або Blend</h2>
-      <p>Об&#x27;єднання двох зображень в один чистий кадр займає секунди без встановлення додатків або реєстрації. Чи ви хочете об&#x27;єднати дві фотографии поруч для Instagram або WhatsApp DP, злити портрети пари, об&#x27;єднати передню та задню сторони ID-картки в один PDF або змінити розмір фото та підпису до 20 КБ або 50 КБ, Join2Photos обробляє кожен піксель локально всередині HTML5 Canvas. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Розроблено та перевірено Акшаем Пімплом за допомогою HTML5 Canvas 2D compositing, чистого JavaScript бінарного пошуку стиснення за КБ та геометрії PDF ISO 216 / ID-1 в міліметрах. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Як об&#x27;єднати два онлайн-фото безкоштовно (бічно-боку, змішування, PDF &amp; KB)</h2>
+      <p>Об&#x27;єднання двох зображень в один чистий кадр займає секунди без встановлення додатків або реєстрації. Чи ви хочете об&#x27;єднати дві фотографии поруч для Instagram або WhatsApp DP, злити портрети пари, об&#x27;єднати передню та задню сторони ID-картки в один PDF або змінити розмір фото та підпису до 20 КБ або 50 КБ, Join2Photos обробляє кожен піксель локально всередині HTML5 Canvas. Чи не важливо, чи об&#x27;єднуєте ви зображення без втрати якості, створюєте рамку для об&#x27;єднання двох фото, розміщуєте два зображення поруч для Instagram Stories або стискаєте об&#x27;єднаний документ до 20 КБ або 50 КБ, кожен макет і формат експорту працюють миттєво без реєстрації.</p>
+      <p><strong>Автор та перевірка:</strong> Розроблено та перевірено Акшаем Пімплом за допомогою HTML5 Canvas 2D compositing, чистого JavaScript бінарного пошуку стиснення за КБ та геометрії PDF ISO 216 / ID-1 в міліметрах. (<a href="/about/">Про методологію та Canvas</a>)</p>
 
       <h2 id="sec-layouts">1. Злиття зображень поруч, знизу вгору, фрейм 2-в-1 або Blend</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Обирайте Side by Side (горизонтально) для порівняння двох портретів або знімків продуктів, Top &amp; Bottom (вертикальне зшивання) для широких знімків екрану та подвійних квитанцій, 2-in-1 Square (1:1) для Instagram та WhatsApp DP, Blend / Overlay для подвійних експозицій у стилі пар або накладання одного фото на інше, а також ID Card Front &amp; Back для чистих аркушів документів.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Геометрія виходу</th>
+              <th>Ідеальна пара фото</th>
+              <th>Рекомендоване налаштування експорту</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Бічно (горизонтально)</strong></td><td>Ліва та права смужка з однаковою висотою</td><td>Портрети, образи, знімки «до і після»</td><td>Від 8 до 16 пікселів білого або слонової кісті зазору</td></tr>
+            <tr><td><strong>Верх і низ (вертикально)</strong></td><td>Верхня та нижня частина з однаковою шириною</td><td>Широкі пейзажі, скріншоти чатів, чеки</td><td>Від 10 до 20 пікселів білого або темносірого</td></tr>
+            <tr><td><strong>Квадрат 2-в-1 (1:1)</strong></td><td>Збалансований кадр 1200 x 1200 пікселів</td><td>Дві фотографії в одному кадрі для Instagram або WhatsApp DP</td><td>Зазор від 16 до 24 пікселів, ширина 1080 або 1200 пікселів</td></tr>
+            <tr><td><strong>Злиття / накладання (подвійна експозиція)</strong></td><td>Вирівняний шаровий композит з фотографій</td><td>З&#x27;єднання фото пар, накладення логотипу-водяного знаку, сонцевий зміш</td><td>55% непрозорість, Стиль Suave Mix або Screen</td></tr>
+            <tr><td><strong>Передня та обернена сторона ID-картки</strong></td><td>1011 x 638 px плитки CR80 (відносне 300 dpi)</td><td>Aadhaar, PAN, водіве licence, страховые карти</td><td>20 px проміжок + інструмент 1-Клік PDF або A4 PDF</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>Коли використовувати 2 фото у одному кадрі (1:1 Квадрат)</h3>
+          <p>Соціальні ленти обрізають сверхширокі горизонтальні з&#x27;єднання до вузьких смуг. Розміщення двох вертикальних портретів поруч у квадратному кадрі 1200 x 1200 пікселів заповнює екрани мобільних пристроїв без незручних чорних смуг.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Коли використовувати прозорі PNG-підкладки</h3>
+          <p>З&#x27;єднуєте виріджени продукції, підписи або брендові логотипи? Виберіть Прозорі під час вибору Фон рамки та переключіть Формат експорту на PNG (Без втрат / Alpha), щоб не з&#x27;явився ніякий твердий квадрат поза вашим мистецтвом.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Об&#x27;єднання зображень без обрізання або втрати якості (Математика відповідності аспектів)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Коли об&#x27;єднуєте два фото з різними розмірами, прості комбінери часто непроорієнтовано розтягують одне фото або залишають великі порожні кроки на швові. Join2Photos пропонує три детерміновані режиму масштабування, щоб ви залишали повний контроль над кожним пікселем:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Авто-підбір З&#x27;єднувальника (Без обрізання):</strong> Режим за замовчуванням для бокових та вертикальних з&#x27;єднань. Для горизонтальних розкладок обидва зображення масштабуються пропорційно, щоб поділити рівно однаковий висоту у пікселях; для вертикальних розкладок , поділити рівно однакову ширину у пікселях. Жодних пікселів не обрізає обличчя, текст або горизонти.</li>
+        <li><strong>Оригінальні нативні пікселі:</strong> Малює Фото 1 та Фото 2 з точними незмінними шириною та висотою, по центру всередині кадра. Зручно для піксель-арту спрайтів, знімків екрана моніторів однакової роздільності або технічних звітів про помилки, де інтерполяція не повинна впливати на гострий текст.</li>
+        <li><strong>Рівні обрізовані плитки:</strong> Використовує централізоване накриття (cover-cropping), щоб обидва слоти займають ідентичні прямокутники ширини та висоти. Найкраще під час об&#x27;єднання широкого фото 16:9 з квадратним 1:1 для симметричних плиток Instagram або &#x27;Before/After&#x27;.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Приклад з успішним підбором З&#x27;єднувальника (4:3 Схова + 9:16 Портрет телефону, поруч):</strong><br>
+        Фото 1 = 4000 x 3000 px (Схова 1.333) | Фото 2 = 1080 x 1920 px (Схова 0.5625)<br>
+        Цільова збіжна висота (обмежену 2000 px max краєм для швидкості) = 2000 px<br>
+        <code>Фото 1 Масштаб = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>Фото 2 Масштаб = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>З 12 px проміжком + 9 px зовнішнім падінгом: Загальний Канвас = 3822 x 2018 px (чітке вирівнювання верхніх та нижніх країв, zero cropped heads).</code>
       </div>
 
       <h2 id="sec-dpi">3. Зміна розміру злитих фото до 20 KB, 50 KB, 100 KB та вибір JPG, PNG, WebP або PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Цифрові зображення не мають фізичних дюймів, доки принтер або переглядач PDF не відобразить пікселі на папері за допомогою точок на дюйм (DPI). Ділення піксельної ширини на 300 DPI дає ширину чіткого фото-лабораторного друку в дюймах, тоді як спільний доступ на екрані залежить виключно від розмірів пікселів та формату стиснення.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Формула розміру друку: Ширина друку (дюймів) = Ширина полотна (пікселів) / Цільове DPI</code><br>
+        <code>А4 повна сторінка @ 300 DPI: 8,27 дюйма x 11,69 дюйма = 2480 x 3508 пікселів</code><br>
+        <code>Картка CR80 (85,6 x 54 мм) @ 300 DPI: (85,6 / 25,4) * 300 = 1011 x 638 пікселів</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Формат експорту</th>
+              <th>Тип стиснення</th>
+              <th>Прозорість (альфа-канал)</th>
+              <th>Найкращий варіант використання</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>З втратами (ползунок від 15% до 100%)</td><td>Ні (заповнює твердим фоном)</td><td>Фотографії камери, завантаження на іспити до 50 КБ, вкладення до електронної пошти</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Без втрат DEFLATE</td><td>Так (повний 8-бітовий альфа-канал)</td><td>Знімки екрана з текстом, об&#x27;єднані логотипи PNG, прозорі наклейки</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Сучасне з втратами або без втрат</td><td>Так (підтримується альфа-канал)</td><td>Швидка графіка для блогу, легкі веб-портфоліо (на 25%–35% менше, ніж JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/злиття-2-фото-u-pdf/)</strong></td><td>Вбудований DCTDecode JPEG XObject</td><td>Не (векторна сторінка MediaBox)</td><td>Друк на передній та обертовій стороні А4, US Letter або точні 85.6 мм картка</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Межове злиття фото на Canvas проти завантаження на сервер та сайтів з входом</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Найпопулярніші онлайн-з&#x27;єднувачі фото завантажують обидва ваші зображення на віддалений сервер для запуску скриптів ImageMagick або PHP GD у хмарному середовищі. Це додає затримку мережі, відкриває особисті сім&#x27;ї фото або скани документів у логах сторонніх серверів і часто блокує сучасні формати за платіжними планами.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>Здатність</th>
+              <th>Join2Photos (Локальний Canvas)</th>
+              <th>Наслідувані серверні завантажувачі (PineTools / IMGonline)</th>
+              <th>Суitys акаунтів (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Де обробляються зображення</strong></td><td>100% локальний HTML5 Canvas у RAM браузера</td><td>Завантажено на віддалене сховище серверів</td><td>Завантажено на серверні робочі простори у хмарі</td></tr>
+            <tr><td><strong>Акаунт або стіна входу</strong></td><td>Жодного (зéro підписка)</td><td>Жодного, але густий рекламний шум</td><td>Обов&#x27;язковий безкоштовний або платний акаунт</td></tr>
+            <tr><td><strong>Політика водяних знаків</strong></td><td>Жодних водяних знаків при будь-якому експорті</td><td>Зазвичай жодних, застаріла інтерфейс 2018 року</td><td>Водяні знаки на преміум-шаблонах/експортах</td></tr>
+            <tr><td><strong>Вбудовані PDF та інструменти KB Екзамену</strong></td><td>Так (PDF A4/ID + двійковий пошук 20/50 КБ)</td><td>Розділити відключені сторінки</td><td>Немає обмежувача двійкового пошуку КБ для екзамену</td></tr>
+            <tr><td><strong>Миттєва демо, заміна та вставка Ctrl+V</strong></td><td>Так, працює відразу після завантаження</td><td>Лише ручний вибір файлу, без попереднього перегляду</td><td>Потрібно створити порожній полотно проєкту</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. Злиття 2 фото на iPhone, Android, Samsung, WhatsApp та Windows (Без додатку)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Вам не потрібний Photoshop, додатки з Google Play, заповнених рекламою колажі, або таблиці Microsoft Word, щоб злити два зображення чисто. Сучасні мобільні та десктопні браузери підтримують локальне композітинг через Canvas прямо з вашої фотогалереї або буферу обміну:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone та iPad (Safari / Apple Photos):</strong> Натисніть Фото 1, оберіть Бібліотеку фото, виберіть перше зображення, потім натисніть Фото 2. Оскільки фото iPhone HEIC автоматично декодуються всередині Safari у пікселі Canvas, ви можете об&#x27;єднати два фото iPhone поруч і експортувати універсальний JPG або PDF без встановлення Скорочень.</li>
+        <li><strong>Android та Samsung Galaxy (Chrome):</strong> Натисніть кожне місце завантаження, щоб отримати фото з Google Photos, Samsung Gallery або папки Завантаження. На відміну від фіксованої сітки колажу Samsung Gallery, Join2Photos зберігає повну роздільну здатність і дозволяє обертати, дзеркально відображати, міняти місцями місця або обмежувати розмір файлу в КБ.</li>
+        <li><strong>Windows 10 / 11 та macOS (вставка з буфера обміну):</strong> Зробити скріншот двох вікон або фрагментів документів за допомогою Win + Shift + S на Windows або Cmd + Ctrl + Shift + 4 на Mac, натиснути на будь-яке місце в Join2Photos, а потім натиснути Ctrl + V (або Cmd + V) два рази. Кожне зображення з буфера обміну автоматично потрапляє у наступне вільне місце.</li>
       </ul>
 
       <h2 id="sec-exams">6. Злиття PDF ID-карток, злиття фото пар та специфікації фото до паспорту + підпису</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Портали пошуку роботи, адемічні admission та банківські форми KYC часто просять поєднати два окремі файли у один пакет, або як одне зображення + підпис у обмеженому розмірі КБ, або як передній та задній сторони PDF-ID. Замість спроб і помилок з налаштування якості JPEG, використовуйте наші спеціалізовані workflows:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Вимога робочого процесу / порталу</th>
+              <th>Маршрут спеціалізованого інструменту</th>
+              <th>Цільові розміри / папер</th>
+              <th>Вбудована автоматизація</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>Фото та підпис для екзамену SSC / UPSC</strong></td><td><a href="/photo-and-signature-joiner/">Об&#x27;єднання фото та підпису</a></td><td>560 x 960 пікселів або 500 x 650 пікселів</td><td>Білений папер + двійковий пошук ліміту 20 КБ / 50 КБ / 100 КБ</td></tr>
+            <tr><td><strong>PDF передньої та задньої сторони картки</strong></td><td><a href="/combine-2-photos-to-pdf/">Об&#x27;єднати 2 фото в PDF</a></td><td>А4 портрет, US Letter або 85,6 x 54 мм</td><td>Чистий JS записувач PDF 1.4 з полями друку 0 / 10 / 20 мм</td></tr>
+            <tr><td><strong>Соціальний / Розділення перетворення</strong></td><td><a href="/before-and-after-photo-maker/">Бefore &amp; After Photo Maker</a></td><td>Авто, 1:1, 4:5 Instagram, 16:9</td><td>Інтерактивний розділ-перемикач перегляду + чисті значки Before/After</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Сім помилок при злитті двох фото, які призводять до розмитих країв або відмов</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>Пара маленького фото- miniature 300 px з фото камери 4000 px:</strong> Масштабування маленького скріншоту призводить до видимого піксації. завжди починайте з оригінальних файлів камери або сканера, якщо це можливо.</li>
+        <li><strong>Експорт логотипів з прозорістю як JPG:</strong> JPG не має каналу альфа- kanal та конвертує прозорі пікселі у тверді білі або чорні. Перемикайте Формат виводу на PNG, якщо вибираєте Прозорі фону.</li>
+        <li><strong>Забування обернутих сканів телефоном:</strong> Скановані ID або підписи, зроблені боком, потрібують швидкого натискання Обернути 90° перед об&#x27;єднанням, щоб перевідники та сканERY OCR читали текст праворуч.</li>
+        <li><strong>Завантаження сірих паперів з тіні за підписами:</strong> Тіні смартфонів перетворюють біле папер у темно-сірий. Використовуйте перемикач Clean Gray Paper Background у Photo + Signature Joiner, щоб порогові пікселі паперу очистити до #ffffff. (<a href="/photo-and-signature-joiner/">Об&#x27;єднання фото та підпису</a>)</li>
+        <li><strong>Примусове розміщення фото 4:3 у вузький slot 9:16 з Cover Crop:</strong> Cover crop обрізає краї чисто для художніх плиток, але для ID-карт або сертифікатів завжди залишайте активним Auto-Match Seam (Без обрізання), щоб кути numbers не були обрізані.</li>
+        <li><strong>Стиснення файлів PNG для досягнення ліміту порталу 50 KB:</strong> PNG безвтратовий і рідко стискається нижче 150 KB для справжніх фотографій. Вибирайте JPG (або WebP для вебу) завжди, коли увімкнено Target Max Size (KB).</li>
+        <li><strong>Надсилання приватних Aadhaar, водівельних посвідчень або банківських карт до конвертерів у хмарі:</strong> Локальні інструменти Canvas у браузері дають ідентичні або яскравіший результат без завантаження документів ідентичності на зовнішні сервери.</li>
       </ol>
     </article>
 

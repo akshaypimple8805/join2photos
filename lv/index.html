@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Photo to PDF</a>
         <a href="/before-and-after-photo-maker/">Before &amp; After</a>
         <a href="/photo-and-signature-joiner/">Photo + Signature</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">How It Works</a>
         <a href="/contact/">Contact</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Ievēliet vai Ierakstiet 2 Fotos</h2>
+            <h2 class="panel-title">1. Pick or Drop 2 Photos</h2>
             <span class="privacy-badge">100% vietējais pārlūka Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Photo 1 (Left or Top)</span>
-              <span class="slot-hint">Nospiediet, ierakstiet vai Ctrl+V ieklevietojiet</span>
+              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Foto 2 (Pašā labi vai zemāk)</span>
-              <span class="slot-hint">Nospiediet, ierakstiet vai Ctrl+V ieklevietojiet</span>
+              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Ievēliet Rāmu Izmēru</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Ievēliet Rāmu Izmēru">
+              <span class="control-label">2. Choose Layout Frame</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Choose Layout Frame">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Pārvietoties Līdz sevi</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Augšup un zemāk</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-in-1 kvadrāts (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Izmēšana / Pārklājums</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Blend / Overlay</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">ID karte Priekš un Atrāk</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Pārklājuma Miksēšanas Opacitāte (%)</label>
+                  <label class="control-label" for="blend-mix-range">Overlay Mix Opacity (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Izmēšanas Stils</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Smooth Double Exposure</option>
-                  <option value="screen">Lighten / Screen Mix</option>
-                  <option value="multiply">Deep Multiply Mix</option>
+                  <option value="source-over" selected>Smootha dubultsexpoze</option>
+                  <option value="screen">Skaidrotā / Screen Mix</option>
+                  <option value="multiply">Dzīmīgā / Multiply Mix</option>
                   <option value="overlay">High-Contrast Overlay</option>
                 </select>
               </div>
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">Lielākais izmērs (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Nativs Full HD (Līdz 2000 px)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1920">1920 px (Pilns HD)</option>
+                      <option value="1200">1200 px (Blogi / Sociālā tīmeklis)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Laiets interneta vietnei)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Foto 1 Apraksts</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Apraksts 1 (piemēram, Pirms / Priekšā)">
+                    <label class="control-label" for="label-a">Photo 1 Caption</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Caption 1 (e.g. Before / Front)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Foto 2 Apraksts</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Apraksts 2 (piemēram, Pēc / Aiz)">
+                    <label class="control-label" for="label-b">Photo 2 Caption</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Caption 2 (e.g. After / Back)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Ātra pārejas vedlis</h2>
+      <h2 class="toc-title">Viena un otra tēmas</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Savienojiet attēlus blakus, virs un zem, 2-1 rāmis vai savienojiet</a></li>
         <li><a href="#sec-aspect">2. Apvienojiet attēlus bez noķerēšanas vai kvalitātes zaudēšanas (aspektu atbilstības matemātika)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Pilna foto savienošanas pamācība: blakus, savienošana, mobilo padomiem un portāla izmēriem</h2>
-      <p>Savienojot divas attēlas vienā sīkā ramu, nepieciešama neviens programma instalācija vai reģistrācija. Vai jums ir jāvieno divas attēli pusi pusi Instagrammam vai WhatsApp profila attēlam, kopīgi pārtraucas pāreņi vai savieno ID kartes pirmajā un pēdējā pusē 1 PDF failā, vai izmaina attēla un apzīmējuma izmēru līdz 20 KB vai 50 KB, Join2Photos apstrādā katru pikselu lokāli HTML5 Canvas ārā. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Izveidojies un pārbaudīts Akshay Pimple izmantojot HTML5 Canvas 2D kompoziēšanu, pura JavaScript binary-search kompresiju un ISO 216 / ID-1 milimetru PDF geometriju. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Kā savienot divas fotografijas Interneta brīdī (pārvietojies, dubultsexpoze, PDF &amp; KB)</h2>
+      <p>Savienojot divas attēlas vienā sīkā ramu, nepieciešama neviens programma instalācija vai reģistrācija. Vai jums ir jāvieno divas attēli pusi pusi Instagrammam vai WhatsApp profila attēlam, kopīgi pārtraucas pāreņi vai savieno ID kartes pirmajā un pēdējā pusē 1 PDF failā, vai izmaina attēla un apzīmējuma izmēru līdz 20 KB vai 50 KB, Join2Photos apstrādā katru pikselu lokāli HTML5 Canvas ārā. Vai nu mēģināt savienot attēlus bez kvalitātes zaudēšanai, veidot divu foto kadrā, novietot divus attēlus blakus Instagram stāstiem vai samazināt dokumenta savienojumu līdz 20 KB vai 50 KB, katra izkārtojums un eksporta formāts darbojas momentāli bez reģistrācijas.</p>
+      <p><strong>Autors &amp; Verifikācija:</strong> Izveidojies un pārbaudīts Akshay Pimple izmantojot HTML5 Canvas 2D kompoziēšanu, pura JavaScript binary-search kompresiju un ISO 216 / ID-1 milimetru PDF geometriju. (<a href="/about/">Par mums un Canvas metodoloģija</a>)</p>
 
       <h2 id="sec-layouts">1. Savienojiet attēlus blakus, virs un zem, 2-1 rāmis vai savienojiet</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Izvēlieties Blakus (horizontāli), ja salīdzināt divus portretus vai produktu attēlus, Augšā un apakšā (vertikāla savienošana) plašiem ekrānuzņēmumiem un diviem kvītiem, 2-in-1 kvadrāts (1:1) Instagram un WhatsApp DP, Blend / Overlay divu foto dubeltexpoziācijas izmiksiem vai vienas attēla pievienošanai citam, un ID karte priekš un puse tīrām dokumentu lapām.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Izrakstu geometrija</th>
+              <th>Ideālā foto pāre</th>
+              <th>Rekomendēta izraksta iestatījums</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Pārvietojies (Horizontal)</strong></td><td>Atrastās augstuma kreisā un labā stripi</td><td>Portrēti, iznīmeņi, pirms/pēc uzskaites attēli</td><td>8 līdz 16 px balts vai ivoirs atstarpe</td></tr>
+            <tr><td><strong>Viena un otra (Vertikāli)</strong></td><td>Platuma savienots augšējais + apakšējais stāvs</td><td>Platumi landskapas, čata ekrānuzņēmumi, kvīti</td><td>10 līdz 20 px balta vai tumši pelēka</td></tr>
+            <tr><td><strong>2-vienā kvadrāts (1:1)</strong></td><td>1200 x 1200 px balstīts rāmis</td><td>2 fotos 1 rāmā Instagram / WhatsApp DP</td><td>16 līdz 24 px atstarpes, 1080 vai 1200 px platums</td></tr>
+            <tr><td><strong>Mēšanai / pārklāšanai (Dubulteksponācija)</strong></td><td>Līdzots slāņu foto kompozīts</td><td>Dāvas foto savienotājs, ūdenszīmes logotipa pārklājums, saulesliekuma miksēšana</td><td>55% opacitāte, Pielīdzots miksēšanas vai Screen stils</td></tr>
+            <tr><td><strong>ID karte priekšējā un apakšējā puse</strong></td><td>1011 x 638 px CR80 plokštes (300 DPI attiecība)</td><td>Aadhaar, PAN, braukšanasļaujas, apdrošināšanas kartes</td><td>20 px atstarpes + 1-klikšķa PDF vai A4 PDF rīks</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>Kad lietot 2 fotos 1 rāmā (1:1 kvadrāts)</h3>
+          <p>Sociālie kanāli krājuma ultraplatuma horizontālie savienojumi krājumi uz smalkām joslām. Divu vertikālo portretu ievietošana malā malā 1200 x 1200 px kvadrāta rāmi aizpilda mobilo ekrānus tīrīgi bez neērtām krāpām.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Kad lietot Transparent PNG Padding</h3>
+          <p>Savienojat divu produktu izkarpējumus, parakstus vai brendu logotipus? Atlasiet Transparent Frame Background un nomainiet Export Format uz PNG (Lossless / Alpha), tāpēc jūsu mākslas darbam zaudē neviens solidā kastes.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Apvienojiet attēlus bez noķerēšanas vai kvalitātes zaudēšanas (aspektu atbilstības matemātika)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Kad apvieno divas fotogrāfijas ar dažādiem izmēriem, neizmantojamie savienotāji vienkārši uzstāda vienu fotogrāfu neprātīgi vai atostājā ir lielas tukšas posms. Join2Photos piedāvā trīs noteiktos skalēšanas režīmus, lai jūtu saglabātu pilnu kontroli par katru pikseli:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Auto-Match Seam (No Cropping):</strong> Standarta režīms puse pusi un vertikālajiem apvienojumiem. Horizontalās laidotās fotogrāfijas proporcionaliski skalējas, lai dalītos precīzi vienādā augstuma pikseli; vertikālajās laidotās fotogrāfijas , vienādā platuma pikseli. Nulle pikslu ir izņemta faciem, tekstam vai horizontiem.</li>
+        <li><strong>Izvirktie nativālie pikseli:</strong> Zīmē Foto 1 un Foto 2 to neapstrādātajā platuma un augstumā centrēti rāmā. Noderīgi pikselmākslas spraitiņiem, vienāda monitora UI ekrānuzņēmumiem vai tehniskajiem kļūdu ziņājumiem, kur interpolācija nedrīkst doties pie asaru teksta.</li>
+        <li><strong>Vienādi izkroptie plokšņi:</strong> Izmanto centrētu pārkrošanas metodi, tā abas vietnes aizņem vienāda platuma un augstuma taisnstūris. Labi, kopojot plašu 16:9 foto ar kvadrātu 1:1 foto, veidojot simetriskus Instagram vai pirms/pēc plokšņus.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Darbojošais šķērsvienības piemērs (4:3 horizontāls + 9:16 telefona portrets, blakus):</strong><br>
+        Foto 1 = 4000 x 3000 px (attālums 1.333) | Foto 2 = 1080 x 1920 px (attālums 0.5625)<br>
+        Mērķa vienāda augstums (ierobežots ar 2000 px maksimālo malu ātrumam un skaidumam) = 2000 px<br>
+        <code>Foto 1 masstābots = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>Foto 2 masstābots = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>Ar 12 px atstarpi + 9 px ārējā ievades: Kopējais platns = 3822 x 2018 px (precīzi vienādi augšējie un apakšējie malas, bez nokrūstumiem).</code>
       </div>
 
       <h2 id="sec-dpi">3. Mainiet savienotos foto izmēru uz 20 KB, 50 KB, 100 KB un izvēlieties JPG, PNG, WebP vai PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Digitālie attēli nav fiziskie collas, līdz drukātājs vai PDF skatītājs mapi pikseļus uz papīru, izmantojot Dots Per Inch (DPI). Pikseļu platuma dalīšana ar 300 DPI saka krāsainās fotografijas drukāšanas platuma collās, bet ekrāna kopīgošana atkarīga tikai no pikseļu izmēriem un kompresijas formātu.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Izprintēšanas formula: Printētais platums (in) = Platna platums (px) / Mērķa DPI</code><br>
+        <code>A4 pilna lapa @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>CR80 ID karte (85.6 x 54 mm) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Eksporta formāts</th>
+              <th>Saspēšanas tips</th>
+              <th>Pārdrošība (Alfa)</th>
+              <th>Labākais lietojums</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Zaude (15% līdz 100% slīdnis)</td><td>Nē (aizpilda krāsotu fona)</td><td>Kamera foto, eksāmena augšupielādes līdz 50 KB, e-pasta pielikumi</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Jā (pilns 8-bitu alfa kanāls)</td><td>Ekraņuzņēmumi ar teksta, savienoti PNG logi, pārspaidīgi stikeri</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Jā (alpha atbalsts)</td><td>Ātra blogu grafika, svītras tīmekļa portfole (25% līdz 35% mazāks par JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>Nē (vektorlapa MediaBox)</td><td>ID kartes priekšējās un pakaļējās puses drukāšana A4, US Letter vai precīzam 85,6 mm kartes mērogam</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Lokālais kanvas foto savienotājs pret servera augšupielādi un pieteikšanās vietām</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Visbiežāk augstrakārtās online foto apvienotāji augšupielādē abas savas attēles uz atslēgu serveri, lai palaistu ImageMagick vai PHP GD skriptus debesis. Tas pievieno tīzes upload latenci, izpaplašā privātās saimnieciskās attēli vai valdības ID skāni trešajiem servera logiem, un bieži aizliek modernu formātus maksas plānotajiem.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>Iespēja</th>
+              <th>Join2Photos (Lokālais Canvas)</th>
+              <th>Senākie servera augšupielādeji (PineTools / IMGonline)</th>
+              <th>Kontu pakalpojumi (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Kur attēli tiek apstrādāti</strong></td><td>100% lokāls HTML5 Canvas pārlūka RAM</td><td>Augšupielādēti uz attālināta servera glabāšanas</td><td>Augšupielādēti uz mākslas serveriem</td></tr>
+            <tr><td><strong>Lietotāja vai loga sienas</strong></td><td>Vienaikā (nolūkli)</td><td>Vienaikā, bet daudz reklāmām</td><td>Obligāti jābūt brīdī vai maksas kontam</td></tr>
+            <tr><td><strong>Vandzīmju politika</strong></td><td>Vandzīmju nav jebkādā izkārtošanā</td><td>Vandzīmju nav, aizstājies 2018. gada UI</td><td>Vandzīmju tikai premium šabloniem/izkārtošanā</td></tr>
+            <tr><td><strong>Iegūtā PDF un KB rīki</strong></td><td>Jā (A4/ID PDF + 20/50 KB meklēšana)</td><td>Aizstājušies atsevišķi lapa</td><td>Nav bināro meklēšanas KB ierobežojums</td></tr>
+            <tr><td><strong>Instants demo, mainīšana un Ctrl+V ievietošana</strong></td><td>Jā, darbojas sevišķi laodā</td><td>Tikai faila izvēle, nepieciešama live demo</td><td>Skatītāju projekta bošo izveide</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. Savienojiet 2 fotos uz iPhone, Android, Samsung, WhatsApp un Windows (bez lietotnes)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Nav nepieciešams Photoshop, reklāmām aizpildītās trešās partijas Play Store collage aplikācijas vai Microsoft Word tabulas, lai neatvaizotu divas attēles vienkāršāgi. Katra šodienīga mobilā un datora pārlūkprogramma atbalsta lokālā Canvas apvienošanu tiešo attēlu bibliotēku vai papildinformācijas lauku:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Nospiediet Foto 1, izvēlieties Fotogrammu bibliotēku, atlasiet pirmo attēlu, tad nospiediet Foto 2. Jo iPhone HEIC attēli automātiski dekodējas Safari platnē Canvas pikseļos, varat savienot divus iPhone attēlus blakus un eksportēt universālu JPG vai PDF, neinstalējot Shortcuts.</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Nospiediet katru augšupielādes lauku, lai iegūtu attēlus no Google Photos, Samsung Gallery vai lejupielādes mapes. Pretī Samsung Gallery fiksētajam kolažu rūtī, Join2Photos saglabā pilnu izšķirtspēju un ļauj pagriezt, atspoguļot, nomainīt vietas vai ierobežot faila lielumu kilobaitos.</li>
+        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Iegūst divas logu vai dokumenta sniegto fragmentu Windows sadažospiedieniem Win + Shift + S vai Mac sadažospiedieniem Cmd + Ctrl + Shift + 4, noklikšķiniet uz kādam vietā Join2Photos un spiediet Ctrl + V (vai Cmd + V) divreiz. Katrs klipjera attēls aizliekas tieši uz nākamo bošu slotu.</li>
       </ul>
 
       <h2 id="sec-exams">6. ID karstes PDF savienošana, pašu savienošana un eksamēta foto + paraksta specifikācijas</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Iesākšanas portāli, universitātes ievērtējumi un bankas KYC forms bieži prasa kandidātu savienot divas atsevišķas failus vienā nosūtījumā, kā arī kā viena attēla + pieredzes attēls atbilstībai atspējas kilobajta ierobežojuma vai kā pirmajā un pēdējā ID kartei PDF. Izmantojot mūsu specializētos darbības ciklos, nepieciešams neizmantojot JPEG kāliberu sildīšanas ierakstīšanas ieteikumiem.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Darba plūsma / Portāla prasības</th>
+              <th>Iekārtas maršruts</th>
+              <th>Mērķa izmēri / papīrs</th>
+              <th>Ievietotā automatizācija</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / eksāmens foto + paraksts</strong></td><td><a href="/photo-and-signature-joiner/">Foto un Paraprakstes Savienotājs</a></td><td>560 x 960 px vai 500 x 650 px</td><td>Papīra balzētājs + binārā meklēšana 20 KB / 50 KB / 100 KB ierobežojumam</td></tr>
+            <tr><td><strong>ID karte priekšējā un pusejējā daļa PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Savienot 2 fotogrāfijas PDF</a></td><td>A4 portrets, US Letter vai 85.6 x 54 mm</td><td>Tīra JS PDF 1.4 rakstītājs ar 0 / 10 / 20 mm drukāšanas malām</td></tr>
+            <tr><td><strong>Sociālo tīklu / transformācijas sadalījums</strong></td><td><a href="/before-and-after-photo-maker/">Pirms un Pēc Foto Izveidotājs</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interaktīvs split-slider priekšskatījums + tīri Before/After zīmogi</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Septiņas kļūdas, savienojot divas fotos, kas radīs rozintas malas vai noraides</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>Mazā 300 px pildspraudnes pārveidi ar 4000 px kameras foto:</strong> Mazas ekrānuzņemšanas palielināšana radīs zināmi pikselēšanu. Vienmēr sāciet no originālajām kameras vai skenera failiem, ja iespējams.</li>
+        <li><strong>Pārstīdīgu PNG logu eksportēšana kā JPG:</strong> JPG nav alfa kanāls un pārvērš pārstīdīgos pikseļus krāsā balta vai melna. Mainiet Izvadijas formātu uz PNG, kad izvēlaties Pārstīdīgu fona.</li>
+        <li><strong>Apgādāto telefona skenēšanas rotēšanas aizmirstība:</strong> Pusē vai blakus skenētie ID dokumenti vai paraksti prasa Rotate 90 noklikšķināšanu pirms savienošanas, lai eksāmena pārskatītāji un OCR skeneri lasītu vertikālo tekstu.</li>
+        <li><strong>Skaidro melnā papīra augšupielāde parakstu zaļā:</strong> Smartfona šķērsļi pārveido baltu rakstgrāmatas papīru tumsā zaļā. Izmantojiet Clean Gray Paper Background pogu Photo + Signature Joiner, lai papīra pikseļus tīrīgi pārveidotu uz #ffffff. (<a href="/photo-and-signature-joiner/">Foto un Paraprakstes Savienotājs</a>)</li>
+        <li><strong>Pievienojot 4:3 attēlu īsmu 9:16 slota</strong> Cover crop brīdi iznīca malas, bet ID kartēm vai sertifikātēm vispirmē Auto-Match Seam (Nav iznīcināšana) aktivu, lai skaitļi neiznīcinātu rokas.</li>
+        <li><strong>PNG failu kompresēšanai 50 KB ierīces robežai:</strong> PNG ir bezzaudīgs formāts un bieži neuzkāpinās zem 150 KB realistikajām attēliem. Izvēlieties JPG (vai WebP tikai tīmekļa lietošanai), kad ir aktivēta Maksimālā izmērs (KB).</li>
+        <li><strong>Aadhaar, vairākšoferu lēmumi vai bankas kartes nosūtīšana uz mākonu konvertēšanas pakalpojumu:</strong> Pārtraukta Canvas rīks nodrošina identisko dokumentu identisku vai vēlākā izkārtošanai bez identisko dokumentu nosūtīšanas ārējiem serveriem.</li>
       </ol>
     </article>
 

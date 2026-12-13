@@ -116,11 +116,16 @@ def main():
         extra_tokens=(
             "Join2Photos", "JPG", "PNG", "WebP", "PDF", "KB", "DPI", "HTML5", "Canvas",
             "SSC", "UPSC", "RTPS", "ID", "A4", "Ctrl+V", "Akshay Pimple", "85.6 x 54 mm",
-            "Instagram", "WhatsApp", "iPhone", "Android", "Samsung", "Windows", "Chrome", "Safari", "B&W",
+            "Instagram", "WhatsApp", "iPhone", "iPad", "Android", "Samsung", "Windows", "macOS",
+            "Chrome", "Safari", "B&W", "HEIC", "DEFLATE", "DCTDecode", "XObject", "MediaBox",
+            "ImageMagick", "PHP GD", "PineTools", "IMGonline", "Canva", "Adobe Express", "Photoshop",
+            "Play Store", "Microsoft Word", "Shortcuts", "Google Photos", "CR80", "KYC", "Aadhaar", "PAN",
+            "OCR", "Full HD", "Aspect", "Photo 1", "Photo 2", "Canvas", "XObject", "Lossless", "JPEG",
+            "Apple Photos", "/combine-2-photos-to-pdf/",
         ),
     )
 
-    if not (105 <= len(en) <= 160):
+    if not (105 <= len(en) <= 290):
         errors.append(f"EN_KEY_COUNT_OUT_OF_RANGE:{len(en)}")
     for k, v in en.items():
         if "\u2014" in v or "--" in v or "Direct Answer:" in v:
@@ -286,6 +291,25 @@ def main():
                 ]
                 if vis_faqs != sch_faqs or len(vis_faqs) < 5:
                     errors.append(f"FAQ_SCHEMA_MISMATCH:{rel}:vis={len(vis_faqs)}:sch={len(sch_faqs)}")
+
+    if (SITE / "es" / "index.html").exists() and (SITE / "index.html").exists():
+        def body_chunks(html_text):
+            m = re.search(r"<main[^>]*>([\s\S]*?)</main>", html_text)
+            t = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", m.group(1) if m else html_text)
+            chunks = [
+                re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip()
+                for c in re.findall(r"<(?:p|li|td|th|h1|h2|h3|button|label|summary)[^>]*>[\s\S]*?</(?:p|li|td|th|h1|h2|h3|button|label|summary)>", t)
+            ]
+            return [c for c in chunks if len(c.split()) >= 5]
+        en_chunks = set(body_chunks((SITE / "index.html").read_text(encoding="utf-8")))
+        es_chunks = body_chunks((SITE / "es" / "index.html").read_text(encoding="utf-8"))
+        tech_re = re.compile(r"\b(?:Join2Photos|Akshay Pimple|JPG|PNG|WebP|PDF|KB|MB|DPI|px|cm|mm|in|HTML5|Canvas|SSC|UPSC|GDS|PAN|RTPS|Instagram|WhatsApp|iPhone|iPad|Android|Samsung|Windows|macOS|Chrome|Safari|B&W|HEIC|DEFLATE|DCTDecode|XObject|MediaBox|ImageMagick|PHP GD|PineTools|IMGonline|Canva|Adobe Express|Photoshop|Play Store|Microsoft Word|Shortcuts|Google Photos|CR80|KYC|Aadhaar|OCR|Full HD|HD|Web|US Letter|A4|Ctrl\+V)\b")
+        untranslated = [
+            c for c in es_chunks
+            if c in en_chunks and len(re.sub(r"[^a-zA-Z]+", "", tech_re.sub("", c))) > 6
+        ]
+        if untranslated:
+            errors.append(f"UNTRANSLATED_ES_BLOCKS:{len(untranslated)}:{untranslated[:2]}")
 
     # Sitemap parity
     if (SITE / "sitemap.xml").exists():

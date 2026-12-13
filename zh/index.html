@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">照片转 PDF</a>
         <a href="/before-and-after-photo-maker/">前后对比</a>
         <a href="/photo-and-signature-joiner/">照片 + 签名</a>
-        <a href="#join-guide">使用指南</a>
+        <a href="#join-guide">如何使用</a>
         <a href="/contact/">联系我们</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. 选择或拖放 2 张照片</h2>
+            <h2 class="panel-title">1. 选择或拖拽 2 张照片</h2>
             <span class="privacy-badge">100% 本地浏览器 Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">照片 1 (左侧或顶部)</span>
-              <span class="slot-hint">点击、拖放或 Ctrl+V 粘贴</span>
+              <span class="slot-hint">点击、拖拽或 Ctrl+V 粘贴</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">照片 2（右侧或底部）</span>
-              <span class="slot-hint">点击、拖放或 Ctrl+V 粘贴</span>
+              <span class="slot-hint">点击、拖拽或 Ctrl+V 粘贴</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -189,7 +189,7 @@
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">左右并排</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">上下排列</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2 合 1 正方形（1:1）</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">混合/叠加</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">混合 / 叠加</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">身份证正反面</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">混合不透明度 (%)</label>
+                  <label class="control-label" for="blend-mix-range">叠加混合不透明度 (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -206,8 +206,8 @@
                 <label class="control-label" for="blend-mode-select">混合模式</label>
                 <select id="blend-mode-select" class="studio-select">
                   <option value="source-over" selected>平滑双重曝光</option>
-                  <option value="screen">提亮/屏幕混合</option>
-                  <option value="multiply">深度混合模式</option>
+                  <option value="screen">提亮 / 叠加混合</option>
+                  <option value="multiply">深度叠加混合</option>
                   <option value="overlay">高对比度叠加</option>
                 </select>
               </div>
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">最大宽度 (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>原生全高清 (最高 2000 px)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
-                      <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="1920">1920 px (全高清)</option>
+                      <option value="1200">1200 px (博客 / 社交媒体)</option>
+                      <option value="1080">1080 px (Instagram / 微信)</option>
+                      <option value="800">800 px (轻量级网页)</option>
                     </select>
                   </div>
                 </div>
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">快速跳转指南</h2>
+      <h2 class="toc-title">涵盖的主题</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. 并排、上下、2合1相框或融合合并图片</a></li>
         <li><a href="#sec-aspect">2. 在不裁剪或损失质量的情况下合并图片（宽高比数学计算）</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>完整照片合并指南：并排、融合、移动端技巧与门户尺寸</h2>
-      <p>将两张图片合并为一个干净的画面只需几秒钟，无需安装应用或注册账号。无论您是想将两张照片并排合并用于 Instagram 或 WhatsApp 个人资料图片，合并情侣肖像，将正反面身份证合并为 1 个 PDF，还是将照片和签名调整为 20 KB 或 50 KB，Join2Photos 均在 HTML5 Canvas 中本地处理每个像素。 Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> 由 Akshay Pimple 工程验证，使用 HTML5 Canvas 2D 合成、纯 JavaScript 二进制搜索 KB 压缩以及 ISO 216 / ID-1 毫米 PDF 几何构图。 See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>如何在线免费合成两张照片（并排、混合、PDF &amp; KB 考试）</h2>
+      <p>将两张图片合并为一个干净的画面只需几秒钟，无需安装应用或注册账号。无论您是想将两张照片并排合并用于 Instagram 或 WhatsApp 个人资料图片，合并情侣肖像，将正反面身份证合并为 1 个 PDF，还是将照片和签名调整为 20 KB 或 50 KB，Join2Photos 均在 HTML5 Canvas 中本地处理每个像素。 无论您是想在不损失画质的情况下合并图片、制作情侣照片拼接框、将两张图片并排用于 Instagram 动态，还是将文档合并压缩至 20 KB 或 50 KB，所有布局和导出格式均可即时生效，无需注册。</p>
+      <p><strong>作者与验证：</strong> 由 Akshay Pimple 工程验证，使用 HTML5 Canvas 2D 合成、纯 JavaScript 二进制搜索 KB 压缩以及 ISO 216 / ID-1 毫米 PDF 几何构图。 (<a href="/about/">关于与画布方法论</a>)</p>
 
       <h2 id="sec-layouts">1. 并排、上下、2合1相框或融合合并图片</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>对比两张人像或产品照片时选择“并排（水平）”；用于宽屏截图和双联收据时选择“上下（垂直拼接）”；用于 Instagram 和 WhatsApp 头像时选择“2 合 1 正方形（1:1）”；用于情侣双重曝光混合或将一张照片叠加到另一张照片上时选择“混合/叠加”；用于制作整洁的文档页面时选择“身份证正反面”。</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Join2Photos 帧模式</th>
+              <th>输出几何</th>
+              <th>理想照片对</th>
+              <th>推荐导出设置</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>左右并排（水平）</strong></td><td>高度匹配的左右条带</td><td>人像、服装、前后对比照片</td><td>8 到 16 像素白色或象牙色间隙</td></tr>
+            <tr><td><strong>上下堆叠（垂直）</strong></td><td>宽度匹配的上下堆叠</td><td>宽幅风景、聊天截图、收据</td><td>10 到 20 像素白色或炭黑色间隙</td></tr>
+            <tr><td><strong>2 合 1 正方形（1:1）</strong></td><td>1200 x 1200 像素平衡框架</td><td>Instagram / WhatsApp 头像中 2 张照片合 1 帧</td><td>16 到 24 像素间隙，1080 或 1200 像素宽度</td></tr>
+            <tr><td><strong>混合 / 叠加（双重曝光）</strong></td><td>对齐的分层照片合成</td><td>情侣照片拼接，水印Logo叠加，日落混合</td><td>55% 不透明度，平滑混合或 Screen 模式</td></tr>
+            <tr><td><strong>身份证正面与背面</strong></td><td>1011 x 638 px CR80 瓷砖（300 DPI 比例）</td><td>Aadhaar，PAN，驾驶执照，保险卡</td><td>20 px 间距 + 一键 PDF 或 A4 PDF 工具</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>何时在 1:1 正方形帧中使用 2 张照片</h3>
+          <p>社交媒体动态裁剪超宽横向拼接成狭窄条带。将两张垂直肖像并排放置在 1200 x 1200 px 正方形框内，可完美填满移动端屏幕，无需出现令人不适的信箱式留白。</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>何时使用透明 PNG 填充</h3>
+          <p>拼接两张产品剪贴、签名或品牌Logo？选择帧背景下的透明，并将导出格式切换为 PNG（无损/Alpha），这样艺术品背面就不会出现实心方框。</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. 在不裁剪或损失质量的情况下合并图片（宽高比数学计算）</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>合并两张尺寸不同的照片时，普通拼接器或会不自然地拉伸其中一张照片，或是留下巨大的空白缝隙。Join2Photos 提供了三种确定性的缩放模式，让您对每一个像素都掌握控制权：</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>自动匹配无缝（无裁剪）</strong> 默认模式适用于并排和垂直拼接。对于横向布局，两张图片将按相同的像素高度成比例缩放；对于纵向布局，两张图片将按相同的像素宽度成比例缩放。不会裁剪掉人脸、文字或地平线上的像素。</li>
+        <li><strong>原生原像素</strong> 按原始未修改的宽高在框架内居中绘制照片 1 和照片 2。适用于像素艺术精灵、匹配显示器的 UI 截图，或插值不得触碰锐利文本的技术错误报告。</li>
+        <li><strong>等宽等高瓷砖</strong> 使用中心覆盖裁剪，确保两个槽位占据相同宽度和高度的矩形。最适合将宽屏 16:9 照片与正方形 1:1 照片组合，制作对称的 Instagram 或 前后对比瓷砖。</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>已匹配无缝示例（4:3 宽景 + 9:16 手机肖像，并排）</strong><br>
+        照片 1 = 4000 x 3000 px（宽高比 1.333）| 照片 2 = 1080 x 1920 px（宽高比 0.5625）<br>
+        目标匹配高度（最高边缘上限 2000 px，以保证清晰速度）= 2000 px<br>
+        <code>照片 1 缩放 = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>照片 2 缩放 = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>带 12 px 间距 + 9 px 外边距：总画布 = 3822 x 2018 px（精确顶部和底部边缘对齐，零裁剪头部）</code>
       </div>
 
       <h2 id="sec-dpi">3. 将合并后的照片调整至20KB、50KB、100KB，并选择JPG、PNG、WebP或PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>数字图像在打印机或 PDF 查看器使用每英寸点数（DPI）将像素映射到纸张之前，没有物理英寸。按 300 DPI 将像素宽度相除，可得出清晰照片实验室打印宽度（英寸），而屏幕共享仅依赖像素尺寸和压缩格式。</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>打印尺寸公式：打印宽度（英寸）= 画布宽度（像素）/ 目标 DPI</code><br>
+        <code>A4 整页 @ 300 DPI：8.27 英寸 x 11.69 英寸 = 2480 x 3508 像素</code><br>
+        <code>CR80 身份证（85.6 x 54 毫米）@ 300 DPI：(85.6 / 25.4) * 300 = 1011 x 638 像素</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>导出格式</th>
+              <th>压缩类型</th>
+              <th>透明度（Alpha）</th>
+              <th>最佳用途</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>有损（15% 到 100% 滑块）</td><td>无（填充实色背景）</td><td>相机照片、低于 50 KB 的考试上传、电子邮件附件</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>无损 DEFLATE</td><td>是（完整 8 位 Alpha 通道）</td><td>带文本的屏幕截图、合并的 PNG 标志、透明贴纸</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>现代有损或无损</td><td>是（支持 Alpha）</td><td>快速博客图形、轻量级 Web 组合（比 JPG 小 25% 到 35%）</td></tr>
+            <tr><td><strong>PDF 1.4 (/合并两张照片成PDF/)</strong></td><td>嵌入式 DCTDecode JPEG XObject</td><td>否（矢量页面 MediaBox）</td><td>在 A4、US 信封或精确 85.6 mm 卡片比例下正反面打印</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. 本地Canvas照片合并 vs. 服务器上传与登录网站</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>大多数排名靠前的在线图片合并工具会将您的两张图片上传至远程服务器，以便在云端运行 ImageMagick 或 PHP GD 脚本。这会增加网络上传延迟，将个人家庭照片或政府身份证扫描件暴露给第三方服务器日志，且常在现代格式上设置付费壁垒。</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>功能</th>
+              <th>Join2Photos (本地 Canvas)</th>
+              <th>遗留服务器上传器 (PineTools / IMGonline)</th>
+              <th>账户套餐 (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>图像处理位置</strong></td><td>100% 本地 HTML5 Canvas，使用浏览器 RAM</td><td>上传至远程服务器存储</td><td>上传至云端工作区服务器</td></tr>
+            <tr><td><strong>账户或登录墙</strong></td><td>无（零注册）</td><td>无，但界面充斥大量广告</td><td>强制要求免费或付费账户</td></tr>
+            <tr><td><strong>水印政策</strong></td><td>任何导出均无水印</td><td>通常无水印，界面为过时的 2018 UI</td><td>premium 模板/导出带有水印</td></tr>
+            <tr><td><strong>内置 PDF &amp; 考试 KB 工具</strong></td><td>是（A4/ID PDF + 20/50 KB 二分搜索）</td><td>分离不连续页面</td><td>无二分搜索 KB 考试限制器</td></tr>
+            <tr><td><strong>即时演示、交换与 Ctrl+V 粘贴</strong></td><td>是，加载后立即可用</td><td>仅手动选择文件，无实时预览</td><td>需要创建空白项目画布</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. 在iPhone、Android、三星上合并2张照片，无需应用（WhatsApp与Windows）</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>您不需要 Photoshop、充斥广告的 Play Store 合成应用，也不需要 Microsoft Word 表格即可干净合并两张图片。现代浏览器无论在移动端还是桌面端，均原生支持从照片库或剪贴板直接进行 Canvas 合成：</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone 和 iPad（Safari / Apple Photos）：</strong> 点按“照片 1”，选择“照片库”，挑选第一张图片，然后点按“照片 2”。由于 iPhone HEIC 照片会在 Safari 中自动解码为 Canvas 像素，你可以将两张 iPhone 照片并排合并，并导出通用的 JPG 或 PDF，无需安装“捷径”。</li>
+        <li><strong>Android 和 Samsung Galaxy（Chrome）：</strong> 点按每个上传槽，从 Google Photos、三星相册或“下载”文件夹中选取照片。与三星相册固定的拼贴网格不同，Join2Photos 保留完整分辨率，并支持旋转、翻转、交换槽位或限制文件大小（以千字节为单位）。</li>
+        <li><strong>Windows 10 / 11 和 macOS（剪贴板粘贴）：</strong> 在 Windows 上按 Win + Shift + S，Mac 上按 Cmd + Ctrl + Shift + 4，点击 Join2Photos 任意位置，然后按两次 Ctrl + V（或 Cmd + V）。每张剪贴板图片会直接落入下一个空槽。</li>
       </ul>
 
       <h2 id="sec-exams">6. ID卡PDF合并、情侣融合 &amp; 考试照片+签名规格</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>招聘门户、大学招生和 KYC 银行表格经常要求申请人将两个独立文件合并为一个提交件，要么是单张照片+签名图片，受严格 KB 限制，要么是正反面身份证 PDF。与其盲目尝试 JPEG 质量滑块，不如使用我们的专用工作流：</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>工作流 / 门户要求</th>
+              <th>专用工具路线</th>
+              <th>目标尺寸 / 纸张</th>
+              <th>内置自动化</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / 考试照片 + 签名</strong></td><td><a href="/photo-and-signature-joiner/">照片与签名合并</a></td><td>560 x 960 px 或 500 x 650 px</td><td>纸张增白 + 二分搜索 20 KB / 50 KB / 100 KB 上限</td></tr>
+            <tr><td><strong>身份证正反面 PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">合并 2 张照片为 PDF</a></td><td>A4 纵向、美信纸或 85.6 x 54 mm</td><td>纯 JS PDF 1.4 写入器，带 0 / 10 / 20 mm 打印边距</td></tr>
+            <tr><td><strong>社交/转换分割</strong></td><td><a href="/before-and-after-photo-maker/">前后照片制作</a></td><td>自动, 1:1, 4:5 Instagram, 16:9</td><td>交互式分割滑块预览 + 干净的 Before/After 徽标</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. 合并两张照片时的七大错误：导致边缘模糊或被拒</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>将 300 px 的缩略图与 4000 px 的相机照片配对：</strong> 放大小截图会导致明显的像素化。尽可能从原始相机或扫描文件开始。</li>
+        <li><strong>导出透明 PNG 徽标为 JPG：</strong> JPG 缺乏 alpha 通道，会将透明像素转换为实心白色或黑色。选择输出格式为 PNG，在选择透明背景时。</li>
+        <li><strong>忘记旋转手机扫描件：</strong> 正反拍摄的身份证或签名需要点击旋转 90 度才能合并，以便审阅人员和 OCR 扫描器读取直立文字。</li>
+        <li><strong>上传阴影灰色的纸张作为签名背景：</strong> 智能手机阴影会使白色笔记本纸变成深灰色。在照片 + 签名合并工具中使用“清洁灰色背景”阈值开关，将纸张像素阈值清洁至 #ffffff。 (<a href="/photo-and-signature-joiner/">照片与签名合并</a>)</li>
+        <li><strong>将 4:3 照片强制进入狭窄的 9:16 位置并使用覆盖裁剪：</strong> 覆盖裁剪会干净地修剪边缘用于艺术瓷砖，但对于身份证或证书，请始终保持自动匹配无裁剪激活，以免角落数字被切割掉。</li>
+        <li><strong>压缩 PNG 文件以满足 50 KB 门户限制：</strong> PNG 是无损格式，真实照片很难压缩至 150 KB 以下。在启用目标最大大小 (KB) 时，请选择 JPG（或用于网页的 WebP）。</li>
+        <li><strong>发送私密的 Aadhaar、驾驶执照或银行卡到云端转换器：</strong> 浏览器本地 Canvas 工具可产生相同或更清晰的输出，无需将身份文档上传至外部服务器。</li>
       </ol>
     </article>
 

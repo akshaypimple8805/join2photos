@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">รูปเป็น PDF</a>
         <a href="/before-and-after-photo-maker/">ก่อนหลัง</a>
         <a href="/photo-and-signature-joiner/">รูป + ลายเซ็น</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">วิธีใช้งาน</a>
         <a href="/contact/">ติดต่อ</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. เลือกหรือวางรูปภาพ 2 ภาพ</h2>
+            <h2 class="panel-title">1. เลือกหรือวางรูป 2 รูป</h2>
             <span class="privacy-badge">100% แบบในเบราว์เซอร์</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">รูปที่ 1 (ซ้ายหรือบน)</span>
-              <span class="slot-hint">แตะ วาง หรือวางด้วย Ctrl+V</span>
+              <span class="slot-hint">แทรก, ลากวาง, หรือ Ctrl+V วาง</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">รูปภาพ 2 (ขวาหรือล่าง)</span>
-              <span class="slot-hint">แตะ วาง หรือวางด้วย Ctrl+V</span>
+              <span class="slot-hint">แทรก, ลากวาง, หรือ Ctrl+V วาง</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -189,7 +189,7 @@
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">วางข้างกัน</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">วางบนและล่าง</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">สี่เหลี่ยม 2-in-1 (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">ผสม / วางทับ</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">ผสม / เบลนด์</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">บัตรประจำตัว ด้านหน้าและหลัง</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">ความโปร่งใสการ Mix (%)</label>
+                  <label class="control-label" for="blend-mix-range">ความโปร่งใสการผสม (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Style การ Mix</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Double Exposure สด</option>
-                  <option value="screen">Lighten / Mix แสงสว่าง</option>
-                  <option value="multiply">คูณลึกผสมกัน</option>
+                  <option value="source-over" selected>การผสมสองชั้นเรียบร้อย</option>
+                  <option value="screen">สว่าง / ผสมสี Lighten</option>
+                  <option value="multiply">เข้ม / ผสมสี Multiply</option>
                   <option value="overlay">สีขาวเข้มOverlay</option>
                 </select>
               </div>
@@ -230,9 +230,9 @@
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>ความละเอียดเต็ม (สูงสุด 2000 px)</option>
                       <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
-                      <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="1200">1200 px (บล็อก / โซเชียล)</option>
+                      <option value="1080">1080 px (อินสตาแกรม / WhatsApp)</option>
+                      <option value="800">800 px (เบา สำหรับเว็บ)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Caption ภาพที่ 1</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Caption 1 (เช่น ก่อน / หน้า)">
+                    <label class="control-label" for="label-a">คำบรรยากร รูปที่ 1</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="คำบรรยากรที่ 1 (เช่น ก่อน / หน้า)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Caption ภาพที่ 2</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Caption 2 (เช่น หลัง / ข้างหลัง)">
+                    <label class="control-label" for="label-b">คำบรรยากร รูปที่ 2</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="คำบรรยากรที่ 2 (เช่น หลัง / ข้างหลัง)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">คำแนะนำกระโดดเร็ว</h2>
+      <h2 class="toc-title">หัวข้อที่ครอบคลุม</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. รวมภาพข้างเคียง บน-ล่าง หรือเฟรม 2 ใน 1 หรือ Mix</a></li>
         <li><a href="#sec-aspect">2. รวมภาพโดยไม่ตัดทอนหรือสูญเสียคุณภาพ (คณิตศาสตร์สัดส่วน)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>คำแนะนำรวมภาพถ่าย: ติดข้าง ตามแนวตั้ง เฟรม 2 ใน 1 และการ Mix</h2>
-      <p>การรวมรูปสองภาพเป็นเฟรมเดียวที่สะอาดเรียบร้อยใช้เวลาไม่กี่วินาที โดยไม่ต้องติดตั้งแอปหรือผ่านหน้าสมัครสมาชิก ไม่ว่าคุณต้องการรวมรูปสองภาพวางข้างกันสำหรับ Instagram หรือรูปโปรไฟล์ WhatsApp DP ผสมภาพคู่รัก รวมบัตรประจำตัวด้านหน้าและด้านหลังเป็นไฟล์ PDF เดียว หรือปรับขนาดรูปภาพและลายเซ็นให้เหลือ 20 KB หรือ 50 KB Join2Photos จะประมวลผลทุกพิกเซลในเครื่องผ่าน HTML5 Canvas Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> ออกแบบและตรวจสอบโดย Akshay Pimple โดยใช้ HTML5 Canvas 2D compositing การบีบอัด KB แบบไบนารีเซิร์ชด้วย JavaScript บริสุทธิ์ และเรขาคณิต PDF ISO 216 / ID-1 มิลลิเมตร See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>วิธีผสานรูปสองรูปออนไลน์ฟรี (ข้างๆ, การผสม, PDF &amp; ขนาด KB)</h2>
+      <p>การรวมรูปสองภาพเป็นเฟรมเดียวที่สะอาดเรียบร้อยใช้เวลาไม่กี่วินาที โดยไม่ต้องติดตั้งแอปหรือผ่านหน้าสมัครสมาชิก ไม่ว่าคุณต้องการรวมรูปสองภาพวางข้างกันสำหรับ Instagram หรือรูปโปรไฟล์ WhatsApp DP ผสมภาพคู่รัก รวมบัตรประจำตัวด้านหน้าและด้านหลังเป็นไฟล์ PDF เดียว หรือปรับขนาดรูปภาพและลายเซ็นให้เหลือ 20 KB หรือ 50 KB Join2Photos จะประมวลผลทุกพิกเซลในเครื่องผ่าน HTML5 Canvas ไม่ว่าคุณจะต้องการรวมรูปภาพโดยไม่สูญเสียคุณภาพ ทำกรอบต่อรูปคู่ วางรูปสองภาพข้างกันสำหรับสตอรี่อินสตาแกรม หรือย่อเอกสารที่รวมแล้วให้เหลือ 20 KB หรือ 50 KB ทุกเลย์เอาต์และรูปแบบการส่งออกทำงานได้ทันทีโดยไม่ต้องสมัครสมาชิก</p>
+      <p><strong>ผู้เขียน &amp; การตรวจสอบ:</strong> ออกแบบและตรวจสอบโดย Akshay Pimple โดยใช้ HTML5 Canvas 2D compositing การบีบอัด KB แบบไบนารีเซิร์ชด้วย JavaScript บริสุทธิ์ และเรขาคณิต PDF ISO 216 / ID-1 มิลลิเมตร (<a href="/about/">เกี่ยวกับ &amp; วิธีการ Canvas</a>)</p>
 
       <h2 id="sec-layouts">1. รวมภาพข้างเคียง บน-ล่าง หรือเฟรม 2 ใน 1 หรือ Mix</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>เลือก Side by Side (แนวนอน) เมื่อเปรียบเทียบภาพบุคคลสองภาพหรือภาพสินค้า Top &amp; Bottom (เย็บแนวตั้ง) สำหรับภาพหน้าจอกว้างและใบเสร็จคู่ 2-in-1 Square (1:1) สำหรับอินสตาแกรมและวอตส์แอป DP Blend / Overlay สำหรับภาพคู่แบบสองเทคโนโลยีหรือการเพิ่มรูปหนึ่งทับอีกภาพ และ ID Card Front &amp; Back สำหรับแผ่นเอกสารที่สะอาด</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Join2Photos โหมดเฟรม</th>
+              <th>เรขาคณิตของผลลัพธ์</th>
+              <th>คู่ภาพที่เหมาะสม</th>
+              <th>การตั้งค่าการส่งออกที่แนะนำ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>วางข้างกัน (แนวนอน)</strong></td><td>แถบซ้าย-ขวาที่ปรับความสูงให้เท่ากัน</td><td>ภาพบุคคล ชุดเสื้อผ้า ภาพก่อน-หลัง</td><td>ช่องว่างสีขาวหรือสีงาช้าง 8 ถึง 16 px</td></tr>
+            <tr><td><strong>บนและล่าง (แนวตั้ง)</strong></td><td>กองบน-ล่างที่ปรับความกว้างให้เท่ากัน</td><td>ภาพทิวทัศน์กว้าง ภาพหน้าจอแชท ใบเสร็จ</td><td>ช่องว่างสีขาวหรือสีดำเทา 10 ถึง 20 px</td></tr>
+            <tr><td><strong>สี่เหลี่ยม 2-in-1 (1:1)</strong></td><td>กรอบสมดุล 1200 x 1200 px</td><td>2 ภาพใน 1 เฟรมสำหรับ Instagram / WhatsApp DP</td><td>ช่องว่าง 16 ถึง 24 px ความกว้าง 1080 หรือ 1200 px</td></tr>
+            <tr><td><strong>ผสม / ทับซ้อน (Double Exposure)</strong></td><td>ภาพประกอบชั้นซ้อนที่จัดตำแหน่งแล้ว</td><td>รูปคู่ผสาน, โลโก้ลายน้ำทับซ้อน, ผสมพระอาทิตย์ตกดิน</td><td>ความทึบ 55%, ผสมเรียบหรือสไตล์หน้าจอ</td></tr>
+            <tr><td><strong>หน้าบัตรประจำตัวหน้าและหลัง</strong></td><td>กระเบื้อง 1011 x 638 px อัตราส่วน 300 DPI</td><td>บัตรอาไดย์, บัตร PAN, ใบขับขี่, ใบรับประกันภัย</td><td>ช่องว่าง 20 px + เครื่องมือ PDF หนึ่งคลิก หรือ PDF ขนาด A4</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>เมื่อใดควรใช้รูป 2 รูปในกรอบ 1 กรอบ (รูปสี่เหลี่ยมจัตุรัส 1:1)</h3>
+          <p>โซเชียลมีเดียตัดภาพแนวนอนกว้างให้เหลือสกิ้นบางๆ การวางรูปพอร์ตเทรต 2 รูปแนวตั้งข้างๆ กันภายในกรอบสี่เหลี่ยมจัตุรัสขนาด 1200 x 1200 px จะเติมหน้าจอมือถือได้สะอาดโดยไม่มีขอบดำรอบๆ</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>เมื่อใดควรใช้ขอบ padding แบบ Transparent PNG</h3>
+          <p>รูปตัดสินค้า, ลายเซ็น, หรือโลโก้แบรนด์? เลือก Transparent ภายใต้พื้นหลังกรอบและเปลี่ยนรูปแบบการส่งออกเป็น PNG (ไม่มีการสูญเสีย / อัลฟา) เพื่อให้ไม่มีกรอบสีแข็งปรากฏเบื้องหลังผลงานของคุณ</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. รวมภาพโดยไม่ตัดทอนหรือสูญเสียคุณภาพ (คณิตศาสตร์สัดส่วน)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>เมื่อรวมรูปสองรูปที่มีขนาดต่างกัน ตัวรวมแบบธรรมดาจะยืดรูปใดรูปหนึ่งไม่เป็นธรรมชาติ หรือทิ้งพื้นที่ว่างเป็นขั้นบันไดตามรอยต่อ Join2Photos มีโหมดการขยายขนาดที่กำหนดไว้ 3 โหมด เพื่อให้คุณควบคุมทุกพิกเซลได้:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Auto-Match Seam (ไม่ตัดภาพ):</strong> โหมดเริ่มต้นสำหรับการรวมข้างๆ และรวมแนวตั้ง สำหรับการจัดวางแนวนอน รูปภาพทั้งสองจะขยายสัดส่วนเพื่อให้มีความสูงของพิกเซลเท่ากันพอดี สำหรับการจัดวางแนวตั้ง รูปภาพทั้งสองจะขยายสัดส่วนเพื่อให้มีความกว้างของพิกเซลเท่ากันพอดี ไม่มีการตัดพิกเซลใดๆ ออกจากหน้า เนื้อหา หรือเส้นขอบฟ้า</li>
+        <li><strong>พิกเซลเดิมตาม native:</strong> วาดรูปที่ 1 และรูปที่ 2 ด้วยความกว้างและความสูงตามจริงที่ไม่ได้แก้ไข จัดกึ่งกลางภายในเฟรม เหมาะสำหรับสไปรต์พิกเซลอาร์ต ภาพหน้าจอ UI ของจอภาพที่ตรงกัน หรือรายงานข้อบกพร่องทางเทคนิคที่ต้องไม่ให้การ interpolate แตะข้อความที่คมชัด</li>
+        <li><strong>กระเบื้องที่ตัดเท่ากัน</strong> ใช้การครอปรูปแบบครอบตรงกลางให้ทั้งสองช่องมีความกว้างและความสูงเท่ากันพอดี เหมาะสำหรับการรวมรูปภาพแนวกว้าง 16:9 กับรูปสี่เหลี่ยมจัตุรัส 1:1 ใส่แท็ปอินสตาแกรมหรือแท็ป Before/After ที่สมดุล</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>ตัวอย่างการจับคู่ Seam ที่ทำงานแล้ว (รูปแนวกว้าง 4:3 + รูปแนวตั้ง 9:16 ข้างๆ กัน):</strong><br>
+        รูปที่ 1 = 4000 x 3000 px (อัศวิน 1.333) | รูปที่ 2 = 1080 x 1920 px (อัศวิน 0.5625)<br>
+        ความสูงเป้าหมายที่จับคู่ (จำกัดขอบเขตสูงสุด 2000 px เพความชัดเจนและความเร็ว) = 2000 px<br>
+        <code>รูปที่ 1 ปรับขนาด = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>รูปที่ 2 ปรับขนาด = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>พร้อมช่องว่าง 12 px + ขอบภายนอก 9 px: ผืนผ้าใบทั้งหมด = 3822 x 2018 px (ขอบบนและขอบล่างเรียบร้อยสนิท ไม่มีส่วนหัวถูกครอป)</code>
       </div>
 
       <h2 id="sec-dpi">3. ปรับขนาดภาพรวมเป็น 20 KB, 50 KB, 100 KB เลือก JPG, PNG, WebP หรือ PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>ภาพดิจิทัลไม่มีนิ้วทางกายภาพจนกว่าเครื่องพิมพ์หรือผู้ชม PDF จะแมปพิกเซลลงบนกระดาษโดยใช้ Dots Per Inch (DPI) การหารความกว้างพิกเซลด้วย 300 DPI จะบอกความกว้างการพิมพ์ภาพถ่ายที่คมชัดเป็นนิ้ว ในขณะที่การแชร์หน้าจออาศัยมิติพิกเซลและรูปแบบการบีบอัดเพียงอย่างเดียว</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>สูตรขนาดพิมพ์: ความกว้างพิมพ์ (นิ้ว) = ความกว้างแคนวาส (พิกเซล) / DPI เป้าหมาย</code><br>
+        <code>หน้า A4 เต็มหน้าที่ 300 DPI: 8.27 นิ้ว x 11.69 นิ้ว = 2480 x 3508 พิกเซล</code><br>
+        <code>บัตรประจำตัว CR80 (85.6 x 54 มม.) ที่ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 พิกเซล</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>รูปแบบการส่งออก</th>
+              <th>ประเภทการบีบอัด</th>
+              <th>ความโปร่งใส (อัลฟา)</th>
+              <th>กรณีการใช้งานที่เหมาะสมที่สุด</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>สูญเสียข้อมูล (เลื่อน 15% ถึง 100%)</td><td>ไม่ (เติมพื้นหลังสีทึบ)</td><td>ภาพถ่ายกล้อง, อัปโหลดข้อสอบต่ำกว่า 50 KB, ไฟล์แนบอีเมล</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>ไม่สูญเสียข้อมูล DEFLATE</td><td>ใช่ (ช่องอัลฟา 8 บิตเต็มรูปแบบ)</td><td>ภาพหน้าจอที่มีข้อความ, โลโก้ PNG รวมกัน, สติกเกอร์โปร่งใส</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>สูญเสียข้อมูลหรือไม่สูญเสียข้อมูลแบบสมัยใหม่</td><td>ใช่ (รองรับอัลฟา)</td><td>กราฟิกบล็อกที่โหลดเร็ว, พอร์ตโฟลิโอเว็บน้ำหนักเบา (เล็กกว่า JPG 25% ถึง 35%)</td></tr>
+            <tr><td><strong>PDF 1.4 (/รวมรูป 2 ใบเป็น PDF/)</strong></td><td>DCTDecode JPEG ที่ฝังอยู่</td><td>ไม่ (หน้ากระดาษเวกเตอร์ MediaBox)</td><td>พิมพ์หน้าหน้าและหลังบน A4, US Letter, หรือขนาดการ์ด 85.6 มม. ที่แน่นอน</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. รวมภาพ Canvas ท้องถิ่น vs. อัปโหลดไปเซิร์ฟเวอร์และเว็บไซต์ล็อกอิน</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>ผู้ใช้โอนลินน์อันดับต้นๆ มักอัปโหลดรูปภาพทั้งสองของคุณไปยังเซิร์ฟเวอร์ระยะไกลเพื่อรันสคริปต์ ImageMagick หรือ PHP GD ในระบบคลาวด์ ซึ่งเพิ่มความล่าช้าในการอัปโหลดข้อมูลผ่านเครือข่าย และทำให้รูปภาพส่วนตัวหรือสำเนียบราชการเปิดเผยต่อการบันทึกข้อมูลของฝั่งที่สาม และมักจะจำกัดรูปแบบสมัยใหม่ไว้ในแผนชำระเงิน</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
+              <th>ความสามารถ</th>
               <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>เครื่องอัปโหลดเซิร์ฟเวอร์เก่า (PineTools / IMGonline)</th>
+              <th>ชุดบัญชี (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>ที่ภาพถูกประมวลผล</strong></td><td>Canvas HTML5 100% ใน RAM ของเบราว์เซอร์ท้องถิ่น</td><td>อัปโหลดไปเก็บที่เซิร์ฟเวอร์ระยะไกล</td><td>อัปโหลดไปยังเซิร์ฟเวอร์คลาวด์ทำงาน</td></tr>
+            <tr><td><strong>กำแพงบัญชีหรือล็อกอิน</strong></td><td>ไม่มี (ลงชื่อเข้าใช้ไม่จำเป็น)</td><td>ไม่มี แต่มีโฆษณาคลั่ง</td><td>จำเป็นต้องมีบัญชีฟรีหรือชำระเงิน</td></tr>
+            <tr><td><strong>นโยบายลายน้ำ</strong></td><td>ไม่มีลายน้ำบนการส่งออกใดๆ</td><td>มักไม่มี UI แบบเก่าเมื่อปี 2018</td><td>ลายน้ำบนเทมเพลตพรีเมียม/การส่งออก</td></tr>
+            <tr><td><strong>เครื่องมือ PDF และ KB สร้างสรรค์ในตัว</strong></td><td>ใช่ (A4/ID PDF + การค้นหาไบนารี 20/50 KB)</td><td>แยกหน้าที่ไม่เชื่อมต่อ</td><td>ไม่มีตัวจำกัดการค้นหาไบนารี KB สำหรับข้อสอบ</td></tr>
+            <tr><td><strong>สาธิตทันที, สลับ และวางด้วย Ctrl+V</strong></td><td>ใช้งานได้ทันทีเมื่อโหลด</td><td>เลือกไฟล์ด้วยตนเองเท่านั้น ไม่มีตัวอย่างสด</td><td>ต้องสร้างแคนวาสเปล่า</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. รวม 2 รูปบน iPhone, Android, Samsung, WhatsApp &amp; Windows (ไม่ต้องดาวน์โหลดแอป)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>คุณไม่จำเป็นต้องใช้ Photoshop แอปพลิเคชันสร้างคอลเลจจาก Play Store ที่บรรจุโฆษณา หรือตาราง Microsoft Word เพื่อรวมรูปภาพสองภาพให้สะอาดเรียบร้อย เนื่องจากเบราว์เซอร์ทุกประเภทบนอุปกรณ์มือถือและเดสก์ท็อปรองรับการประกอบภาพท้องถิ่นผ่าน Canvas โดยตรงจากไลบรารีรูปภาพหรือคลิปบอร์ดของคุณ:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone และ iPad (Safari / Apple Photos):</strong> แตะรูปที่ 1 เลือกจากคลังรูปภาพ เลือกรูปแรกของคุณ แล้วแตะรูปที่ 2 เนื่องจากรูป HEIC ของ iPhone จะถอดรหัสอัตโนมัติภายใน Safari เป็นพิกเซล Canvas คุณจึงสามารถรวมรูป iPhone สองรูปวางข้างกันและส่งออกเป็น JPG หรือ PDF แบบสากลโดยไม่ต้องติดตั้ง Shortcuts</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> แตะแต่ละช่องอัปโหลดเพื่อดึงรูปภาพจาก Google Photos, แกลเลอรีของ Samsung หรือโฟลเดอร์ดาวน์โหลด ต่างจากกริดภาพรวมคงที่ของแกลเลอรี Samsung Join2Photos จะคงความละเอียดเต็มรูปแบบและให้คุณหมุน พลิก สลับช่อง หรือจำกัดขนาดไฟล์เป็นกิโลไบต์</li>
+        <li><strong>Windows 10 / 11 &amp; macOS (คัดลอกวาง):</strong> กด Win + Shift + S บน Windows หรือ Cmd + Ctrl + Shift + 4 บน Mac เพื่อจับภาพสองหน้าต่างหรือสนิปเอกสาร แล้วคลิกที่ Join2Photos และกด Ctrl + V (หรือ Cmd + V) สองครั้ง ภาพจากคลิปบอร์ดจะถูกวางลงในช่องถัดไปทันที</li>
       </ul>
 
       <h2 id="sec-exams">6. รวมไฟล์ PDF บัตรประจำตัว รูปคู่ผสม และขนาดรูปสอบถาม + ลายเซ็น</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>พอร์ตัลรับสมัครงาน แบบฟอร์มหาวิทยาลัย และแบบฟอร์ม KYC ธนาคาร มักจะขอให้ผู้สมัครรวมไฟล์สองไฟล์แยกต่างหากเป็นไฟล์เดียว โดยเป็นภาพถ่าย + ลายเซ็นภายในขีดจำกัดขนาดกิโลไบต์ หรือเป็น PDF หน้าหน้า-หลังของบัตรประจำตัวแทนแทน การทดลองปรับคุณภาพ JPEG แบบลองๆ ไม่ใช่คำตอบ ใช้เวิร์กโฟลว์เฉพาะทางของเราแทน:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>ข้อกำหนดเวิร์กโฟลว์ / พอร์ทัล</th>
+              <th>เส้นทางเครื่องมือเฉพาะ</th>
+              <th>ขนาดเป้าหมาย / กระดาษ</th>
+              <th>ระบบอัตโนมัติในตัว</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>รูปถ่าย + ลายเซ็นสำหรับ SSC / UPSC / ข้อสอบ</strong></td><td><a href="/photo-and-signature-joiner/">รวมภาพถ่ายและลายเซ็น</a></td><td>560 x 960 px หรือ 500 x 650 px</td><td>ตัวทำให้กระดาษขาว + ขีดจำกัดการค้นหาไบนารี 20 KB / 50 KB / 100 KB</td></tr>
+            <tr><td><strong>PDF ด้านหน้าและด้านหลังบัตรประจำตัว</strong></td><td><a href="/combine-2-photos-to-pdf/">รวมรูปภาพ 2 รูปเป็น PDF</a></td><td>A4 แนวตั้ง, US Letter, หรือ 85.6 x 54 มม.</td><td>Pure JS PDF 1.4 writer พร้อมขอบการพิมพ์ 0 / 10 / 20 มม.</td></tr>
+            <tr><td><strong>สปลิต / แบ่งกลุ่มสังคม</strong></td><td><a href="/before-and-after-photo-maker/">ภาพก่อนและหลัง</a></td><td>อัตโนมัติ, 1:1, 4:5 อินสตาแกรม, 16:9</td><td>ตัวอย่างแบบแถบเลื่อนโต้ตอบพร้อมป้าย Before/After ที่สะอาด</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. 7 ข้อผิดพลาดเมื่อรวม 2 รูปที่ทำให้ขอบขุ่นหรือถูกปฏิเสธ</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>จับคู่ไทม์เสิร์มขนาด 300 พิกเซล กับรูปภาพกล้องขนาด 4000 พิกเซล:</strong> การขยายภาพสกรีนขนาดเล็กทำให้เห็นจุดพิกเซลชัดเจนเสมอ เริ่มจากไฟล์กล้องหรือสแกนเนอร์ต้นฉบับเสมอเมื่อเป็นไปได้</li>
+        <li><strong>ส่งออกโลโก้ PNG ที่มีพื้นหลังโปร่งใสเป็น JPG:</strong> JPG ขาดช่องสำหรับอัลฟา และแปลงพิกเซลโปร่งใสเป็นสีขาวหรือดำทึบแท้ ให้เปลี่ยนรูปแบบเอาต์พุตเป็น PNG เสมอเมื่อเลือกพื้นหลังโปร่งใด</li>
+        <li><strong>ลืมภาพสแกนโทรศัพท์ที่หมุน:</strong> บัตรประจำตัวหรือลายเซ็นที่ถ่ายข้างต้องการกดปุ่มหมุน 90 องศาก่อนรวม เพื่อให้ผู้ตรวจสอบและสแกน OCR อ่านข้อความได้ตรง</li>
+        <li><strong>อัปโหลดกระดาษสีเทากลางหลังลายเซ็น:</strong> เงาจากสมาร์ทโฟนทำให้กระดาษโน้ตบุ๊กสีขาวดูเป็นสีเทาเข้ม ใช้สวิตช์ Clean Gray Paper Background ใน Photo + Signature Joiner เพื่อตัดสีพิกเซลกระดาษให้สะอาดเป็น #ffffff (<a href="/photo-and-signature-joiner/">รวมภาพถ่ายและลายเซ็น</a>)</li>
+        <li><strong>บังคับรูปภาพ 4:3 ให้เข้าใส่ช่อง 9:16 ด้วย Cover Crop:</strong> การครอบตัดจะตัดขอบอย่างสะอาดสำหรับกระเบื้องศิลปะ แต่สำหรับบัตรประจำตัวหรือใบประกาศนียบัตรให้เปิดใช้งาน Auto-Match Seam (No Cropping) เสมอเพื่อไม่ให้ตัวเลขมุมถูกตัดออก</li>
+        <li><strong>บีบอัดไฟล์ PNG เพื่อให้ถึงขีดจำกัด 50 KB ของโพรทัล:</strong> PNG เป็นแบบไม่สูญเสียข้อมูลและมักไม่ลดขนาดต่ำกว่า 150 KB สำหรับรูปภาพจริงเสมอ เลือก JPG (หรือ WebP สำหรับเว็บ) เมื่อ Target Max Size (KB) เปิดใช้งาน</li>
+        <li><strong>ส่งบัตร Aadhaar สำเนาสำเนาใบขับขี่ หรือบัตรธนาคารไปยังตัวแปลงคลาวด์:</strong> เครื่องมือ Canvas ท้องถิ่นในเบราว์เซอร์ให้ผลลัพธ์ที่เหมือนหรือคมชัดกว่าโดยไม่ต้องอัปโหลดเอกสารส่วนบุคคลไปยังเซิร์ฟเวอร์ภายนอก</li>
       </ol>
     </article>
 

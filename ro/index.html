@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Imagine la PDF</a>
         <a href="/before-and-after-photo-maker/">Înainte &amp; După</a>
         <a href="/photo-and-signature-joiner/">Imagine + Semnătură</a>
-        <a href="#join-guide">Ghid</a>
+        <a href="#join-guide">Cum funcționează</a>
         <a href="/contact/">Contact</a>
       </nav>
       <div class="header-controls">
@@ -139,8 +139,8 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Pick or Drop 2 Photos</h2>
-            <span class="privacy-badge">100% Local Browser Canvas</span>
+            <h2 class="panel-title">1. Alege sau arunce 2 poze</h2>
+            <span class="privacy-badge">Canvas 100% local</span>
           </div>
 
         <div class="slots-grid">
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Imagine 1 (Stânga sau Sus)</span>
-              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
+              <span class="slot-hint">Tap, arunce sau Ctrl+V paste</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Foto 2 (Dreapta sau Jos)</span>
-              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
+              <span class="slot-hint">Tap, arunce sau Ctrl+V paste</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Alege Layout Frame</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Alege Layout Frame">
+              <span class="control-label">2. Alege cadru de structură</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Alege cadru de structură">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Una lângă alta</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Sus &amp; Jos</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-in-1 Pătrat (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Blend / Overlay</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Blend / Suprapunere</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">Față &amp; Spate Carte de Identitate</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Opacitate Mix Blend (%)</label>
+                  <label class="control-label" for="blend-mix-range">Opacitate mix (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Stil Blend</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Expoziție Dublă Suavă</option>
-                  <option value="screen">Lumina / Mix Screen</option>
-                  <option value="multiply">Multiply Adânc</option>
+                  <option value="source-over" selected>Expoziție dublă suavesă</option>
+                  <option value="screen">Lumina / Mix screen</option>
+                  <option value="multiply">Multe adânci / Multiply mix</option>
                   <option value="overlay">Overlay High-Contrast</option>
                 </select>
               </div>
@@ -232,7 +232,7 @@
                       <option value="1920">1920 px (Full HD)</option>
                       <option value="1200">1200 px (Blog / Social)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Web ușor)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Capătura Foto 1</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Subtitlu 1 (ex. Înainte / Front)">
+                    <label class="control-label" for="label-a">Subtitlul Pozei 1</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Subtitlu 1 (ex. Înainte / Fata)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Capătura Foto 2</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Subtitlu 2 (ex. După / Back)">
+                    <label class="control-label" for="label-b">Subtitlul Pozei 2</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Subtitlu 2 (ex. După / Spate)">
                   </div>
                 </div>
 
@@ -380,7 +380,7 @@
         <p>Identificare privată, poze de copii și semnături de închiostru rămân în memoriul dispozitivului fără încărcări pe servere.</p>
       </div>
       <div class="trust-item">
-        <strong>Auto-Match Seam, Blend &amp; Exact KB</strong>
+        <strong>Corelare automată, blend și KB exact</strong>
         <p>Alinierea proporțională a înălțimii/lățimii previne capetele tăiate, iar modul Blend și compresiunea KB pe căutare binară deschid fluxuri de lucru profesionale.</p>
       </div>
       <div class="trust-item">
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Ghidul Rapid de Acces</h2>
+      <h2 class="toc-title">Subiecte abordate</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Îmbinare de Poze Lateral, Sus &amp; Bottom, Cadru 2-in-1, sau Blend</a></li>
         <li><a href="#sec-aspect">2. Compune Poze Fără Tăiere sau Pierderă de Calitate (Matematică Aspect Ratio)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Ghidul Compleat pentru Compunere de Poze: Lateral, Îmbinare, Sfaturi Mobile și Mărimi Portal</h2>
-      <p>Combinarea a două imagini într-un cadru curat durează secunde, fără instalare de aplicații sau ziduri de înregistrare. Dacă doriți să uneți două fotografii una lângă alta pentru Instagram sau WhatsApp DP, să amestecați portrete de cuplu, să combinați fata și spatele unei carduri de identitate într-un singur PDF, sau să redimensionați o fotografie și o semnătură la 20 KB sau 50 KB, Join2Photos procesează fiecare pixel local în HTML5 Canvas. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Ingenierat și verificat de Akshay Pimple folosind HTML5 Canvas 2D compositing, compresiare KB binary-search JavaScript pur și geometrie PDF ISO 216 / ID-1 milimetru. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Cum să îmbineți două fotografii online gratuit (luna lângă luna, amestecare, PDF și KB pentru examen)</h2>
+      <p>Combinarea a două imagini într-un cadru curat durează secunde, fără instalare de aplicații sau ziduri de înregistrare. Dacă doriți să uneți două fotografii una lângă alta pentru Instagram sau WhatsApp DP, să amestecați portrete de cuplu, să combinați fata și spatele unei carduri de identitate într-un singur PDF, sau să redimensionați o fotografie și o semnătură la 20 KB sau 50 KB, Join2Photos procesează fiecare pixel local în HTML5 Canvas. Fiecare layout și format de export funcționează instantaneu fără înregistrare, pentru a combina imagini fără pierderă de calitate, a crea o montaj foto, a poziționa două imagini pe laterale pentru istoriile Instagram, sau a reduce un document la 20 KB sau 50 KB.</p>
+      <p><strong>Autor și verificare:</strong> Ingenierat și verificat de Akshay Pimple folosind HTML5 Canvas 2D compositing, compresiare KB binary-search JavaScript pur și geometrie PDF ISO 216 / ID-1 milimetru. (<a href="/about/">Despre și Metodologia Canvas</a>)</p>
 
       <h2 id="sec-layouts">1. Îmbinare de Poze Lateral, Sus &amp; Bottom, Cadru 2-in-1, sau Blend</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Alege Lateral (orizontal) când comparați două portrete sau shot-uri de produs, Sus &amp; Jos (verticală) pentru shot-uri largi și dobânde duale, Patrulater 1:1 (2-in-1) pentru Instagram și DP WhatsApp, Blend / Overlay pentru amestecuri double-exposure de casă sau pentru a pune o imagine pe alta, și Front &amp; Back Card de identitate pentru foete de document clean.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Modul Frame al Join2Photos</th>
+              <th>Geometria ieșirii</th>
+              <th>Pereche ideală de fotografii</th>
+              <th>Setare de export recomandată</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Luna lângă luna (Orizontal)</strong></td><td>Strip stânga + dreapta cu înălțime echilibrată</td><td>Portrete, echipamente, fotografii înainte / după</td><td>Spațiu alb sau ivory de 8 la 16 px</td></tr>
+            <tr><td><strong>Sus și Jos (Vertical)</strong></td><td>Stivă superioară + inferioară cu lățime echilibrată</td><td>Peisaje largi, capturi de ecran de chaturi, bonuri</td><td>Alb sau negru-carbune de 10 la 20 px</td></tr>
+            <tr><td><strong>2-in-1 Pătrat (1:1)</strong></td><td>1200 x 1200 px cadru echilibrat</td><td>2 poze într-un cadru pentru Instagram / DP WhatsApp</td><td>Găpăreantă 16 la 24 px, lățime 1080 sau 1200 px</td></tr>
+            <tr><td><strong>Blend / Overlay (Expoziție dublă)</strong></td><td>Composite foto straturate aliniate</td><td>Îmbinare foto de copii, suprapoziție logo watermark, amestec puf de soare</td><td>Opacitate 55%, Stil Smooth Mix sau Screen</td></tr>
+            <tr><td><strong>Frunta de identificare Fata &amp; Inapoi</strong></td><td>Tile-uri CR80 1011 x 638 px (raport DPI 300)</td><td>Aadhaar, PAN, permis de condus, cărți de asigurare</td><td>Găpăreantă 20 px + PDF PDF 1-Click sau A4 PDF tool</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>Când să folosești 2 poze într-un cadru (1:1 pătrat)</h3>
+          <p>Crop-urile fețelor ultra-horizontale din feed-urile social devin straturi mici. Plasând două portrete verticale pe lângă o cadru pătrat 1200 x 1200 px, umpleți ecranele mobile curat, fără letterboxing-ul enervant.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Când să folosești padding PNG transparent</h3>
+          <p>Îmbinarea cut-out-urilor de produse, semnături sau logo-uri de brand? Selectați Transparent sub Fundal Cadru și comutați Formatul de Export la PNG (Lossless / Alpha) astfel încât să nu apare nicio cărămidă solidă în spatele artei tale.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Compune Poze Fără Tăiere sau Pierderă de Calitate (Matematică Aspect Ratio)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Când îmbinați două fotografii cu dimensiuni diferite, combinatorii simplori distorsionează una din fotografii sau lasă spații goale mari pe seamă. Join2Photos oferă trei moduri de scalare deterministe pentru a vă menține controlul fiecărui pixel:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Auto-Match Seam (Fără crop):</strong> Modul implicit pentru alăturări pe orizontală și pe verticală. Pentru dispozițiile orizontale, ambele imagini se scală proporțional pentru a avea aceeași înălțime în pixeli; pentru dispozițiile verticale, ambele au aceeași lățime în pixeli. Niciun pixel nu este tăiat de fețe, text sau orizont.</li>
+        <li><strong>Pixels națișori originale:</strong> Desenează Poza 1 și Poza 2 la lățimea și înălțimea exacte, centrate în interiorul cadrelor. Util pentru sprite-uri pixel-art, capturi de ecran UI a monitoarelor potrivite, sau rapoarte tehnice de bug unde interpolarea nu ar trebă să tocmai textul tăcut.</li>
+        <li><strong>Tile-uri egale crop-ate:</strong> Utilizează crop-uri centrate cover-cropping astfel încât ambele sloturi să ocupe rectangleuri identice de lățime și înălțime. Cel mai bine când combină o imagine 16:9 lată cu o imagine pătrat 1:1 în tile-uri Instagram simetrice sau Before/After.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Exemplu worked Seam-Match (Landscape 4:3 + Phone Portrait 9:16, pe latură):</strong><br>
+        Foto 1 = 4000 x 3000 px (Raport 1.333) | Foto 2 = 1080 x 1920 px (Raport 0.5625)<br>
+        Înălțime potrivită (limitată la 2000 px muchie maximă pentru viteză neta) = 2000 px<br>
+        <code>Foto 1 scalată = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>Foto 2 scalată = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>Cu spațiu de 12 px + umplere exterioră de 9 px: Canvas total = 3822 x 2018 px (margini superioară și inferioare exacte, fără capuri tăiate).</code>
       </div>
 
       <h2 id="sec-dpi">3. Redimensionează Pozele Îmbinate la 20 KB, 50 KB, 100 KB și Alege JPG, PNG, WebP sau PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Imagini digitale nu au inchimetă fizice până o imprimantă sau un vizualizator PDF le maphează pe hârtie folosind Puncte pe Pollice (DPI). Împărțirea lățimii pixelului la 300 DPI îți spune lățimea foto-ului crisp la tipar, iar partajarea pe ecran se bazează pur și simplu pe dimensiunile pixel și formatul de compresie.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Formula dimensiune tipărire: Lățime tipărită (in) = Lățime canvas (px) / DPI țintă</code><br>
+        <code>Pagină completă A4 @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>Card de identitate CR80 (85.6 x 54 mm) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Format export</th>
+              <th>Tip compresie</th>
+              <th>Transparență (Alfa)</th>
+              <th>Caz de utilizare ideal</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Pierdătoare (slider 15% până la 100%)</td><td>Nu (umple fundal solid)</td><td>Fotoaparate, încărcări examen sub 50 KB, atașamente e-mail</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Fără pierderi DEFLATE</td><td>Da (canal alfa complet 8 biți)</td><td>Capturi de ecran cu text, logotipuri PNG combinate, ștuceri transparente</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Lossy modern sau lossless</td><td>Da (alpha suportat)</td><td>Grafică blog rapidă, portofeluri web lightweight (25% la 35% mai mici decât JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>JPEG XObject integrat DCTDecode</td><td>Nu (vector page MediaBox)</td><td>Imprimantă ID front și back pe A4, US Letter, sau exact 85.6 mm card scale</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Compunere de Poze pe Local Canvas vs. Încărcări pe Servere și Site-uri cu Login</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Majoritatea unitoarelor de fotografii online de top încarcă ambele imagini pe un server remote pentru a rula scripturi ImageMagick sau PHP GD în cloud. Acest lucru adaugă latență de rețea, expune fotografii familiale personale sau scanări de documente de identitate ale guvernului la journalurile serverelor terțe și, de multe ori, blochează formatele moderne în spatele de planuri plătite.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
+              <th>Capabilitate</th>
               <th>Join2Photos (Local Canvas)</th>
               <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
               <th>Account Suites (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Unde imaginile sunt procesate</strong></td><td>100% local HTML5 Canvas în browser RAM</td><td>Încărcate pe servere de stocare remote</td><td>Încărcate pe servere de lucru cloud</td></tr>
+            <tr><td><strong>Zidul de cont sau Login</strong></td><td>Nicio (zero signup)</td><td>Nicio, dar clutere de reclame grea</td><td>Cont gratuit sau plată obligatoriu</td></tr>
+            <tr><td><strong>Politică privind filigranul</strong></td><td>Zero filigrane pe orice export</td><td>De obicei niciunul, interfață vechi din 2018</td><td>Filigrane pe șabloane/exporturi premium</td></tr>
+            <tr><td><strong>Instrumente integrate PDF și KB examen</strong></td><td>Da (PDF A4/ID + căutare binară KB 20/50)</td><td>Pagini separate deconectate</td><td>Nicio limită de căutare binară KB examen</td></tr>
+            <tr><td><strong>Demo Instant, Schimbă &amp; Ctrl+V Paste</strong></td><td>Da, funcționează imediat pe încărcare</td><td>Doar selectare manuală a fișierelor, fără previzualizare în timp real</td><td>Necesită crearea unei lăuri canvas-uri de proiect</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. Compune 2 Poze pe iPhone, Android, Samsung, WhatsApp &amp; Windows (Fără Aplicație)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Nu aveți nevoie de Photoshop, de aplicații de colaj din Play Store terțe pline de reclame sau de tabele Microsoft Word pentru a îmbina două imagini curat. Orice browser modern mobil sau desktop acceptă compunerea Canvas locală direct din biblioteca de fotografii sau din clipboard:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone și iPad (Safari / Apple Photos):</strong> Apasă Foto 1, alege Biblioteca de poze, selectați prima imagine, apoi apasă Foto 2. Deoarece imaginile HEIC din iPhone se decodifică automáticamente în pixeli Canvas în Safari, puteți combina două poze iPhone latură latură și exportați un JPG universal sau PDF fără a instala Shortcuts.</li>
+        <li><strong>Android și Samsung Galaxy (Chrome):</strong> Apăsați fiecare slot de încărcare pentru a extrage pozele din Google Photos, Galerie Samsung sau folderul Downloads. În contrast cu grila de colaj fixă a Galeriei Samsung, Join2Photos menține rezoluția completă și vă permite să rotațiți, să flipuiți, să schimbați sloturile sau să limitați dimensiunea fișierului în kilobytes.</li>
+        <li><strong>Windows 10 / 11 și macOS (Paste din Clipboard):</strong> Capturați două ferestre sau fragmente de documente cu Win + Shift + S pe Windows sau Cmd + Ctrl + Shift + 4 pe Mac, faceți clic oricăre pe Join2Photos și apăsați Ctrl + V (sau Cmd + V) de două ori. Fieca imagine din clipboard cade direct în următorul slot liber.</li>
       </ul>
 
       <h2 id="sec-exams">6. Îmbinare PDF de Identitate, Blend de Copii și Specificații Poze de Examen + Semnătură</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Portalurile de recrutare, admiterea universitară și formularul KYC bancar solicită adesea candidaților să îmbine două fișiere separate într-o singură submisoare, fie ca o imagine combinată de Fotografie + Semnătură sub un limită strictă de kilobytes, fie ca un PDF cu cartea de identitate față-dos. În loc să ghiciți pragul de calitate JPEG prin încercări, folosiți fluxurile noastre dedicate:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Cerință flux de lucru / portal</th>
+              <th>Rută de instrument dedicat</th>
+              <th>Dimensiuni țintă / Hârtie</th>
+              <th>Automatizare integrată</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>Foto și semnatură examen SSC / UPSC</strong></td><td><a href="/photo-and-signature-joiner/">Îmbinator Foto și Semnătură</a></td><td>560 x 960 px sau 500 x 650 px</td><td>Spălător de hârtie + capsulă binary-search 20 KB / 50 KB / 100 KB</td></tr>
+            <tr><td><strong>PDF Front &amp; Back al Cardului de Identitate</strong></td><td><a href="/combine-2-photos-to-pdf/">Combină 2 Foto PDF</a></td><td>A4 Portrait, US Letter, sau 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer cu margini de tipar 0 / 10 / 20 mm</td></tr>
+            <tr><td><strong>Split Social / Transformation</strong></td><td><a href="/before-and-after-photo-maker/">Foto Before &amp; After</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Preview interactiv split-slider + badge-uri curat Before/After</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Șapte Greșeli Când Îmbină Două Poze care Cauzează Muchii Blur sau Refuzuri</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>Pastrarea unui mic thumbnail 300 px lângă o foto de cameră 4000 px:</strong> Scalarea unei capturi ecran mică provoacă pixelare vizibilă. Începeți întotdeauna din fișiere originale ale cameră sau scanner atunci când este posibil.</li>
+        <li><strong>Exportarea logo-urilor PNG transparent ca JPG:</strong> JPG nu are canal alfa și convertește pixelii transparent în alb sau negru solid. Comutați Formatul ieșirii în PNG oricând selectați Fundal transparent.</li>
+        <li><strong>Uitați-vă de scansuri telefon rotite:</strong> ID-uri sau semnături scanate în poziție nevoie de un click pe Rotate 90 înainte de a le merge astfel încât revizuitorii de exam și scannerii OCR să citească textul drept.</li>
+        <li><strong>Încărcarea unui hârtie gri închisigură în urmă semnăturilor:</strong> Umbrele smartphone-ului transformă hârtia albă a cărții în gri închis. Folosiți toggle-ul Clean Gray Paper Background din Photo + Signature Joiner pentru a umbra pixelii hârtiei la #ffffff curat. (<a href="/photo-and-signature-joiner/">Îmbinator Foto și Semnătură</a>)</li>
+        <li><strong>Forcarea unei foto 4:3 într-o fereastră 9:16 cu Cover Crop:</strong> Cover cropping tăie clean marginea artistică, dar pentru carduri de identitate sau certificate, mențineți întotdeauna Auto-Match Seam (Fără tăiere) activ astfel încât numerele colțurilor nu sunt tăiate.</li>
+        <li><strong>Comprimarea fișierelor PNG pentru a atinge o limită de 50 KB a portalului:</strong> PNG este lossless și rar se comprimă sub 150 KB pentru fotografii reale. Alegeți JPG (sau WebP pentru web) oricând este activ Target Max Size (KB).</li>
+        <li><strong>Trimiterea de documente private Aadhaar, permise de conducere sau carduri bancare către convertitoare cloud:</strong> Uneltele Canvas rulate local în browser oferă rezultate identice sau mai nette fără a încărca documente de identitate pe servere externe.</li>
       </ol>
     </article>
 

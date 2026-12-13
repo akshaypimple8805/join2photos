@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Photo to PDF</a>
         <a href="/before-and-after-photo-maker/">Before &amp; After</a>
         <a href="/photo-and-signature-joiner/">Photo + Signature</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">How It Works</a>
         <a href="/contact/">Contact</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Vyberte nebo přetáhněte 2 fotografie</h2>
+            <h2 class="panel-title">1. Pick or Drop 2 Photos</h2>
             <span class="privacy-badge">100% Local Browser Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Photo 1 (Left or Top)</span>
-              <span class="slot-hint">Klepněte, přetáhněte nebo vložte pomocí Ctrl+V</span>
+              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Foto 2 (Vpravo nebo Dole)</span>
-              <span class="slot-hint">Klepněte, přetáhněte nebo vložte pomocí Ctrl+V</span>
+              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Vyberte rámeček rozložení</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Vyberte rámeček rozložení">
+              <span class="control-label">2. Choose Layout Frame</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Choose Layout Frame">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Vedle Se</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Nahoře a Do</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-v-1 Čtverec (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Prolínání / Překrytí</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Smix / Překrytí</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">Občanský Průkaz Přední &amp; Zadní</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Průhlednost překrytí (%)</label>
+                  <label class="control-label" for="blend-mix-range">Smixová neprůhlednost (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Styl prolínání</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Hladká dvojitá expozice</option>
-                  <option value="screen">Zesvětlení / Screen mix</option>
-                  <option value="multiply">Hluboký multiply mix</option>
+                  <option value="source-over" selected>Plynulé dvojité expozice</option>
+                  <option value="screen">Rozjasnit / Smix Screen</option>
+                  <option value="multiply">Hloubkový smix</option>
                   <option value="overlay">Vysokokontrastní překrytí</option>
                 </select>
               </div>
@@ -230,9 +230,9 @@
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Nativní Full HD (až 2000 px)</option>
                       <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1200">1200 px (Blog / Sociální sítě)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Lehká webová stránka)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Popisek fotografie 1</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Popisek 1 (např. Před / Přední strana)">
+                    <label class="control-label" for="label-a">Photo 1 Caption</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Caption 1 (e.g. Before / Front)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Popisek fotografie 2</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Popisek 2 (např. Po / Zadní strana)">
+                    <label class="control-label" for="label-b">Photo 2 Caption</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Caption 2 (e.g. After / Back)">
                   </div>
                 </div>
 
@@ -398,12 +398,12 @@
           <span class="tool-card-cta">Otevřít nástroj &rarr;</span>
         </a>
         <a class="tool-card" href="/before-and-after-photo-maker/">
-          <span class="tool-card-title">Before &amp; After Photo Maker</span>
+          <span class="tool-card-title">Foto s před a po</span>
           <span class="tool-card-desc">Vyzkoušejte interaktivní posuvník rozdělení, přidejte ostré štítky Před a Po a exportujte srovnání v poměrech 1:1, 4:5 nebo 16:9 bez vodoznaku.</span>
           <span class="tool-card-cta">Otevřít nástroj &rarr;</span>
         </a>
         <a class="tool-card" href="/photo-and-signature-joiner/">
-          <span class="tool-card-title">Photo &amp; Signature Joiner</span>
+          <span class="tool-card-title">Foto a podpisový sjednocovatel</span>
           <span class="tool-card-desc">Čistý šedý papír za inkoustové podpisy a komprimace spojených listů SSC, UPSC, RTPS nebo cestovních pasů na 20 KB nebo 50 KB.</span>
           <span class="tool-card-cta">Otevřít nástroj &rarr;</span>
         </a>
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Rychlý skokový průvodce</h2>
+      <h2 class="toc-title">Zahrnuté témata</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Sloučit obrázky vedle sebe, nahoře a dole, rámeček 2 v 1 nebo prolínat</a></li>
         <li><a href="#sec-aspect">2. Spojit obrázky bez oříznutí nebo ztráty kvality (matematika poměru stran)</a></li>
@@ -425,121 +425,121 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Kompletní průvodce spojovačem fotografií: Vedle sebe, prolínání, tipy pro mobily a velikosti portálu</h2>
-      <p>Spojení dvou obrázků do jednoho čistého rámu trvá sekundy bez nutnosti instalace aplikace nebo registrace. Ať už chcete spojit dvě fotky vedle sebe pro Instagram nebo WhatsApp DP, sladit portréty párů nebo spojit přední a zadní stránky občanských průkazů do jednoho PDF, Join2Photos zpracovává každý pixel lokálně v rámci HTML5 Canvas. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Vyvinuté a ověřené Akshay Pimplem pomocí HTML5 Canvas 2D kompozice, čistého JavaScript binárního vyhledávání komprese KB a geometrie ISO 216 / ID-1 milimetrových PDF. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Jak spojit dvě fotografie online zdarma (vedle sebe, smix, PDF &amp; zkouška KB)</h2>
+      <p>Spojení dvou obrázků do jednoho čistého rámu trvá sekundy bez nutnosti instalace aplikace nebo registrace. Ať už chcete spojit dvě fotky vedle sebe pro Instagram nebo WhatsApp DP, sladit portréty párů nebo spojit přední a zadní stránky občanských průkazů do jednoho PDF, Join2Photos zpracovává každý pixel lokálně v rámci HTML5 Canvas. Ať už se snažíte spojit obrázky bez ztráty kvality, vytvořit rámeček pro pár fotografií, dát dva obrázky vedle sebe pro instagramové stories, nebo zmenšit sloučený dokument na 20 KB nebo 50 KB, každé rozvržení a formát exportu funguje okamžitě bez nutnosti registrace.</p>
+      <p><strong>Autor &amp; Ověření:</strong> Vyvinuté a ověřené Akshay Pimplem pomocí HTML5 Canvas 2D kompozice, čistého JavaScript binárního vyhledávání komprese KB a geometrie ISO 216 / ID-1 milimetrových PDF. (<a href="/about/">O mně &amp; Metodika plátna</a>)</p>
 
       <h2 id="sec-layouts">1. Sloučit obrázky vedle sebe, nahoře a dole, rámeček 2 v 1 nebo prolínat</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Vyberte možnost Vedle sebe (vodorovně) při porovnávání dvou portrétů nebo produktových snímků, Nahoru a dolů (vertikální spojení) pro široké snímky obrazovky a dvojité účtenky, Čtverec 2 v 1 (1:1) pro Instagram a WhatsApp DP, Proložení / Překrytí pro dvojitá expozice párů nebo přidání jedné fotografie na druhou a Přední a zadní strana průkazu pro čisté dokumentní listy.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Výstupní geometrie</th>
+              <th>Ideální dvojice fotografií</th>
+              <th>Doporučený formát pro export</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Vedle sebe (Horizontální)</strong></td><td>Výškově sjednocený levý a pravý pruh</td><td>Portréty, outfity, snímky před a po</td><td>Mezera 8 až 16 px, bílá nebo slonová kost</td></tr>
+            <tr><td><strong>Nahoru &amp; Dolů (Svisle)</strong></td><td>Šířkově sjednocený horní a dolní stoh</td><td>Široké krajiny, snímky obrazovky chatu, účtenky</td><td>Mezera 10 až 20 px, bílá nebo uhlová</td></tr>
+            <tr><td><strong>2 v 1 čtverec (1:1)</strong></td><td>Vyvážený rámec 1200 x 1200 px</td><td>2 fotografie v 1 rámu pro Instagram / WhatsApp DP</td><td>Mezera 16 až 24 px, šířka 1080 nebo 1200 px</td></tr>
+            <tr><td><strong>Spojení / Překrytí (Dvojitá expozice)</strong></td><td>Zarovnaná vrstvená kompozice fotografií</td><td>Spojovač párů, překrytí loga vodoznaku, mix západu slunce</td><td>Neprůhlednost 55 %, styl Hladký mix nebo Screen</td></tr>
+            <tr><td><strong>Přední a zadní strana průkazu</strong></td><td>Dlaždice CR80 1011 x 638 px (poměr 300 DPI)</td><td>Aadhaar, PAN, řidičský průkaz, pojišťovací karty</td><td>Mezera 20 px + nástroj 1-Klik PDF nebo A4 PDF</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>Kdy použít 2 fotografie v 1 rámu (čtverec 1:1)</h3>
+          <p>Sociální kanály zúžené horizontální spojení zmenšují na úzké pruhy. Umístění dvou svislých portrétů vedle sebe do rámečku 1200 x 1200 px čistě zaplní mobilní obrazovky bez nepříjemného letterboxingu.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Kdy použít průhledné PNG podkladové rámečky</h3>
+          <p>Připojujete dva výstřihy produktu, podpisy nebo firemní loga? Vyberte Průhledný pod rámečkem a změňte Formát exportu na PNG (Beztřeba / Alfa), aby za vaše umění nevznikla žádná pevná krabice.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Spojit obrázky bez oříznutí nebo ztráty kvality (matematika poměru stran)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Když spojíte dvě fotografie s různými rozměry, buď neopatrné kombinéry ne přirozeně natáhne jednu fotografii, nebo nechají podél švu obrovské prázdné kroky. Join2Photos nabízí tři deterministické mód skalování, abyste měli kontrolu nad každým pixelem:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Automatické sladění hran (Bez ořezávání):</strong> Výchozí mód pro vedlejší a svislé spojení. Pro horizontální uspořádání se obě obrázky škálují proportionálně, aby sdílely přesně stejnou pixelovou výšku; pro svislá uspořádání sdílejí obě obrázky přesně stejnou pixelovou šířku. Žádné pixely nejsou ořezány z obličejů, textu nebo horizontů.</li>
+        <li><strong>Originální nativní pixely:</strong> Vykreslí fotografii 1 a fotografii 2 v jejich původní nezměněné šířce a výšce zarovnané na střed v rámci snímku. Užitečné pro pixel-artové sprity, snímky obrazovky shodných monitorů nebo technické hlášení chyb, kde interpolace nesmí zasáhnout do ostrého textu.</li>
+        <li><strong>Rovné ořezané dlaždice:</strong> Použije centrování cover-cropping tak, že obě sloty zabírají identická šířka a výška obdélníků. Nejlepší při kombinaci široké fotky 16:9 s čtvercovou fotkou 1:1 do symetrických dlaždic pro Instagram nebo Před/Po dlaždice.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Příklad sladěného spojení (4:3 Landscape + 9:16 Phone Portrait, vedle sebe):</strong><br>
+        Fotka 1 = 4000 x 3000 px (Aspect 1.333) | Fotka 2 = 1080 x 1920 px (Aspect 0.5625)<br>
+        Cílová sladěná výška (omezená maximální hranou 2000 px pro ostrý výkon) = 2000 px<br>
+        <code>Fotka 1 škálována = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>Fotka 2 škálována = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>S mezerou 12 px a okrajovým vyplněním 9 px: Celá plátno = 3822 x 2018 px (přesné shorní a dolní okraje, žádný ořezaný hlavičky).</code>
       </div>
 
       <h2 id="sec-dpi">3. Změnit velikost sloučených fotografií na 20 KB, 50 KB, 100 KB a vybrat JPG, PNG, WebP nebo PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Digitální obrázky nemají fyzické palce, dokud tiskárna nebo prohlížeč PDF nepřemapuje pixely na papír pomocí Dots Per Inch (DPI). Dělení šířky v pixelech 300 DPI udává ostrou šířku fotografického tisku v palcích, zatímco sdílení na obrazovce spoléhá čistě na rozměry v pixelech a kompresní formát.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Výpočet velikosti pro tisk: Šířka tisku (in) = Šířka plátna (px) / Cílový DPI</code><br>
+        <code>A4 Plná stránka @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>CR80 ID karta (85.6 x 54 mm) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Formát exportu</th>
+              <th>Typ komprese</th>
+              <th>Transparentnost (Alpha)</th>
+              <th>Nejlepší využití</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Ztrátová (posuvník 15 % až 100 %)</td><td>Ne (vyplní pevné pozadí)</td><td>Fotografie z fotoaparátu, nahrávání zkoušek do 50 KB, přílohy e-mailů</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Bezeztrátová DEFLATE</td><td>Ano (plný 8bitový alfa kanál)</td><td>Snímky obrazovky s textem, spojené loga PNG, průhledné samolepky</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Moderní ztrátová nebo bezeztrátová</td><td>Ano (alfa je podporována)</td><td>Rychlá grafika pro blogy, lehké webové portfolia (o 25 % až 35 % menší než JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Vložený objekt DCTDecode JPEG XObject</td><td>Ne (stránka MediaBox vektorová)</td><td>Tisk rubu a líc průkazu na A4, US Letter nebo přesném měřítku karty 85,6 mm</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Místní plátno pro spojování fotografií versus nahrávání na server a weby vyžadující přihlášení</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Nejlepší online nástroje pro spojování fotek nahrávají obě vaše fotky na vzdálený server, aby spustily skripty ImageMagick nebo PHP GD v cloudu. To přidává síťovou latenci, vystavuje osobní rodinné fotky nebo skany občanských průkazů protokolům třetích stran a často si účtuje poplatky za moderní formáty.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>Schopnost</th>
+              <th>Join2Photos (místní plátno)</th>
+              <th>Zastaralé nahrávače na server (PineTools / IMGonline)</th>
+              <th>Balíčky účtů (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Kde jsou zpracovávány obrázky</strong></td><td>100% místní HTML5 Canvas v paměti prohlížeče</td><td>Nahráno na úložiště vzdáleného serveru</td><td>Nahráno do cloudových pracovních serverů</td></tr>
+            <tr><td><strong>Účet nebo přihlašovací wall</strong></td><td>Žádný (zero signup)</td><td>Žádný, ale těžká reklamní zátěž</td><td>Povinná bezplatná nebo placená účet</td></tr>
+            <tr><td><strong>Zásady vodoznaku</strong></td><td>Žádné vodoznamy na žádném exportu</td><td>Obvykle žádné, zastaralé UI z roku 2018</td><td>Vodoznamy na prémiových šablonách/exporty</td></tr>
+            <tr><td><strong>Vestavěné nástroje PDF &amp; Exam KB</strong></td><td>Ano (PDF A4/ID + binární vyhledávání 20/50 KB)</td><td>Oddělené diskové stránky</td><td>Žádný binární vyhledávač limiter KB pro prohlížení</td></tr>
+            <tr><td><strong>Okamžitá demonstrace, výměna a Ctrl+V Vložit</strong></td><td>Ano, funguje okamžitě při načtení</td><td>Pouze ruční výběr souboru, žádná živá náhledová lišta</td><td>Vyžaduje vytvoření prázdného projektového plátna</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. Spojit 2 fotografie na iPhonu, Androidu, Samsungu, WhatsAppu a Windows (bez aplikace)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Není potřeba Photoshop, aplikace z Play Store plné reklam nebo tabulky v Microsoft Wordu k čistému spojení dvou fotek. Každý moderní prohlížeč pro mobilní i desktopová zařízení podporuje lokální kompozitování přes Canvas přímo z vaší fotogalerie nebo schránky:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Klepněte na Fotka 1, vyberte Fotobibliotéku, zvolte první obrázek a poté klepněte na Fotka 2. Protože fotografie HEIC z iPhonu se v Safari automaticky dekódují do pixelů plátna, můžete spojit dvě fotografie z iPhonu vedle sebe a exportovat univerzální JPG nebo PDF bez instalace zkratek.</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Klepnutím na každý slot pro nahrání načtěte fotografie z Google Fotek, Samsung Galerie nebo složky Stažené soubory. Na rozdíl od pevné mřížky koláží v Samsung Galerie Join2Photos zachovává plné rozlišení a umožňuje otáčet, překlápět, prohazovat sloty nebo omezit velikost souboru v kilobajtech.</li>
+        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Zachytíte dvě okna nebo úryvky dokumentů pomocí Win + Shift + S na Windows nebo Cmd + Ctrl + Shift + 4 na Mac, kliknete kamkoli do Join2Photos a stisknete Ctrl + V (nebo Cmd + V) dvakrát. Každé obrázek z clipboardu se okamžitě vloží do dalšího volného slotu.</li>
       </ul>
 
       <h2 id="sec-exams">6. Sloučení PDF průkazu totožnosti, párové prolínání a specifikace fotografie pro zkoušku + podpis</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Portály pro přijímání, přijímací řízení vysokých škol a KYC bankovní formuláře často žádají uchazeče o spojení dvou samostatných souborů do jednoho submissionu, buď jako jediný obrázek + podpis pod příslimkem kilobajtů, nebo jako přední a zadní stránka ID karty PDF. Místo hádání kvality JPEG zkoušením a chybou použijte naše specializované workflows:</p>
 
       <div class="table-wrap">
         <table>
@@ -552,22 +552,22 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Foto a podpisový sjednocovatel</a></td><td>560 x 960 px or 500 x 650 px</td><td>Bělidlo papíru + binární vyhledávání 20 KB / 50 KB / 100 KB limit</td></tr>
+            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Kombinovat 2 fotky do PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Čistý JS writer PDF 1.4 s okraji tisku 0 / 10 / 20 mm</td></tr>
+            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Foto s před a po</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interaktivní posuvník náhledu + čisté špatné/lepší špendlíčky</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Sedm chyb při spojování dvou fotografií, které způsobují rozmazané okraje nebo zamítnutí</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>Spojení malého náhledu 300 px s fotoaparátním snímkem 4000 px:</strong> Zvětšení malého snímku způsobí viditelnou pixelaci. Vždy začínate z původních souborů ze fotoaparátu nebo skeneru, pokud je to možné.</li>
+        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG nemá alfa kanál a transparentní pixely převede na pevně bílou nebo černou barvu. Přejděte na formát výstupu PNG, pokud zvolíte průhledný pozadí.</li>
+        <li><strong>Zapomnělé otočené skeny telefonu:</strong> ID karty nebo podpisy pořízené bokem potřebují rychlé otočení o 90° před sloučením, aby text pro prohlížející a OCR skenery byl narovnaný.</li>
+        <li><strong>Nahrazení stínovaného šedého papíru za podpisy:</strong> Stíny smartphonu ztmaví bílé sešitové papíry na šedou. Pomocí přepínače Clean Gray Paper Background v Photo + Signature Joiner odstraníte pixely papíru a nastavíte je na #ffffff. (<a href="/photo-and-signature-joiner/">Foto a podpisový sjednocovatel</a>)</li>
+        <li><strong>Nucené zmenšení fotky 4:3 do stretávky 9:16 pomocí ořezu:</strong> Ořez pro umělecké dlaždice čistě ořízne okraje, ale pro ID karty nebo osvědčení vždy nechte aktivní Auto-Match Seam (Bez ořezu), aby se čísla v rohu neodřízly.</li>
+        <li><strong>Komprimování souborů PNG pro splnění limitu 50 KB na portálu:</strong> PNG je beztržbový formát a reálné fotografie zřídka klesnou pod 150 KB. Zapněte-li Target Max Size (KB), vyberte JPG (nebo WebP pro web).</li>
+        <li><strong>Odesílání soukromých Aadhaar, řidičských průkazů nebo bankovních karet cloudovým konvertérům:</strong> Prohlížečová místní nástroje Canvas dávají stejnou nebo ostřejší výstup bez nahrávání identifikačních dokumentů na externí servery.</li>
       </ol>
     </article>
 

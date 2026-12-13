@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">ຮູບພາບເປັນ PDF</a>
         <a href="/before-and-after-photo-maker/">ກ່ອນ ແລະ ຫລັງ</a>
         <a href="/photo-and-signature-joiner/">ຮູບພາບ + ລາຍລະສູດ</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">ວິທີການດຳເນີນການ</a>
         <a href="/contact/">ຕິດຕໍ່</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. ເລືອກ ຫຼື ລ່າສາຮູບພາບ 2 ຮູບ</h2>
+            <h2 class="panel-title">1. ເລືອກຫຼືດຮູ່ 2 ຮູບພາບ</h2>
             <span class="privacy-badge">100% ເບຣວເຊີເລອກ Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">ຮູບ 1 (ຊ້າຍ ຫຼື ຂັ້ນຕອນ)</span>
-              <span class="slot-hint">ແຕບ, ລ່າສາ, ຫຼື Ctrl+V ວັດທະບຸ</span>
+              <span class="slot-hint">ແຕ່, ດຮູ່, ຫຼື ວວາດ Ctrl+V</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">ຮູບ 2 (ຂວາ ຫຼື ລຸ່ນ)</span>
-              <span class="slot-hint">ແຕບ, ລ່າສາ, ຫຼື Ctrl+V ວັດທະບຸ</span>
+              <span class="slot-hint">ແຕ່, ດຮູ່, ຫຼື ວວາດ Ctrl+V</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. ເລືອກການຈັດລອງການເຂົ້າແຂວງ</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. ເລືອກການຈັດລອງການເຂົ້າແຂວງ">
+              <span class="control-label">2. ເລືອກເຟຣມເລດຕະຫລາດ</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. ເລືອກເຟຣມເລດຕະຫລາດ">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">ຂັ້ນຂອງຂັ້ນ</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">ດ້ວຍກັນ</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-in-1 ສະໜາມ (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">ຜົນກັບ / ທັບທົ່ງ</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">ຜົນຮ່ວມ / ທັບທົ່ວ</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">ບັນດາທີ່ຫນ້າໜ້າ &amp; ຫນ້າລັງ</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">ຄວາມເປັນອອກຂອງການທັບທົ່ງ (%)</label>
+                  <label class="control-label" for="blend-mix-range">ຄວາມສົ່ງສະຫຼົມຜົນທັບທົ່ວ (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">ຮູບແບບການຜົນ</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Double Exposure ລະຫວ່າງ</option>
-                  <option value="screen">ເຂົ້າແຜ່ນ / Screen Mix</option>
-                  <option value="multiply">ການຜົນລືກຕ້າຍແບບລືກຕ້າຍສູງ</option>
+                  <option value="source-over" selected>ຜົນຮ່ວມສອບແນວດວຽກສອງຊັນ</option>
+                  <option value="screen">ເຂົ້າສິນ / ປະກອບສະກຸນ Screen</option>
+                  <option value="multiply">ປະກອບສະກຸນ Multiply ລະຫວ່າງ</option>
                   <option value="overlay">ເອົາເອົາທົ່ວໃສ່ສູງ</option>
                 </select>
               </div>
@@ -230,9 +230,9 @@
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Native Full HD (ຂຶ້ນສຸດ 2000 px)</option>
                       <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1200">1200 px (ບລອກ / ສັງຄົມ)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (ແບບເບີດສາລີສຳຫລັບເວັບ)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">ຄຳອະທິບາຍຮູບພາບ 1</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="ຄຳອະທິບາຍ 1 (ຕົວຢ່າງ ກ່ອນ / ຂ້າງໜ້າ)">
+                    <label class="control-label" for="label-a">ຊື່ລາຍການ ຮູບພາບ 1</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="ຊື່ລາຍການ 1 (ຍົກເອກະລາຍ Before / Front)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">ຄຳອະທິບາຍຮູບພາບ 2</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="ຄຳອະທິບາຍ 2 (ຕົວຢ່າງ ຫຼັງ / ຂ້າງລັງ)">
+                    <label class="control-label" for="label-b">ຊື່ລາຍການ ຮູບພາບ 2</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="ຊື່ລາຍການ 2 (ຍົກເອກະລາຍ After / Back)">
                   </div>
                 </div>
 
@@ -323,7 +323,7 @@
                     <label class="control-label" for="max-kb-select">ຂະຫນາດສູສຸດທ້າຍທີ່ກໍານົດ (KB)</label>
                     <select id="max-kb-select" class="studio-select">
                       <option value="0" selected>ບໍ່ຈຳກັດ (ຄຸນສົມບັບເຕັມ)</option>
-                      <option value="20">Max 20 KB</option>
+                      <option value="20">ສູງສຸດ 20 KB</option>
                       <option value="50">ສູສຸດທ້າຍ 50 KB</option>
                       <option value="100">ສູສຸດທ້າຍ 100 KB</option>
                       <option value="200">ສູສຸດທ້າຍ 200 KB</option>
@@ -368,7 +368,7 @@
     <section id="quick-howto" class="helpful-tool-card" aria-label="ວິທີກ່ຽວກັບການເຊື່ອມຕົວພາບ 2 ເປັນ 1 (ໄວໆ ແລະ ສ່ວນຕົວ)">
       <h2>ວິທີກ່ຽວກັບການເຊື່ອມຕົວພາບ 2 ເປັນ 1 (ໄວໆ ແລະ ສ່ວນຕົວ)</h2>
       <ol class="helpful-steps">
-        <li><strong>1.</strong> ເພີ່ມຮູບທີ່ 1 ແລະ ຮູບທີ່ 2 ຈາກ iPhone, Android, Samsung Gallery, ຫຼື desktop clipboard (Ctrl+V).</li>
+        <li><strong>1.</strong> ເພີ່ມຮູບທີ່ 1 ແລະ ຮູບທີ່ 2 ຈາກ iPhone, Android, Samsung Gallery, ຫຼື ເຄື່ອງຈັກເກົ່າຕົວຜູ້ໃຊ້ (Ctrl+V)</li>
         <li><strong>2.</strong> ເລືອກ ຂ້າງກັນ, ດ້ານບົກ ແລະ ດ້ານລຸ່ມ, 2-in-1 ຮູບສ່ຽມ, ຜົນການ / ທັບຕັດ, ຫຼື ID ບັດ ດ້ານໜ້າ ແລະ ດ້ານຫລັງ</li>
         <li><strong>3.</strong> ເລືອກ JPG, PNG, WebP, ຫຼື 1-Click PDF ແລະກົດ Download ໄຟລ໌ທັງໝົດບໍ່ມີອອກຈາກອຸປະກອນຂອງທ່ານເລີຍ.</li>
       </ol>
@@ -411,13 +411,13 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">ຄູ່ມືເລີ່ງດຽວ</h2>
+      <h2 class="toc-title">ຫົວຂໍ້ທີ່ມີໃນໜ້າ</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. ລວມຮູບພາບຂັບຂູຈຳກັດ, ຂັບຂູຕົວລັດ, ກະດານ 2-in-1, ຫຼື ຜະລິດຕະພັນ</a></li>
         <li><a href="#sec-aspect">2. ຮວມຮູບພາບໂດຍບໍ່ຕ້າງຕັດຫຼີດຫຼືສູນເສຍຄວາມຄັດສ່ຽງ (Aspect Match Math)</a></li>
         <li><a href="#sec-dpi">3. ປ່ຽນຂະຫນາດຮູບພາບທີ່ຮວມແລະເລືອກ JPG, PNG, WebP, ຫຼື PDF</a></li>
-        <li><a href="#sec-privacy">4. Local Canvas Photo Combiner ແລະ Server Upload ແລະ Login Sites</a></li>
-        <li><a href="#sec-devices">5. Join 2 Photos ຢູ່ iPhone, Android, Samsung, WhatsApp ແລະ Windows (ບໍ່ຕ້ອງໂຫຼດແອັບ)</a></li>
+        <li><a href="#sec-privacy">4. ການຮົບຮູບພາບໃນແຜງແຕ່ທ່າງ vs. ເວັບໄຊທີອັບໂຫຼດ ແລະ ເວັບໄຊເຂົ້າສູ່ລະບົບ</a></li>
+        <li><a href="#sec-devices">5 ຕໍ່ພ້ອມຮູບ 2 ພາບ ດ້ວຍ iPhone, Android, Samsung, WhatsApp ແລະ Windows (ບໍ່ຕ້ອງຕິດຕັ້ງແອັບ)</a></li>
         <li><a href="#sec-exams">6. ການຮ້ອງເອກ PDF ບັດປະຈຳນຳ, ການຜະລິດຄືນຄູ່ຄົນ ແລະ ຂໍ້ມູນລາຍລະອຽດຮູບພາບສອບ + ລະເມີນລາຍຊື່</a></li>
         <li><a href="#sec-mistakes">7. ຜິດພາດ 7 ຂໍ້ໃນການລວມຮູບພາບ 2 ຮູບທີ່ເປັນສະຫນາມໃຫ້ຂອບແດນໝູ່ຫຼືຖກປະຕິເສດ</a></li>
         <li><a href="#faq">ຄຳຖາມທີ່ຖູກຖາມບໍ່ຍາມເກີດກ່ຽວກັບການປ່ຽນແລະການຮ່ວມຮູບພາບ 2 ພາບ</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>ຄູ່ມືການຕໍ່ພາບຮູບພາບແບບຄົບວົງຈອນ: ຂັບຂົນຂັນ, ປະປັນປະຈຳ, ເຄື່ອງໝາຍໂທລະສັບ &amp; ຂະໜາດປອດທະລາງ</h2>
-      <p>ການລວມຮູບພາບສອງເປັນການເຮັດໃຫ້ເປັນແກ້ວຂ້າງດຽວແລະສະອາດໃນວິນາທີໃດເກີນທີ່ບໍ່ມີການຕິດຕັ້ງອັບປະລິມັດ ຫຼື ການລົງທະບຽນເຂົ້າສູ່ລະບົບທັງໝົດ ບໍ່ມີບັນຫາທີ່ຈະເກີນຄວາມສະໜັບສະໜູນຂອງທ່ານ ບໍ່ຂັບ້ອງທ່ານຕ້ອງການລວມຮູບພາບຂອງທ່ານເປັນຂ້ອຍຂອງກັນສຳລັບ Instagram ຫຼື WhatsApp DP, ຜະລິດຕະພັນຄຸ້ມຮັກ, ລວມບັນທຶກປະຈຳນວນໜ້າໜຶ່ງແລະໜ້າຫຼັງເປັນ 1 PDF, ຫຼື ປ່ຽນຂະໜາດຮູບພາບແລະລະຫັດລະບົບເປັນ 20 KB ຫຼື 50 KB, Join2Photos ຈະປະຕິບັດພິເສດທັງໝົດຢູ່ພາກໃນ HTML5 Canvas Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> ສະບາຍດີທີ່ຈະເວລາໃນ HTML5 Canvas 2D compositing, ຈັດຈຳປະກອບ JavaScript binary-search KB compression, ໄດ້ຈັດ ISO 216 / ID-1 ມະລາດ PDF geometry. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>ວິທີການຮ່ວມຮູບພາບສອງອອນລາຍຟຣີ (ຂອງຂານ, ປະກອບສະກຸນ, PDF ແລະ KB ສຳຮັບສະເພາະ)</h2>
+      <p>ການລວມຮູບພາບສອງເປັນການເຮັດໃຫ້ເປັນແກ້ວຂ້າງດຽວແລະສະອາດໃນວິນາທີໃດເກີນທີ່ບໍ່ມີການຕິດຕັ້ງອັບປະລິມັດ ຫຼື ການລົງທະບຽນເຂົ້າສູ່ລະບົບທັງໝົດ ບໍ່ມີບັນຫາທີ່ຈະເກີນຄວາມສະໜັບສະໜູນຂອງທ່ານ ບໍ່ຂັບ້ອງທ່ານຕ້ອງການລວມຮູບພາບຂອງທ່ານເປັນຂ້ອຍຂອງກັນສຳລັບ Instagram ຫຼື WhatsApp DP, ຜະລິດຕະພັນຄຸ້ມຮັກ, ລວມບັນທຶກປະຈຳນວນໜ້າໜຶ່ງແລະໜ້າຫຼັງເປັນ 1 PDF, ຫຼື ປ່ຽນຂະໜາດຮູບພາບແລະລະຫັດລະບົບເປັນ 20 KB ຫຼື 50 KB, Join2Photos ຈະປະຕິບັດພິເສດທັງໝົດຢູ່ພາກໃນ HTML5 Canvas ທ່ານກຳລັງພະຍາກອນຮ່ວມຮູບພົບພາບໂດຍບໍ່ສູນເສຍຄວາມຄັດຄືນ, ສ້າງເຟຣ້ມຮ່ວມຮູບຄູ່, ວາງຮູບສ້ອງພາບຂ້າງກັນສຳລັບເສທີມອິນສຕາເກຣມ, ຫຼືລົບຂະຫນາດເອກະສານຮ່ວມໃຫ້ເຫດາດ 20 KB ຫຼື 50 KB, ທຸກເລດທາງ ແລະ ຮູບແບບການສົ່ງອອກສາມາດເປີດການໄດ້ໃນທັງມວລ ໂດຍບໍ່ຕ້ອງສະຫະລັດສະມັກ</p>
+      <p><strong>ຜູ້ຂຽນ ແລະ ການຢືນຢັນ:</strong> ສະບາຍດີທີ່ຈະເວລາໃນ HTML5 Canvas 2D compositing, ຈັດຈຳປະກອບ JavaScript binary-search KB compression, ໄດ້ຈັດ ISO 216 / ID-1 ມະລາດ PDF geometry. (<a href="/about/">ກ່ຽວກັບ ແລະ ວິທີການ Canvas</a>)</p>
 
       <h2 id="sec-layouts">1. ລວມຮູບພາບຂັບຂູຈຳກັດ, ຂັບຂູຕົວລັດ, ກະດານ 2-in-1, ຫຼື ຜະລິດຕະພັນ</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>ເລືອກ Side by Side (horizontal) ເມື່ອເປີດຮູບພົບພາບສອງພ້ອມ ຫຼື ຮູບຜະລິດຕະພັນ, Top &amp; Bottom (vertical stitch) ສຳລັບຮູບພາບກ່ວາງ ແລະ ເອກະສານສອງອັກສອນ, 2-in-1 Square (1:1) ສຳລັບ Instagram ແລະ WhatsApp DP, Blend / Overlay ສຳລັບຮູບຜົນຄູ່ປະສົມສອງຊັດ ຫຼື ເພີ່ມຮູບສອງພາບເຂົ້າດ້ວຍກັນ, ແລະ ID Card Front &amp; Back ສຳລັບເອກະສານແຜ່ນທີ່ສະອາດ</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>ຮູບແບກະຕິອອກ</th>
+              <th>ຄູ່ຮູບທີ່ສົມບັບທີ່ສຸດ</th>
+              <th>ການຕັ້ງຄ່າສົ່ງອອກທີ່ແນະນຳ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>ຂ້ອຍຂັນ (ອາກສອນ)</strong></td><td>ສຕຣິບຊ້າຍ + ຂວາວທີ່ກຳນົດຄວາມສູງໃຫ້ເທັກກັນ</td><td>ຮູບພ້ອດ, ແຕ່ງກາຍ, ຮູບກ່ອນ/ຫຼັງ</td><td>ຊ່ອງວ່າງ 8 ຕົ້ງ 16 px ສີຂາວ ຫຼື ສີງົວ</td></tr>
+            <tr><td><strong>ດ້ວຍ + ດ້ວຍ (ແຕ່ລາງ)</strong></td><td>ຊັດກັນຄວາມກ້າງດ້ວຍ + ຊັດກັນຄວາມສູງ</td><td>ທົ່ງກ່ວາງ, ຮູບຈະບັດແຊດ, ໃບບິນ</td><td>ຊ່ອງວ່າງ 10 ຕົ້ງ 20 px ສີຂາວ ຫຼື ສີດໍ່</td></tr>
+            <tr><td><strong>ສະໜາຍ 2-ໃນ-1 (1:1)</strong></td><td>1200 x 1200 px ເຟຣ້ມສະຫນຸ່ມສົມດູໃດ</td><td>2 ຮູບພາບໃນ 1 ເຟຣ້ມສຳລັບ Instagram / WhatsApp DP</td><td>16 ຖຶງ 24 px ຊ່ອງວ່າງ, 1080 ຫຼື 1200 px ຄວາມກ່ວງ</td></tr>
+            <tr><td><strong>ຜົນກັບ / ທັບທົ່ວ (Double Exposure)</strong></td><td>ຮູບພາບປະສົມເປັນເລີ່ງຊັ້ນທີ່ກ່ຽວກັນ</td><td>ຕໍ່ຕໍ່ຮູບພາກຮູບ, ປະຕິເສດໂລໂກ, ຜົນສູດຕໍ່ຕໍ່</td><td>55% ຄວາມສະຫນາສົມ, ສະຫນີມິກິດ ຫຼື Screen style</td></tr>
+            <tr><td><strong>ບັດປະຈຳຕົວ ດ້ານໜ້າ ແລະ ດ້ານຫລັງ</strong></td><td>1011 x 638 px CR80 ແຕ່ລະແຜ່ (300 DPI ອັດສະພາບ)</td><td>ບັດປະຈຳຕົວອາດຮານ, ບັດປະຈຳຕົວພານ, ໃບຂຽວລົດ, ເຄື່ອງປະກອບປະກັນຄວາມເພີ່ມ</td><td>20 px ຊ່ອງວ່າງ + ຄລິກດຽວ PDF ຫຼື ເຄື່ອງມື PDF A4</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>ເມື່ງໃດທີ່ຈະໃຊ້ 2 ຮູບພາບໃນ 1 ເຟຣ້ມ (1:1 Square)</h3>
+          <p>ຟີດສັງຄົມສັງກັດຮູບແຜ່ງກ່ຽວອອກເປັນສຕຣິບແຕ່ກ່ວ່າງ. ການວຽກຮູບຖິດສອງຂວາມສູງ ຂອງຂັ້ນຕອນ ຕັ້ງຄົນຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງຂອງ</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>ເມື່ອໃດຄວນໃຊ້ການເພີ່ມປັດດິງໃນໄຟລ໌ PNG ທີ່ມີຄວາມໂບ້າງເອງ</h3>
+          <p>ການເຊື່ອງຮູບຜົນສິນຄ້າ, ລາຍຊື່, ຫຼໍ່ແລ້ວ ຫຼອ້ງແບຣພອນ? ເລືອກ Transparent ພາຍໃນ Frame Background ແລະ ປ່ຽນ Export Format ເປັນ PNG (Lossless / Alpha) ເພື່ອໃຫ້ບໍ່ມີກ່ອງກັບສິດປະກອບຂອງທ່ານພາຍຫນ້າຂອງ artwork</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. ຮວມຮູບພາບໂດຍບໍ່ຕ້າງຕັດຫຼີດຫຼືສູນເສຍຄວາມຄັດສ່ຽງ (Aspect Match Math)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>ເມື່ອນຳຮູບພາບ 2 ຮູບທີ່ມີຂະຫນາດຕ່າງກັນມາປ່ຽງກັນ ການຮ່ວມແບບງ່າຍໆກັນແລະກັນກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັນແລະກັ Join2Photos ມີ ລຸ່ມ ໂຄງ ຂະໜາດ ທີ່ ກຳ ນັງທີ ເປັນ ສາມາດ ໃຫ້ ທ່ານ ຄວບຄຸມ ໄດ້ ທຸກ ພິເສດ:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>ປະສົງຕໍ່ກັນອັດຕະນະ (ບໍ່ຕັດຮູ່):</strong> ໂດຍປະຕິບັດສໍາລັບການຮ່ວມຂ້ອງຂັບຂ້ອງ ແລະ ແບບອົບລົມ. ສຳລັບການຈັດການອາດຸໂລການຕາມແຜນຕາມສະຖານທີ່ຕັດແຂວງ, ຮູບພາບທັງສອງຂື້ນເຂົ້າສູງພາບເພື່ອແຍກເຂົ້າກັນຄວາມສູງຂອງປິເກົ່າ (pixel height) ແບບແມ່ນກັນກັນ; ສໍາລັບການຈັດລັບແນວຕັ້ງ, ທັງສອງມີຄວາມກ່ວາພິເຊັນເຕີຍກວ່າກັນທັກດຽວກັນ. ບໍ່ມີພິເກດສະເພາະຖືກຕັດອອກຈາກນ້ຳມາກ, ຂໍ້ຄວາມ, ຫຼື ເຊື່ອງແຜ່ນເລີ່ມລະຫວ່າງບໍ່ເປັນເສຍບໍ່ແຕ່ 1 px ເທົ່ານັ້ນ.</li>
+        <li><strong>ພົລິດຕະລັດແທ້ຈາກພິເຊີລັດ:</strong> ວາດຮູບທີ່ 1 ແລະ ຮູບທີ່ 2 ດ້ວຍຄວາມກ່ວາງ ແລະ ສູງຕາມຈິງໂດຍບໍ່ແປ່ປ່ຽນ ຢູ່ກາງເຟຣ້ມ ປະສົນສຳລັບສະແດງພິເຊັກອາດ, ຮູບພາບໜ້າຈອໍ່ຂອງມະນິຕະລັກທີ່ຕົງກັນ, ຫຼືລາຍງານຂ່າວເຕີບັກທີ່ການເອີກຕໍ່ຕ້ອງບໍ່ໃຊ້ກັບຕົວອັກສອນທີ່ຄົມເກັບ</li>
+        <li><strong>ແຜລທີ່ຕັດເປັນແຜນເທິມ:</strong> ໃຊ້ການຕັດຄໍາເປັນກາງເພື່ອໃຫ້ຊຸດທັງສອງມີສິ່ງກໍານົດແບບສີ່ແລະສູງເທົ່າກັນ ທີ່ດີທີ່ສຸດເມື່ອນໍາຮັບຮູບຖ່ານກວ່າງ 16:9 ກັບຮູບຖ່ານສີ່ຈຳ 1:1 ເຂົ້າກັນເປັນກະດານ Instagram ຫຼື Before/After ທີ່ສາມສິດສະມາຊິກ</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>ຕົວຢ່າງການຕໍ່ຕໍ່ຕືມ (4:3 ແນວນານ + 9:16 ແນວຕັ້ງໂທຣສັງ, ວວທີສອງຂ້າງ):</strong><br>
+        ຮູບທີ່ 1 = 4000 x 3000 px (ອາເສບ 1.333) | ຮູບທີ່ 2 = 1080 x 1920 px (ອາເສບ 0.5625)<br>
+        ຄວາມສູງທີ່ກໍານົດໃຫ້ກັບສູງທີ່ກວ່າງທີ່ສຸດ (ຈຳກັດທີ່ 2000 px ດ້ານຍາວສຸດສຳລັບຄວາມສະຫຼົບໄວວວິດ) = 2000 px<br>
+        <code>ຮູບທີ່ 1 ປັບຂະຫນາດ = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>ຮູບທີ 2 ປັດຕະລາດ = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>ດ້ວຍ 12 px ຊ່ອງວ່າງ + 9 px ປ່ອງນອກ: ຂະໜາດຄັນວາດ = 3822 x 2018 px (ຂັ້ນຂອງຂັ້ນເທິງ ແລະ ຂັ້ນລັດຖະກອນກັບກັນ ບໍ່ມີການຕັດຫົວ).</code>
       </div>
 
       <h2 id="sec-dpi">3. ປ່ຽນຂະຫນາດຮູບພາບທີ່ຮວມແລະເລືອກ JPG, PNG, WebP, ຫຼື PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>ຮູບພາບດິຈິຕອລບໍ່ມີນິວ່ວທາງກາຍເປັນນິວ່ວຈົບກັບເມື່ອເຄື່ອງພິມຫຼືເວັບຜູ່ແຜ່ພິມພິເພັກພິເພັກໃຊ້ດັດຕົກລົງຕໍ່ນິວ່ວນຕໍ່ນິວ່ວ (DPI) ການແບ່ງຄວາມກ່ວາງພິເພັກພິເພັກດ້ວຍ 300 DPI ຈະບອກທ່ານວ່າຄວາມກ່ວາງພິເພັກພິເພັກໃນນິວ່ວ, ໃນຂະນະທີ່ການແບ່ງແບ່ງແບ່ງໃນໜ້າຈໍາອິນເຕີນພິເພັກພິເພັກດ້ວຍຂະຫນາດພິເພັກພິເພັກ ແລະ ຮູບແບ່ງແບ່ງແບ່ງໃນຮູບພາບ</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>ສູດຄິດຂະຫນາດພິມ: ຄວາມກວນພິມ (in) = ຄວາມກວນ Canvas (px) / Target DPI</code><br>
+        <code>ໜ້າແຜ່ຕ່າງ A4 @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>ບັດປະຈຳຕົວ CR80 (85.6 x 54 ມີມມື້) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>ຮູບແບຟອມການສົ່ງອອກ</th>
+              <th>ປະເພດການບິດອັດສະຫນາມ</th>
+              <th>ຄວາມໂບ້າງ (Alpha)</th>
+              <th>ການໃຊ້ງານທີ່ດີທີ່ສຸດ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>ສ່ວນສໍາລັບ (ສ້ອງ 15% - 100%)</td><td>ບໍ່ (ເຕັມພື້ນຫຼັກແບບຕື່ມ)</td><td>ຮູບພາບກ້ອງພາບ, ການອັບໂຫລດການສອບສະຫວັດຕໍ່ກ່ວາ 50 KB, ແນບເມວອິມເມວ</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>ແມ່ນ (ຊັນເຈນ 8-bit ທັງໝົດ)</td><td>ຮູບຖ້າຍແຜ່ຂ້າວດໍ່ມີຂ້າວ, ໂລໂກ້ພວກ PNG, ສະຕິໂກ້ລວມຕົວອັກສອນ</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>ທັດທະນາດແບບ lossy ຫຼື lossless</td><td>ແມ່ນ (ຮັບຊັນເຈນ)</td><td>ກະຟິກແບບບລອກໃຊ້ງານໄວ, ໂປຣໂຟໂລ້ສະເລີດໃນເວັບ (ກະຕິດຕ້າງ 25% ຖືກກ່າວກວນ JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>DCTDecode JPEG XObject ທີ່ຖືກຕັ້ງໃນ</td><td>ບໍ່ (ໜ້າເວັກເວັຕຣ໌ MediaBox)</td><td>ພິມບັດປະຈຳນວນໜ້າຫຼັງ ແລະ ໜ້າຕົວໃນ A4, US Letter, ຫຼື ເສັ້ນທາງ 85.6 mm ແຕກຕ່າງໆ</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="sec-privacy">4. Local Canvas Photo Combiner ແລະ Server Upload ແລະ Login Sites</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <h2 id="sec-privacy">4. ການຮົບຮູບພາບໃນແຜງແຕ່ທ່າງ vs. ເວັບໄຊທີອັບໂຫຼດ ແລະ ເວັບໄຊເຂົ້າສູ່ລະບົບ</h2>
+      <p>ສະຫວັດຈອນພ້ອມອອນໄລນີທີ່ຕັດອັນດັບສູງສະຫວັດຈອນພ້ອມສ່ວນວຽກຮູບພາບສົ່ງຮູບພາບທັງສອງພາບເຂົ້າສູ່ເຊີଟີເວັບເພື່ອລົບຮູບພາບ ImageMagick ຫຼື PHP GD ໃນເຄື່ອງແດງເຄື່ອງມືໃນເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື່ອງແດງເຄື ນັບນີ້ເພີ່ມຄວາມລຳຄາມຂອງການອັບໂຫຼດເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂົ້າເຂ</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>ຄວາມສາມາດ</th>
+              <th>Join2Photos (Canvas ເລົ່າການ)</th>
+              <th>ເອົາຂຶ້ນເວັ້ກເທິງເກົ່າ (PineTools / IMGonline)</th>
+              <th>ຊຸດບັນຊີ (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>ສະຖານທີ່ຮັບການປະກອບຮູບພາບ</strong></td><td>100% ເປັນຕ່າງໆ HTML5 Canvas ໃນຮູບການເບຣໂວເຊີ RAM</td><td>ອັບໂຫຼດໄປທີ່ເຊີເວີເຈັກການຈັດການຂໍ້ມູນທາງອອກ</td><td>ອັບໂຫຼດໄປທີ່ເຊີເວີວັດສະບາຍການກາງການວຽກກາງການ</td></tr>
+            <tr><td><strong>ກົດລະບົບບັນຊີ ຫຼື ກົດເຂົ້າສູ່ລະບົບ</strong></td><td>ບໍ່ມີ (ບໍ່ຕ້ອງລົງທະບຽນ)</td><td>ບໍ່ມີ, ແຕ່ມີໂປຣແກຣມຫຼາຍ</td><td>ຕ້ອງການບັນຊີຟຣີ ຫຼື ຈ່າຍເງິນບັນຊີ</td></tr>
+            <tr><td><strong>ນະເນິດການປັດຕຣີງ</strong></td><td>ບໍ່ມີນ້ຳແຕ່ງໃນການສົ່ງອອກທຸກປະເພດ</td><td>ປ່ຽງບໍ່ມີ, ເກີດກ່ຽວກັບ UI ປົກະຕິ 2018</td><td>ມີນ້ຳແຕ່ງຍ່າງທີ່ພຣີເມຍແລະການສົ່ງອອກ</td></tr>
+            <tr><td><strong>ເຄື່ອງມື PDF ແລະ Exam KB ໃນລະບົບ</strong></td><td>ແມ່ນ (PDF A4/ID + 20/50 KB binary search)</td><td>ໜ້າການທີ່ແຍກກັນແລະບໍ່ເຊື່ອມຕໍ່</td><td>ບໍ່ມີກະດັບກະຕົສາການຄົ້ນຫາແບບ binary search ສຳລັບ KB ສອບ</td></tr>
+            <tr><td><strong>ດີເມ້ອງໃຫ້ລອດ, Swap ແລກ ແລກ ແລະ Ctrl+V Paste</strong></td><td>ແມ່ນ, ທຳໄດ້ໃນທັງເວລາທີ່ໂຫລດ</td><td>ເລືອກໄຟລ໌ແບບມືແຕ່ໜ້າ, ບໍ່ມີການມອບແບບສອງຕາ</td><td>ຕ້ອງສ້າງໂພເຈັດຕະລາດແບບວ່າງ</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="sec-devices">5. Join 2 Photos ຢູ່ iPhone, Android, Samsung, WhatsApp ແລະ Windows (ບໍ່ຕ້ອງໂຫຼດແອັບ)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <h2 id="sec-devices">5 ຕໍ່ພ້ອມຮູບ 2 ພາບ ດ້ວຍ iPhone, Android, Samsung, WhatsApp ແລະ Windows (ບໍ່ຕ້ອງຕິດຕັ້ງແອັບ)</h2>
+      <p>ທ່ານບໍ່ຕ້ອງການ Photoshop, ແອັບຕັ້ງຈາກ Play Store ທີ່ມີໂຮງໂປຂາຍໂດຍຕັ້ງ, ຫຼື Microsoft Word ຕາຕະລາງເພື່ອລວມຮູບສ້ອງພາບໃຫ້ສະດີ ບຣາວເຊີແດດັກສັກແລະເດັກຕົກເສັດທັງໝົດສະເພາະສະແດງສາມາດລວມ Canvas ໄດ້ກາງພິມຈາກຫົວພາບ ຫຼື clipboard ຂອງທ່ານ:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone ແລະ iPad (Safari / Apple Photos):</strong> ກົດຮູບທີ່ 1, ເລືອກ Photo Library, ເລືອກຮູບພົມທີ່ນິດທີ່ນຶງ, ແລະກົດຮູບທີ່ 2. ເນື້ອງການຮູບ HEIC ຂອງ iPhone ຈະຖອດຮູບໃນ Safari ເປັນ Canvas pixels, ທ່ານສາມາດຮວມຮູບ iPhone ສອງພົມແຖວກັນແລະສົ່ງອອກເປັນ JPG ຫຼື PDF ແບບສາມາດໃຊ້ໄດ້ເທົ່ານັ້ນໂດຍບໍ່ຕ້ອງຕິດຕັ້ງ Shortcuts.</li>
+        <li><strong>ແອຣໂດດ ແລະ ຊາມຊັງ ແກລັກຊີ (Chrome):</strong> ກົດແຕ່ລະຊ່ອງອັດໂຫຼດເພື່ອດຶງຮູບຈາກ Google Photos, Samsung Gallery, ຫຼືໂຟເລີກ Downloads. ແຕ່ງເວັ້ນກັບກີດກຣິດທີ່ກາງຂອງ Samsung Gallery, Join2Photos ຮັກສາຄວາມແຈ້ງເຕີມແລະໃຫ້ທ່ານເປີດ, ຄວບ, ສັ້ນຊອກ ຫຼື ຈຳກັດຂະໜາດໄຟລ໌ໃນ kilobytes.</li>
+        <li><strong>Windows 10 / 11 ແລະ macOS (ວິທີການວັດຈັກ Clipboard):</strong> ຖ້າຍ້າຍສ້ອງໜ້າທະສົກດີກັບ Win + Shift + S ໃນ Windows ຫຼື Cmd + Ctrl + Shift + 4 ໃນ Mac, ຄລິກໃດໆທີ່ Join2Photos, ແລະກົດ Ctrl + V (ຫຼື Cmd + V) ສອງຄັ້ງ. ຮູບໃນຄລິບບອດແຕ່ລະອັນຈະຕົກແລະເຂົ້າສູ່ຊ່ອງທີ່ວ່າງທີ່ຕໍ່ກັນ</li>
       </ul>
 
       <h2 id="sec-exams">6. ການຮ້ອງເອກ PDF ບັດປະຈຳນຳ, ການຜະລິດຄືນຄູ່ຄົນ ແລະ ຂໍ້ມູນລາຍລະອຽດຮູບພາບສອບ + ລະເມີນລາຍຊື່</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>ພອນທີ່ຮັບສະຫມັກ, ການພິຈາລາການຂອງມະຫາວິທະຍາໄລ, ແລະ ແບບຟອມ KYC ຂອງທະນາຄານ ແມ່ນບໍ່ກ່ຽງກັບຜູ່ສະຫມັກໃຫ້ຮວມໄຟລ໌ ສອງໄຟລ໌ເປັນເປັນກຳລັງດ້ວຍກັນ, ແຕ່ແມ່ນເປັນຮູບພາບ + ລາຍລະອຽດລະມືໃນຮູບພາບເດຍໜຶຈະມີຂະຫນ່າຍໄຄໃດໜຶ່ງ, ຫຼືເປັນ PDF ບັດປະຈາຍດ້ວຍກັນດ້ວຍກັນ ເທົ່າທີ່ການເປັນຄວາມສະໝັກຂອງ JPEG ດ້ວຍການລອງທອບແລະຂໍ້ຜິດພາດ ກະລຸນາໃຊ້ຂະບວນການທີ່ແນະນຳສໍາລັບງານຂອງທ່ານ:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>ຂໍ້ກຳລັງວຽກການ / ປ່ອງການ</th>
+              <th>ລາຍການເຄື່ອງມື້ສໍາລັບວິທີການເລືອກ</th>
+              <th>ຂະໜາດເປົ່າຍ / ກະຕິກະສາ</th>
+              <th>ລະບົບອັດຕະໂນມັດໃນເຄື່ອງ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / ສອບສອງຮູບ + ລາຍຊື່</strong></td><td><a href="/photo-and-signature-joiner/">ການເຊື່ອມຮູບພາບ ແລະ ລາຍລະດັບ</a></td><td>560 x 960 px ຫຼື 500 x 650 px</td><td>ກະຕິກະສາຂາວ + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
+            <tr><td><strong>PDF ຫນ້າຫລັງ ແລະ ຫນ້າຫລັງຂອງບັດປະຈຳປະຈຳນວນ</strong></td><td><a href="/combine-2-photos-to-pdf/">ຮ່ວມຮູບພາບ 2 ຮູບເປັນ PDF</a></td><td>A4 ສະຕາດ, US Letter, ຫຼື 85.6 x 54 mm</td><td>ເຄື່ອງຂຽນ PDF 1.4 ແບບ Pure JS ດ້ວຍຂະຫນ້າພິມ 0 / 10 / 20 ມີມີຕຣິ</td></tr>
+            <tr><td><strong>ສັງຄົມ / ການແປງຮູບແຍກ</strong></td><td><a href="/before-and-after-photo-maker/">ກ່ອນ ແລະ ຫຼັງ ສ້າງຮູບພາບ Join2Photos</a></td><td>ອັຕ້ອຕະ, 1:1, 4:5 Instagram, 16:9</td><td>ພາບປະເພດສະແດງຜົນດ້ວຍສ້ລີເສັດ + ເບສແດງ Before/After ທີ່ສະອາດ</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. ຜິດພາດ 7 ຂໍ້ໃນການລວມຮູບພາບ 2 ຮູບທີ່ເປັນສະຫນາມໃຫ້ຂອບແດນໝູ່ຫຼືຖກປະຕິເສດ</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>ການປັບພາບຮູບພາບຂະຫນາດນ້ອຍ 300 px ກັບຮູບພາບກ້າງການ 4000 px:</strong> ການຂໍ້ຍ່າງຮູບພາບນ້ອຍໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃຫ້ໃ ສາມາດເລືອກໃຊ້ໄຟລ໌ຈາກກ້ອງການຫືສະການສາການໄດ້ເທົ່ານັ້ນ</li>
+        <li><strong>ການສືບຄືກອນ PNG ທີ່ມີພື້ນຫນ້າເປັນເປັນ JPG:</strong> JPG ບໍ່ມີຊັນອັນເຟາ (alpha channel) ແລະ ປ່ຽນປິກເຊວໂທລະສັບທີ່ເປັນພາບເປັນສີຂາວ ຫຼື ສີດຳເຜິ້ງເດັກ ປ່ຽນຮູບແບບອັດເອກເປັນ PNG ທັງໝົດເມື່ອເລືອກພື້ນຖາງເປີດ</li>
+        <li><strong>ລືມການສາກອນໂທລະສັບທີ່ມັກກັງວລັງ:</strong> ເອີມສະໜາມຫຼືລາຍລະສັບທີ່ຖ້າຍແນວຂ້າງຕ່າງຕ້ອງກົດ Rotate 90 ກ່ອນລວມເພື່ອໃຫ້ຜູ່ຕຮອບການສອບແລະເຄື່ອງອ່ານ OCR ອ່ານຂ້າງລວງໄດ້</li>
+        <li><strong>ອັບໂຫລດກະຕົກສີສະຫວ່າງຫລັງລາຍຊື່:</strong> ແຜ້ງສະຫວ່າງສົ່ງສີຂາວເປັນສີດໍ່ມີຄວາມສົ່ງເມືອງມືຖືກເປັນສີດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວາມສົ່ງດໍ່ມີຄວ ໃຊ້ຕັດເຈືອດ &quot;Clean Gray Paper Background&quot; ໃນ Photo + Signature Joiner ເພື່ອການພິກເສັດພິກເສລາກາເກີນໃຈເປັນ #ffffff (<a href="/photo-and-signature-joiner/">ການເຊື່ອມຮູບພາບ ແລະ ລາຍລະດັບ</a>)</li>
+        <li><strong>ການບັດຮູບພາບ 4:3 ເຂົ້າໄປໃນຊຸດ 9:16 ທີ່ຄວາມກາງກວດດັ່ງດ້ວຍ Cover Crop:</strong> ການປະຕິບັດປະກາດຕັດຂັ້ນຂ້າໄດ້ສະເພາະສຳລັບແຜນປາກສະໄລ, ແຕ່ສຳລັບບັນທຶກບັດປະຈຳປະກອບ ຫຼື ແຈກປະກອບ ຄວນຕ້ອງເປີດ &quot;Auto-Match Seam (No Cropping)&quot; ຂື້ນທຸກຄັ້ງ ເພື່ອໃຫ້ໂຕເລກທີ່ມຸງສິ່ງບໍ່ໄດ້ຖືກຕັດຕອນ.</li>
+        <li><strong>ການປັດຈະກອນໄຟລ໌ PNG ໃຫ້ສູສະຫລາດ 50 KB ສຳລັບເພີ່ມເຂົ້າພୋທານີ:</strong> PNG ແບບ lossless ແລະ ແລະບໍ່ແດ່ກວ່າຈະຫຍ່ງກວ່າ 150 KB ສໍາລັບຮູບພາບທີ່ເປັນສຽງຈິງ. ເລືອກ JPG (ຫຼື WebP ສໍາລັບເວັບ) ເມື່ອມີການປະຕິບັດ Target Max Size (KB)</li>
+        <li><strong>ການສ່ອງຂ້າມສ່ວນຕົວເຊີດອດອາດຮາຍ, ໃບສະໜາມຂັບຂຽງ, ຫລັກທະນາຄານໄປຍັງເວັບເຄີຕຕົວແປ:</strong> ການໃຊ້ຄຸນມືຂອງ Canvas ໃນເບຣົວເຊີ ໃຫ້ຜົນລັບບໍ່ແຕກກັນ ຫຼື ຂັດກ່ວາ ຈາກບໍ່ຕ້ອງອັບໂຫຼດເອກະສານປັນຍາກຕົວເຂົ້າໄປທາງເຊີເວີນນອກ.</li>
       </ol>
     </article>
 

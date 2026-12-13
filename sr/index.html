@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Фотографија у PDF</a>
         <a href="/before-and-after-photo-maker/">Пре и после</a>
         <a href="/photo-and-signature-joiner/">Фотографија + потпис</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">Како ради</a>
         <a href="/contact/">Контакт</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Изабери или дргај 2 фотографије</h2>
+            <h2 class="panel-title">1. Изаберите или отачите 2 фотографије</h2>
             <span class="privacy-badge">100% локални браузерски Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Фотографија 1 (Лево или Горње)</span>
-              <span class="slot-hint">Кликни, дргај или Ctrl+V залепи</span>
+              <span class="slot-hint">Кликните, отачите или залепите Ctrl+V</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Фотографија 2 (Десно или Доње)</span>
-              <span class="slot-hint">Кликни, дргај или Ctrl+V залепи</span>
+              <span class="slot-hint">Кликните, отачите или залепите Ctrl+V</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Изабери окvir размака</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Изабери окvir размака">
+              <span class="control-label">2. Изаберите окvir lay-outa</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Изаберите окvir lay-outa">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Поредом</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Горе и Доње</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-у-1 Квадрат (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Преplitaj / Прекриј</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Мешање / Преклапање</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">ИД Карта Предња и Задња</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Непрозрачност прекривања (%)</label>
+                  <label class="control-label" for="blend-mix-range">Непрозрачност преклапања (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Стил преplitanja</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Гладко двоструко изложење</option>
-                  <option value="screen">Осветли / Screen смешај</option>
-                  <option value="multiply">Дубоки multiply смешај</option>
+                  <option value="source-over" selected>Гладна дупла експозиција</option>
+                  <option value="screen">Осветљење / Скреен мешање</option>
+                  <option value="multiply">Дубoko множитељско мешање</option>
                   <option value="overlay">Висококонтрастни прекрив</option>
                 </select>
               </div>
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">Максимална ширина (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Нативна цео HD (До 2000 px)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
-                      <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="1920">1920 пкс (Фул ХД)</option>
+                      <option value="1200">1200 пкс (Блог / Социјалне мреже)</option>
+                      <option value="1080">1080 пкс (Инстаграм / Вацап)</option>
+                      <option value="800">800 пкс (Лаган веб)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Напис 1. фотографије</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Напис 1 (нпр. Претходно / Предње)">
+                    <label class="control-label" for="label-a">Наслов фотографије 1</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Наслов 1 (нпр. Претходно / Предња страна)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Напис 2. фотографије</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Напис 2 (нпр. Posle / Задње)">
+                    <label class="control-label" for="label-b">Наслов фотографије 2</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Наслов 2 (нпр. Nakon / Задња страна)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Брзи премацач упутство</h2>
+      <h2 class="toc-title">Теми које се обављају</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Спој слика поред и поред, горе и доле, 2-у-1 оквир или Бленд</a></li>
         <li><a href="#sec-aspect">2. Укључите слике без одсекања или губитка квалитета (Математика подударања аспекта)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Пуни упутство за спој фотографија: Поред и поред, Бленд, Мобилни савети и Величини портала</h2>
-      <p>Спојавање две слике у једну чисту рамку траје секунде без инсталације апликације или пречка за регистрацију. Да желите да спојите две фотографије по страници за Инстаграм или WhatsApp ДП, спојите портрете парова, спојите предњу и задњу страну ID картице у 1 PDF, или промените величину фотографије и потписа на 20 KB или 50 KB, Join2Photos обрађује сваки пиксел локално у HTML5 Canvas-у. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Инжењеровано и верификовано од стране Акшая Пимпле користећи HTML5 Canvas 2D композицију, чисти JavaScript бинарни претрага КБ компресију, и ISO 216 / ID-1 милиметарска PDF геометрија. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Како комбиновати две фотографије онлајн бесплатно (пored поред, мешање, ПДФ и испитни КБ)</h2>
+      <p>Спојавање две слике у једну чисту рамку траје секунде без инсталације апликације или пречка за регистрацију. Да желите да спојите две фотографије по страници за Инстаграм или WhatsApp ДП, спојите портрете парова, спојите предњу и задњу страну ID картице у 1 PDF, или промените величину фотографије и потписа на 20 KB или 50 KB, Join2Photos обрађује сваки пиксел локално у HTML5 Canvas-у. Да ли покушавате да комбинујете слике без губитка квалитета, направите фрему за спајање две фотографије, поставите две слике по стране за Инстаграм приче, или скупите спајanje документа на 20 КБ или 50 КБ, сваки лаут и формат извоза ради одмах без најаве</p>
+      <p><strong>Аутор и проверка:</strong> Инжењеровано и верификовано од стране Акшая Пимпле користећи HTML5 Canvas 2D композицију, чисти JavaScript бинарни претрага КБ компресију, и ISO 216 / ID-1 милиметарска PDF геометрија. (<a href="/about/">О аутору и Canvas методици</a>)</p>
 
       <h2 id="sec-layouts">1. Спој слика поред и поред, горе и доле, 2-у-1 оквир или Бленд</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Изаберите По стране (хоризонтално) када упоређујете два портрета или продуктске снимке, Горње и Доње (вертикално шивање) за шире скриншоте и дупле рачуне, 2-у-1 Квадрат (1:1) за Инстаграм и Ватсап ДП, Бленд / Преклапање за парне двоекспонентне миксове или додавање једне фотографије на другу, и ИД Карта Предња и Задња за чисте листе докумената</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Join2Photos Mod Frame</th>
+              <th>Излазна геометрија</th>
+              <th>Идеални пар фотографија</th>
+              <th>Препорučивана подешавања извоза</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Поредом (хоризонтално)</strong></td><td>Леви и десни трак подењени по висини</td><td>Портрети, облеке, снимци пре и после</td><td>8 до 16 пиксела белог или слонова белиног размака</td></tr>
+            <tr><td><strong>Горње и доње (вертикално)</strong></td><td>Горњи и доњи стак подењени по ширини</td><td>Широки пейзажи, скриншоти чата, рачуни</td><td>10 до 20 пиксела белог или црног размака</td></tr>
+            <tr><td><strong>Квадрат 2-у-1 (1:1)</strong></td><td>1200 x 1200 пиксела уравнотежен okvir</td><td>2 фотографије у 1 оквиру за Инстаграм / WhatsApp профилну слику</td><td>16 до 24 пиксела размака, ширина 1080 или 1200 пиксела</td></tr>
+            <tr><td><strong>Мешање / Преклапање (двострука експозиција)</strong></td><td>Подравњани слојеви compounds фотографије</td><td>Спојај фотографије парова, наложи водяни знак, закатни микс</td><td>55% опацитета, гладки микс или Screen стил</td></tr>
+            <tr><td><strong>Предња и задња страна ID картице</strong></td><td>1011 x 638 пиксела CR80 плоча (300 DPI)</td><td>Адхар, ПАН, возачка дозвола, осигуравајуће картице</td><td>20 пиксела размака + 1-клик PDF или А4 PDF алат</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>Када користити 2 фотографије у 1 оквиру (1:1 квадрат)</h3>
+          <p>Социјалне мреже уређују ультрашироке хоризонталне спојове у уzke траке. Постављањем две вертикалне портрената поред себе у квадратном оквиру 1200 x 1200 пиксела, попуњавате мобилне екране чисто без неудобног летербокса.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Када користити прозрачно PNG попуњење</h3>
+          <p>Спојате два изрезана производита, потписа или бранд логота? Одаберите Прозрачно под Оквир позадине и промените Формат извоза у PNG (Без губитка / Алфа) тако да не буде čврсте кутије иза вашег дела.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Укључите слике без одсекања или губитка квалитета (Математика подударања аспекта)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Како спајате две фотографије са различитим димензијама, наивни комбинетори или неистачно стречају једну фотографију или оставите велике празне степени по шву. Join2Photos нуди три детерминистика режима скалирања тако да имате контролу над сваким пикселом:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Аутоматски шав (Без усекања):</strong> Подразумевани режим за бочно и вертикално спајање. За хоризонталне layoute, обе слике скалирају пропорционално да имају исту пиксел висину; за вертикалне layoute, обе имају исту пиксел ширину. Ниједном пикселом није усечено лице, текст или хоризонт.</li>
+        <li><strong>Оригинални природни пиксели:</strong> Црта Фото 1 и Фото 2 у тачним неизмјененим ширини и висини centrirane у оквиру. Корисно за пиксел-арт спрайтове, скриншотове корисничког интерфејса на истквим мониторима или техничке грешке где интерполација не сме да додире остри текст.</li>
+        <li><strong>Равномерно усечени плочице:</strong> Користи централирано покривање тако да и два слота zauзевају исте ширине и висине правоугаоника. Најbolje за комбиновање широке 16:9 фотографије са квадратном 1:1 фотографијом у симетричним Инстаграм или Пре/После плочицама.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Пример усаглаšenог шева (4:3 пейзаж + 9:16 портренат телефона, поред себе):</strong><br>
+        Фотографија 1 = 4000 x 3000 пиксела (Однос 1.333) | Фотографија 2 = 1080 x 1920 пиксела (Однос 0.5625)<br>
+        Цељова усаглашена висина (ограничена на 2000 пиксела макс ивице за брзу и остру обраду) = 2000 пиксела<br>
+        <code>Фотографија 1 скалирана = round(2000 * 4000 / 3000) = 2667 x 2000 пиксела</code><br>
+        <code>Фотографија 2 скалирана = round(2000 * 1080 / 1920) = 1125 x 2000 пиксела</code><br>
+        <code>Са 12 пиксела размака + 9 пиксела спољашњег пединга: Укупно płотно = 3822 x 2018 пиксела (тачно равни горње и доње ivice, без усечених глаова).</code>
       </div>
 
       <h2 id="sec-dpi">3. Промените величину спојених фотографија на 20 КБ, 50 КБ, 100 КБ и одаберите JPG, PNG, WebP или PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Дигиталне слике немају физичке инчије док штампач или PDF прегледач не мапира пикsele на папир користећи тачака на инч (DPI). Дјељење пиксел ширине са 300 DPI даје оштру ширину фотолаб штампе у инчија, dok се за дељење на екрану користи само димензије пиксела и формат компресије.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Формула за штампање: Ширина штампе (in) = Ширина канваса (px) / Цељни DPI</code><br>
+        <code>А4 цела страница @ 300 DPI: 8,27 in x 11,69 in = 2480 x 3508 px</code><br>
+        <code>CR80 ID картица (85,6 x 54 mm) @ 300 DPI: (85,6 / 25,4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Формат извоза</th>
+              <th>Тип компресије</th>
+              <th>Провидност (Алфа)</th>
+              <th>Најбољи сценариј коришћења</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Губитивна (слидер 15% до 100%)</td><td>Не (попуњава čврсту позадину)</td><td>Фотографије камере, уписи испита испод 50 KB, прилози е-поште</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Безгубитивна DEFLATE</td><td>Да (пуни 8-битни алфа канал)</td><td>Снимци екрана са текстом, комбиновани PNG логотипи, провидне наклейке</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Модерна губитивна или безгубитивна</td><td>Да (подржана алфа)</td><td>Бrzа графика за блогове, лаки веб портфолио (на 25% до 35% мања од JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Уграђени DCTDecode JPEG XObject</td><td>Не (векTORска страница MediaBox)</td><td>Штампање ID са предње и задње стране на А4, US Letter или точној карти 85,6 мм</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Локални Канвас спој фотографија против уploada на сервер и сајтова за логин</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Бројни онлајн алати за спајање фотографија учитавају обе слике на удаљени сервер ради покретања ImageMagick или PHP GD скрипти у облаци. То додава закашњење при учитавању, изложива личне porodičне фотографије или скенове личних карта логовима трећих страна и често ограничује moderne формати за плаћене планове.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>Могућност</th>
+              <th>Join2Photos (Локални Canvas)</th>
+              <th>Легаци сервер аплоадоци (PineTools / IMGonline)</th>
+              <th>Аккаунт сьюти (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Где се слике процесирају</strong></td><td>100% локални HTML5 Canvas у меморији прегледача</td><td>Уплоадовано на удаљени серверски складиште</td><td>Уплоадовано на облачне радне сервере</td></tr>
+            <tr><td><strong>Зид налога или налога</strong></td><td>Ниједан (нема регистрације)</td><td>Ниједан, али тежак рекламном збуњу</td><td>Обavezан бесплатан или плаћени налог</td></tr>
+            <tr><td><strong>Политика водяних знакова</strong></td><td>Никакви водяни знакови на извозу</td><td>Обично нема, застарео 2018 интерфејс</td><td>Водяни знакови на премиум шаблонима/извозу</td></tr>
+            <tr><td><strong>Уграђени PDF и алатки за испитне КБ</strong></td><td>Да (A4/ID PDF + 20/50 KB бинарна претрага)</td><td>Раздвоји неповезане стране</td><td>Нема бинарно-претрага ОГ лимитера</td></tr>
+            <tr><td><strong>Инстант демо, замена и Ctrl+V залепи</strong></td><td>Да, ради одмах при учитавању</td><td>Само ручни избор фајла, без прегледа у реалном времену</td><td>Потребно је креирати пратан пројект канвас</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. Спој 2 фотографије на iPhone, Андроид, Самсунг, WhatsApp и Виндоус (без апликације)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Није вам потребан Photoshop, трећестрани колаж апликације из Play Store пуне реклама или табеле из Microsoft Word да бисте чисто спојили две слике. Сваки модерни мобилни и десктопски прегледач подржава локални Canvas композитинг директно из ваше библиотеке фотографија или клипборда:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone &amp; iPad (Safari / Apple Фото):</strong> Кукање на Фото 1, одабир Фото библиотеке, одабир прве слике, затим кукање на Фото 2. Зато што iPhone HEIC фотографије аутоматски декодирају у Canvas пиксели у Сафари, можете комбиновати две iPhone фотографије по страници и извозати универзални JPG или PDF без инсталирања Шорткаутса.</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Кукање на свако утоварно место за преузимање фотографија из Гугл Фотоса, Самсън Галерије или фолдера Преузета. Напротив фиксном колажу Самсън Галерије, Join2Photos чува punу ресолуцију и дозволява ротацију, флип, замену места или ограничавање величине датотеке у килобайтима.</li>
+        <li><strong>Windows 10 / 11 &amp; macOS (Залепи из пресног тастатура):</strong> Захватите два прозора или фрагмента документа са Win + Shift + S на Виндоусу или Cmd + Ctrl + Shift + 4 на Маку, кликните где god на Џоин2Фотос и притисните Ctrl + V (или Cmd + V) два пута. Свака слика из клипборда одмахпада у следеће празне место.</li>
       </ul>
 
       <h2 id="sec-exams">6. Спој PDF картице идентификације, Бленд парова и спецификации фотографије за испит + потпис</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Рекрутерски портали, универзитетски прилози и банковни KYC обрасци често траже од пријављача да споје два посебна фајла у један поднос, или као једну слику Фотографија + Потпис под строгим лимитом килобайта, или као PDF картице идентификације са претходне и задње стране. Umesto da pogadate podešavanja kvaliteta JPEG-a pokusaj-om i greskama, koristite naše posvecene tokove rada:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Радни ток / захтеви портала</th>
+              <th>Рута посвећеног алата</th>
+              <th>Циљне димензије / папир</th>
+              <th>Уграђена аутоматизација</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / фото и потписи за испит</strong></td><td><a href="/photo-and-signature-joiner/">Фото и спојник потписа</a></td><td>560 × 960 пиксела или 500 × 650 пиксела</td><td>Бјелилац папира + бинарна претрага 20 KB / 50 KB / 100 KB лимита</td></tr>
+            <tr><td><strong>ИД карта предnja и задна страна PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Комбинуј 2 фотографије у PDF</a></td><td>А4 портрет, US Letter или 85.6 x 54 mm</td><td>Pure JS PDF 1.4 писач са 0 / 10 / 20 mm штампалим ивицама</td></tr>
+            <tr><td><strong>Социјална / трансформација сплит</strong></td><td><a href="/before-and-after-photo-maker/">Пред и после креатор фотографија</a></td><td>Ауто, 1:1, 4:5 Инстаграм, 16:9</td><td>Интерактивни сплит-слидер преглед + чисти Пре/После знакови</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Седм грешака при споју две фотографије које verooravaju размите ивике или одбивања</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>Спојавање мале 300 пкс минијатуре са 4000 пкс фотоапаратом:</strong> Скалирање мале слике скриншота veroorava видиму пикселацију. Увек почињате са оригиналним датотекама фотоапарата или скенера када је могуће.</li>
+        <li><strong>Извоз прозрачних ПНГ логота као ЈПГ:</strong> ЈПГ нема алфа канал и конвертује прозрачне пикселе у чисто белу или црну. Промените Излазни формат у ПНГ када одаберете Прозрачну позадину.</li>
+        <li><strong>Заборав ротираног телефон скена:</strong> Скенирани лични карте или потписи снимити бочно потребују brz клик на Ротација 90 пре спајања тако да прегледачи испита и ОСК скенери прочитају управан текст.</li>
+        <li><strong>Постављање сенкевитог сивог папира иза потписа:</strong> Сенке смартфона чине белу bilježnicu темно сивом. Користите пречистку сиве позадине папира у Фото + потпис спојеру да прагните пикsele папира чисто у #ffffff. (<a href="/photo-and-signature-joiner/">Фото и спојник потписа</a>)</li>
+        <li><strong>Форсирање 4:3 фото у узу 9:16 слоту са Кривом прекривањем:</strong> Криво прекривање сече ивице чисто за уметничке плочице, али за личне карте или сертификате увек користите Ауто-саглашење шва (Без сечења) тако да углови бројеви никada не budu isečeni.</li>
+        <li><strong>Компресирање ПНГ датотека да би се достигло лимита 50 КБ портала:</strong> ПНГ је безгубни и реткад се смањује испод 150 КБ за реалне фотографије. Изаберите ЈПГ (или ВеБП за веб) када је омогућен Максимални циљни размер (КБ).</li>
+        <li><strong>Слање приватних Адхара, возачких дозвола или банкарских карти на облачне конвертере:</strong> Браузер-локални Canvas алати дају исту или остреју излазну слику без учитавања личних датотека на спољне сервере.</li>
       </ol>
     </article>
 

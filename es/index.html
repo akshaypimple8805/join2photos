@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Foto a PDF</a>
         <a href="/before-and-after-photo-maker/">Antes y después</a>
         <a href="/photo-and-signature-joiner/">Foto + firma</a>
-        <a href="#join-guide">Guía</a>
+        <a href="#join-guide">Cómo funciona</a>
         <a href="/contact/">Contacto</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Pick or Drop 2 Photos</h2>
+            <h2 class="panel-title">1. Elige o suelta 2 fotos</h2>
             <span class="privacy-badge">Lienzo del navegador 100 % local</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Foto 1 (Izquierda o arriba)</span>
-              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
+              <span class="slot-hint">Toca, suelta o pega con Ctrl+V</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Foto 2 (Derecha o Abajo)</span>
-              <span class="slot-hint">Tap, drop, or Ctrl+V paste</span>
+              <span class="slot-hint">Toca, suelta o pega con Ctrl+V</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Choose Layout Frame</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Choose Layout Frame">
+              <span class="control-label">2. Elige marco de diseño</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Elige marco de diseño">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Juntos Horizontalmente</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Uno Abajo del Otro</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-en-1 Cuadrado (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Blend / Overlay</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Mezcla / Superposición</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">Tarjeta de Identidad Frente y Dorso</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Overlay Mix Opacity (%)</label>
+                  <label class="control-label" for="blend-mix-range">Opacidad de mezcla de superposición (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Blend Style</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Smooth Double Exposure</option>
-                  <option value="screen">Lighten / Screen Mix</option>
-                  <option value="multiply">Deep Multiply Mix</option>
+                  <option value="source-over" selected>Doble exposición suave</option>
+                  <option value="screen">Aclarar / Mezcla Screen</option>
+                  <option value="multiply">Mezcla profunda Multiply</option>
                   <option value="overlay">High-Contrast Overlay</option>
                 </select>
               </div>
@@ -230,9 +230,9 @@
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>HD Completo Nativo (Hasta 2000 px)</option>
                       <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1200">1200 px (Blog / Redes sociales)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Web ligero)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Photo 1 Caption</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Caption 1 (e.g. Before / Front)">
+                    <label class="control-label" for="label-a">Leyenda Foto 1</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Leyenda 1 (p. ej. Antes / Frente)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Photo 2 Caption</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Caption 2 (e.g. After / Back)">
+                    <label class="control-label" for="label-b">Leyenda Foto 2</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Leyenda 2 (p. ej. Después / Atrás)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Guía de salto rápido</h2>
+      <h2 class="toc-title">Temas tratados</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Fusionar imágenes lado a lado, arriba y abajo, marco 2 en 1 o Mezcla</a></li>
         <li><a href="#sec-aspect">2. Combinar imágenes sin recortar ni perder calidad (Matemática de coincidencia de aspecto)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Guía completa de unidor de fotos: lado a lado, mezcla, consejos móviles y tamaños de portal</h2>
-      <p>Combinar dos fotos en un marco limpio toma segundos sin necesidad de instalar aplicaciones ni muros de registro. Ya sea que quieras fusionar dos fotos lado a lado para Instagram o la foto de perfil de WhatsApp, combinar retratos de parejas, fusionar tarjetas de identificación frontal y posterior a 1 PDF, o redimensionar una foto y una firma a 20 KB o 50 KB, Join2Photos procesa cada píxel localmente dentro del HTML5 Canvas. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Desarrollado y verificado por Akshay Pimple usando HTML5 Canvas 2D compositing, compresión binaria JavaScript pura para KB y geometría PDF ISO 216 / ID-1 milímetro. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Cómo combinar dos fotos online gratis (lado a lado, mezcla, PDF y KB de examen)</h2>
+      <p>Combinar dos fotos en un marco limpio toma segundos sin necesidad de instalar aplicaciones ni muros de registro. Ya sea que quieras fusionar dos fotos lado a lado para Instagram o la foto de perfil de WhatsApp, combinar retratos de parejas, fusionar tarjetas de identificación frontal y posterior a 1 PDF, o redimensionar una foto y una firma a 20 KB o 50 KB, Join2Photos procesa cada píxel localmente dentro del HTML5 Canvas. Ya sea que estés intentando combinar fotos sin perder calidad, crear un marco para fotos unidas, colocar dos imágenes una al lado de la otra para historias de Instagram, o reducir un documento a 20 KB o 50 KB, cada formato de diseño y exportación funciona al instante sin registro.</p>
+      <p><strong>Autor y Verificación:</strong> Desarrollado y verificado por Akshay Pimple usando HTML5 Canvas 2D compositing, compresión binaria JavaScript pura para KB y geometría PDF ISO 216 / ID-1 milímetro. (<a href="/about/">Acerca de y Metodología de Canvas</a>)</p>
 
       <h2 id="sec-layouts">1. Fusionar imágenes lado a lado, arriba y abajo, marco 2 en 1 o Mezcla</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Selecciona Horizontal (lado a lado) al comparar dos retratos o fotos de productos, Vertical (puntos de vista) para capturas de pantalla amplias y recibos duales, Cuadrado 1:1 (2 en 1) para Instagram y fotos de perfil de WhatsApp, Mezcla / Superposición para mezclas de doble exposición de parejas o para agregar una foto sobre otra, y Frente y Dorso de Tarjeta de Identificación para hojas de documentos limpios.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Modo de Cuadros Join2Photos</th>
+              <th>Geometría de Salida</th>
+              <th>Par Ideal de Fotos</th>
+              <th>Configuración de Exportación Recomendada</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Junto al Lado (Horizontal)</strong></td><td>Tiras izquierda y derecha con altura igualada</td><td>Retratos, conjuntos, fotos antes/después</td><td>8 a 16 px de espacio blanco o marfil</td></tr>
+            <tr><td><strong>Arriba y Abajo (Vertical)</strong></td><td>Pila superior e inferior con ancho igualado</td><td>Paisajes amplios, capturas de chat, recibos</td><td>10 a 20 px de espacio blanco o carbón</td></tr>
+            <tr><td><strong>1 en 1 Cuadrado (1:1)</strong></td><td>Cuadro equilibrado de 1200 x 1200 px</td><td>2 fotos en 1 marco para Instagram / DP de WhatsApp</td><td>Espacio de 16 a 24 px, ancho de 1080 o 1200 px</td></tr>
+            <tr><td><strong>Mezcla / Superposición (Doble Exposición)</strong></td><td>Composición fotográfica en capas alineadas</td><td>Unión de fotos de pareja, superposición de logotipo con marca de agua, mezcla de atardecer</td><td>55 % de opacidad, estilo Mezcla Suave o Pantalla</td></tr>
+            <tr><td><strong>Frente y reverso de tarjeta de identificación</strong></td><td>Mosaicos CR80 de 1011 x 638 px (relación 300 DPI)</td><td>Aadhaar, PAN, licencia de conducir, tarjetas de seguro</td><td>Espacio de 20 px + herramienta de PDF con un clic o PDF A4</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>Cuándo usar 2 fotos en 1 marco (1:1 cuadrado)</h3>
+          <p>Las redes sociales recortan las uniones horizontales ultraanchas hasta convertirlas en tiras estrechas. Colocar dos retratos verticales uno al lado del otro dentro de un marco cuadrado de 1200 x 1200 px llena las pantallas móviles de forma limpia sin incómodos márgenes en negro.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Cuándo usar relleno con PNG transparente</h3>
+          <p>¿Unir dos recortes de producto, firmas o logotipos de marca? Seleccione Transparente bajo Fondo de Marco y cambie Formato de Exportación a PNG (Sin pérdidas / Alfa) para que no aparezca caja sólida detrás de su obra.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Combinar imágenes sin recortar ni perder calidad (Matemática de coincidencia de aspecto)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Cuando fusionas dos fotos con dimensiones diferentes, los combinadores ingenuos estiran una foto de forma antinatural o dejan grandes espacios en blanco a lo largo de la unión. Join2Photos ofrece tres modos de escalado deterministas para que mantengas el control de cada píxel:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Unión automática (sin recorte):</strong> El modo predeterminado para uniones lado a lado y verticales. En diseños horizontales, ambas imágenes se escalan proporcionalmente para compartir exactamente la misma altura en píxeles; en diseños verticales, ambas comparten exactamente el mismo ancho en píxeles. No se recorta ningún píxel de rostros, texto u horizontes.</li>
+        <li><strong>Píxeles nativos originales:</strong> Dibuja la Foto 1 y la Foto 2 con su ancho y alto exactos sin modificar, centradas dentro del marco. Útil para sprites de píxel, capturas de pantalla de monitores coincidentes o informes técnicos donde la interpolación no debe tocar texto nítido.</li>
+        <li><strong>Mosaicos recortados iguales:</strong> Utiliza recorte de cobertura centrado para que ambos espacios ocupen rectángulos idénticos de ancho y alto. Ideal al combinar una foto panorámica 16:9 con una foto cuadrada 1:1 en mosaicos simétricos de Instagram o Antes/Después.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Ejemplo de unión coincidente (4:3 horizontal + 9:16 retrato de teléfono, lado a lado):</strong><br>
+        Foto 1 = 4000 x 3000 px (relación de aspecto 1.333) | Foto 2 = 1080 x 1920 px (relación de aspecto 0.5625)<br>
+        Altura coincidente objetivo (límite de 2000 px en el borde máximo para velocidad nítida) = 2000 px<br>
+        <code>Foto 1 escalada = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>Foto 2 escalada = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>Con un espacio de 12 px + relleno exterior de 9 px: Lienzo total = 3822 x 2018 px (bordes superior e inferior exactamente alineados, sin cabezas recortadas).</code>
       </div>
 
       <h2 id="sec-dpi">3. Cambiar el tamaño de las fotos fusionadas a 20 KB, 50 KB, 100 KB y elegir JPG, PNG, WebP o PDF</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Las imágenes digitales no tienen pulgadas físicas hasta que una impresora o visor de PDF las mapea a puntos sobre el papel usando Puntos Por Pulgada (DPI). Dividir el ancho en píxeles entre 300 DPI te indica el ancho de foto de laboratorio nítido en pulgadas, mientras que el compartir pantalla depende puramente de las dimensiones en píxeles y el formato de compresión.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Fórmula de tamaño de impresión: Ancho de impresión (pulg) = Ancho del lienzo (px) / DPI objetivo</code><br>
+        <code>Página A4 completa @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>Tarjeta CR80 (85.6 x 54 mm) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Formato de exportación</th>
+              <th>Tipo de compresión</th>
+              <th>Transparencia (Alpha)</th>
+              <th>Caso de uso óptimo</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Pérdida (deslizador 15% a 100%)</td><td>No (rellena fondo sólido)</td><td>Fotos de cámara, subidas de examen bajo 50 KB, adjuntos de correo</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Sí (canal alpha de 8 bits)</td><td>Capturas de pantalla con texto, logos PNG combinados, pegatinas transparentes</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Pérdida moderna o lossless</td><td>Sí (alpha compatible)</td><td>Gráficos de blog rápidos, portafolios web ligeros (25% a 35% más pequeños que JPG)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Objeto XObject JPEG DCTDecode integrado</td><td>No (página vectorial MediaBox)</td><td>Impresión del frente y el reverso del documento de identidad en A4, Carta de EE. UU. o escala exacta de tarjeta de 85,6 mm</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Combinador de fotos en lienzo local frente a sitios de carga al servidor e inicio de sesión</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>La mayoría de los unidores de fotos en línea mejor clasificados suben ambas imágenes a un servidor remoto para ejecutar scripts de ImageMagick o PHP GD en la nube. Eso añade latencia de subida de red, expone fotos familiares personales o escaneos de identificación gubernamental a registros de servidores de terceros, y a menudo restringe formatos modernos detrás de planes de pago.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>Capacidad</th>
+              <th>Join2Photos (Lienzo local)</th>
+              <th>Cargadores heredados de servidor (PineTools / IMGonline)</th>
+              <th>Suites de cuenta (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Dónde se procesan las imágenes</strong></td><td>Lienzo HTML5 100 % local en la memoria RAM del navegador</td><td>Subido al almacenamiento remoto del servidor</td><td>Subido a servidores de espacio de trabajo en la nube</td></tr>
+            <tr><td><strong>Muro de cuenta o inicio de sesión</strong></td><td>Ninguno (sin registro)</td><td>Ninguno, pero con mucha publicidad</td><td>Cuenta gratuita o de pago obligatoria</td></tr>
+            <tr><td><strong>Política de marcas de agua</strong></td><td>Sin marcas de agua en ninguna exportación</td><td>Generalmente ninguna, interfaz desactualizada de 2018</td><td>Marcas de agua en plantillas y exportaciones premium</td></tr>
+            <tr><td><strong>Herramientas integradas de PDF y banco de conocimientos de exámenes</strong></td><td>Sí (PDF A4/ID + búsqueda binaria 20/50 KB)</td><td>Páginas desconectadas separadas</td><td>Limitador KB sin búsqueda binaria</td></tr>
+            <tr><td><strong>Demo Instantánea, Intercambio y Ctrl+V Pegar</strong></td><td>Sí, funciona al instante al cargar</td><td>Selección manual de archivo, sin vista previa en vivo</td><td>Requiere crear un lienzo de proyecto en blanco</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. Unir 2 fotos en iPhone, Android, Samsung, WhatsApp y Windows (sin aplicación)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>No necesitas Photoshop, aplicaciones de collage de Play Store de terceros llenas de anuncios, ni tablas de Microsoft Word para fusionar dos imágenes limpiamente. Todos los navegadores modernos de móvil y escritorio admiten composición local de Canvas directamente desde tu biblioteca de fotos o portapapeles:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Toca Foto 1, selecciona Biblioteca de fotos, elige tu primera imagen, luego toca Foto 2. Dado que las fotos HEIC de iPhone se decodifican automáticamente dentro de los píxeles de Canvas en Safari, puedes combinar dos fotos de iPhone una al lado de la otra y exportar un JPG o PDF universal sin instalar Accesos directos.</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Toca cada ranura de subida para extraer fotos de Google Photos, Galería Samsung o la carpeta de Descargas. A diferencia de la cuadrícula de collage fija de Galería Samsung, Join2Photos conserva tu resolución completa y te permite rotar, voltear, intercambiar ranuras o limitar el tamaño del archivo en kilobytes.</li>
+        <li><strong>Windows 10 / 11 &amp; macOS (Pegar Portapapeles):</strong> Captura dos ventanas o fragmentos de documento con Win + Mayús + S en Windows o Cmd + Ctrl + Mayús + 4 en Mac, haz clic en cualquier lugar de Join2Photos y presiona Ctrl + V (o Cmd + V) dos veces. Cada imagen del portapapeles se coloca directamente en el siguiente espacio vacío.</li>
       </ul>
 
       <h2 id="sec-exams">6. Fusión de PDF de tarjetas de identificación, mezcla de parejas y especificaciones de foto de examen + firma</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Los portales de reclutamiento, las admisiones universitarias y los formularios bancarios KYC suelen solicitar a los solicitantes que combinen dos archivos separados en un solo envío, ya sea una imagen de Foto + Firma bajo un estricto límite de kilobytes o un PDF de identificación por ambas caras. En lugar de adivinar los controles deslizantes de calidad de JPEG mediante prueba y error, utilice nuestros flujos de trabajo dedicados:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Flujo de trabajo / Requisito de Portal</th>
+              <th>Ruta de Herramienta Dedica</th>
+              <th>Dimensiones Objetivo / Papel</th>
+              <th>Automatización Integrada</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>Foto SSC / UPSC / Examen + Firma</strong></td><td><a href="/photo-and-signature-joiner/">Unidor de Foto y Firma</a></td><td>560 x 960 px o 500 x 650 px</td><td>Clareador de papel + límite KB búsqueda binaria 20/50/100 KB</td></tr>
+            <tr><td><strong>PDF Frente &amp; Dorso de Tarjeta de Identidad</strong></td><td><a href="/combine-2-photos-to-pdf/">Combinar 2 fotos a PDF</a></td><td>Retrato A4, Carta US o 85.6 x 54 mm</td><td>Escritor PDF JS puro 1.4 con márgenes de impresión 0 / 10 / 20 mm</td></tr>
+            <tr><td><strong>División social / transformación</strong></td><td><a href="/before-and-after-photo-maker/">Creador de Fotos Antes y Después</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Vista previa interactiva de deslizador dividido + insignias limpias Antes/Después</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Siete errores al unir dos fotos que causan bordes borrosos o rechazos</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>Emparejar una miniatura pequeña de 300 px con una foto de cámara de 4000 px:</strong> Escalar una captura de pantalla pequeña causa pixelación visible. Siempre comience con archivos originales de cámara o escáner cuando sea posible.</li>
+        <li><strong>Exportar logotipos PNG transparentes como JPG:</strong> JPG no tiene canal alfa y convierte los píxeles transparentes en blanco o negro sólido. Cambie el formato de salida a PNG siempre que elija fondo transparente.</li>
+        <li><strong>Olvidar escaneos de teléfono rotados:</strong> Los DNI o firmas escaneados de lado necesitan un clic rápido en Rotar 90 antes de fusionar para que los revisores de exámenes y los escáneres OCR lean el texto en posición vertical.</li>
+        <li><strong>Subir papel gris con sombras detrás de firmas:</strong> Las sombras del teléfono inteligente convierten el papel de cuaderno blanco en gris oscuro. Use el interruptor Fondo de papel gris limpio en Photo + Signature Joiner para umbralizar los píxeles del papel limpiamente a #ffffff. (<a href="/photo-and-signature-joiner/">Unidor de Foto y Firma</a>)</li>
+        <li><strong>Forzar una foto 4:3 en una ranura estrecha 9:16 con Recorte de cobertura:</strong> El recorte de cobertura recorta los bordes limpiamente para mosaicos artísticos, pero para tarjetas de identidad o certificados siempre mantenga activo Unión de costura automática (Sin recorte) para que los números de las esquinas nunca se corten.</li>
+        <li><strong>Comprimir archivos PNG para alcanzar un límite de portal de 50 KB:</strong> PNG es sin pérdida y rara vez se reduce por debajo de 150 KB para fotografías reales. Seleccione JPG (o WebP para web) siempre que esté habilitado Tamaño máximo objetivo (KB).</li>
+        <li><strong>Enviar Aadhaar privado, licencias de conducir o tarjetas bancarias a convertidores en la nube:</strong> Las herramientas de Canvas locales del navegador ofrecen una salida idéntica o más nítida sin subir documentos de identidad a servidores externos.</li>
       </ol>
     </article>
 

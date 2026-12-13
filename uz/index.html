@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Rasmdan PDF</a>
         <a href="/before-and-after-photo-maker/">Oldin va keyin</a>
         <a href="/photo-and-signature-joiner/">Rasm + Imzo</a>
-        <a href="#join-guide">Qo‘llanma</a>
+        <a href="#join-guide">Qanday ishlaydi</a>
         <a href="/contact/">Aloqa</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. Pick or Drop 2 Photos</h2>
+            <h2 class="panel-title">1. Rasmni tanlang yoki joylashtiring 2 ta rasm</h2>
             <span class="privacy-badge">100% Mahalliy brauzer Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Rasm 1 (Chap yoki yuqori)</span>
-              <span class="slot-hint">Bosing, yuklang yoki Ctrl+V orqali yopiting</span>
+              <span class="slot-hint">Boshing, joylashtirish yoki Ctrl+V yopiq belgisi</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Rasm 2 (O&#x27;ng yoki Past)</span>
-              <span class="slot-hint">Bosing, yuklang yoki Ctrl+V orqali yopiting</span>
+              <span class="slot-hint">Boshing, joylashtirish yoki Ctrl+V yopiq belgisi</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Choose Layout Frame</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Choose Layout Frame">
+              <span class="control-label">2. Frame tuzilmasi ni tanlang</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Frame tuzilmasi ni tanlang">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Yana-yana</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Yuqorida pastga</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-in-1 Tovuq (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Blend / Overlay</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Kopaytirish / O&#x27;verlapping</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">ID Kartasi Oldingi va Orqagi</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Overlay Mix Opacity (%)</label>
+                  <label class="control-label" for="blend-mix-range">O&#x27;verlapping Olik (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Blend Style</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Smooth Double Exposure</option>
-                  <option value="screen">Lighten / Screen Mix</option>
-                  <option value="multiply">Deep Multiply Mix</option>
+                  <option value="source-over" selected>Smooth Double Exposure (To&#x27;liq ekspozitsiya)</option>
+                  <option value="screen">Lighten / Screen Kopaytirish</option>
+                  <option value="multiply">Deep Multiply Mix (Yuqori ko&#x27;paytirish)</option>
                   <option value="overlay">High-Contrast Overlay</option>
                 </select>
               </div>
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">O&#x27;lchov Max O&#x27;lcham (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Asliy To&#x27;liq HD (Gacha 2000 px)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1920">1920 px (To&#x27;liq HD)</option>
+                      <option value="1200">1200 px (Blog / Ijtimoiy tarmoqlarda)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Kichik Internetik)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Photo 1 Caption</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Caption 1 (e.g. Before / Front)">
+                    <label class="control-label" for="label-a">Rasm 1 Sarlavhasi</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Sarlavha 1 (masalan. Oldingi / Oldingi)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Photo 2 Caption</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Caption 2 (e.g. After / Back)">
+                    <label class="control-label" for="label-b">Rasm 2 Sarlavhasi</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Sarlavha 2 (masalan. Keyingi / Orqaga)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Tez o‘tish qo‘llanmasi</h2>
+      <h2 class="toc-title">Qo&#x27;llanma mavzolar</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Rasmni yan-yan, yuqori-past, 2-dastlabki framada yoki aralashtirish orqali birlashtirish</a></li>
         <li><a href="#sec-aspect">2. Rasmni kesishsiz va sifatini yo‘qtirmasdan birlashtirish (Aspect Match Math)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>To‘liq Rasm Birlashtiruvchi qo‘llanma: Yan-yan, aralashtirish, mobil maslahatlar va portal o‘lchamlari</h2>
-      <p>Ikki suratni tozalash va bitta kerakli kerakga birlashtirish soniyalarga o&#x27;tkazadi, qo&#x27;shimcha dastur yuklab olish yoki ro&#x27;yxatdan o&#x27;tish cheklovi yo&#x27;q. Instagram yoki WhatsApp DP uchun ikki suratni yanada birlashtirish, oynalar portretlarini birlashtirish yoki oldindan va keyingi ID kartalarini 1 PDF ga birlashtirish, yoki surat va imzo hajmini 20 KB yoki 50 KB ga o&#x27;zgartirish , Join2Photos har bir pixelni HTML5 Canvas ichida o&#x27;zi o&#x27;zgartiradi. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple tomonidan inzinit va tasdiqlandi. HTML5 Canvas 2D kompositing, pure JavaScript binary-search KB kompressiya va ISO 216 / ID-1 millimetr PDF geometriyalari ishlatildi. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Uz Online Rasmlarni Birlashtirish (Tashqi o&#x27;ng, Kopaytirish, PDF va KB)</h2>
+      <p>Ikki suratni tozalash va bitta kerakli kerakga birlashtirish soniyalarga o&#x27;tkazadi, qo&#x27;shimcha dastur yuklab olish yoki ro&#x27;yxatdan o&#x27;tish cheklovi yo&#x27;q. Instagram yoki WhatsApp DP uchun ikki suratni yanada birlashtirish, oynalar portretlarini birlashtirish yoki oldindan va keyingi ID kartalarini 1 PDF ga birlashtirish, yoki surat va imzo hajmini 20 KB yoki 50 KB ga o&#x27;zgartirish , Join2Photos har bir pixelni HTML5 Canvas ichida o&#x27;zi o&#x27;zgartiradi. Ajoyib rasm sifatini yoqolmashtirib birlashtirish, uzoq rasm joyner kerak bo‘lsa ikki rasmini yana-yana joylashtirish, Instagram hikoyalariga o‘xshash holda ikki rasm yon-yang qo‘yish, yoki hujjatni 20 KB yoki 50 KB ga samarali samarali kichraytirish istasangiz, har bir tartib va eksport formati yagona bosilganda o‘z vaqtida ishlaydi, ro‘yxatdan o‘tish kerak emas.</p>
+      <p><strong>Muallif va Tasdiqlash:</strong> Akshay Pimple tomonidan inzinit va tasdiqlandi. HTML5 Canvas 2D kompositing, pure JavaScript binary-search KB kompressiya va ISO 216 / ID-1 millimetr PDF geometriyalari ishlatildi. (<a href="/about/">Haqida va Canvas Metodologiyasi</a>)</p>
 
       <h2 id="sec-layouts">1. Rasmni yan-yan, yuqori-past, 2-dastlabki framada yoki aralashtirish orqali birlashtirish</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Uchta rasmlarni solishtirganda portret yoki mahsulot rasmi uchun Yon-yan (horizontal) ustunni tanlang, keng ekran ekranga va ikki ta to‘lov to‘lmasini yon-qo‘yish uchun Pastga va yuqori (vertical stitch) ni tanlang, Instagram va WhatsApp DP uchun 1:1 kvadrat (2-in-1 Square) ni tanlang, Blend / Overlay ni esa juft rasm eksposiya aralashmasi yoki bitta rasmni boshqa rasmga qo‘shish uchun tanlang, va to‘liq belgilangan hujjatlar (ID Kartasi Oldini va Orqasida) uchun toza hujjatlar bo‘limini tanlang.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Join2Photos Frame Uslobi</th>
+              <th>Chiqish Geometrikasi</th>
+              <th>Ideal Rasm Jod</th>
+              <th>Tavsiya etilgan Export Sozlamasi</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Tashqi Taraf (To&#x27;rtburchak)</strong></td><td>Sol va o&#x27;ng tomosha, hajm moslashgan tomosha</td><td>Portretlar, kiyimlar, oldin/keyingi soliqlar</td><td>8-16 px oq yoki ivori bo&#x27;lg&#x27;a</td></tr>
+            <tr><td><strong>Pastga va Chapga (Tavsifiy)</strong></td><td>Kenglik moslashgan yuqori + past tomosha yig&#x27;i</td><td>Keng manzaralar, chat skrin-suratlari, cheklar</td><td>10-20 px oq yoki karbuni bo&#x27;lg&#x27;a</td></tr>
+            <tr><td><strong>2-in-1 Tovuq (1:1)</strong></td><td>1200 x 1200 px tengbalik tomosha</td><td>Instagram / WhatsApp DP uchun 2 rasim 1 tomosha</td><td>16-24 px oq yoki ivori bo&#x27;lg&#x27;a, 1080 yoki 1200 px kenglik</td></tr>
+            <tr><td><strong>Katta/Overlay (Ikki Tajriba)</strong></td><td>Qatlamlangan rasm kompozitsiyasi (tartiblangan)</td><td>Ikki juftlik rasmini birlashtirish, filigran logotip ustiga joylash, quyosh bilan aralash</td><td>55% opacitet, Yumsun Aralash yoki Screen uslubi</td></tr>
+            <tr><td><strong>Shaxsiy ro&#x27;yxatdan o&#x27;tish karta (Orqa va Old)</strong></td><td>1011 x 638 px CR80 kafellar (300 DPI nisboti)</td><td>Aadhaar, PAN, haydovchilik ruhnomasi, sug&#x27;urta kartalari</td><td>20 px oraliq + 1-kliklik PDF yoki A4 PDF vositasi</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>2 ta rasmini 1 ta chiroqda (1:1 Kvadrat) ishlatish vaqti</h3>
+          <p>Ijtimoiy tarmoqlar keng oppa-gorizontal birlashtirishlarni qalin maydonlarga kesib oladi. Ikki vertikal portretni 1200 x 1200 px kvadrat chiroqda yanada joylashtirish mobil ekranlarni to&#x27;liq va to&#x27;g&#x27;ri to&#x27;ldiradi, bu esa noqulay letterboxing (qora maydonlar)dan saqlaydi.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Shaffaf PNG maydonini ishlatish vaqti</h3>
+          <p>Ikki mahsulot kesimchasi, imzo yoki brend logotipini birlashtirmoqchimisiz? Chiroqa fonida Transparent (shaffaf) ni tanlang va Export Format (eksport formati) ni PNG (Lossless / Alpha) ga o&#x27;tkazing, shunda ishchingiz orqasiga hech qaysi qattiq quti chiqmaydi.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Rasmni kesishsiz va sifatini yo‘qtirmasdan birlashtirish (Aspect Match Math)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Ikki rasmni birlashtirganda o&#x27;lchamlari farq bo&#x27;lsa, oddiy birlashtiruvchilardan biri bir rasmdan tabiiy bo&#x27;lmagan kenkayish yoki birlama bo&#x27;ylab katta bo&#x27;sh joylar qolishi mumkin. Join2Photos uchta aniqlanadigan o&#x27;lchamlash rejimini taklif qiladi, bunga siz har bir pikselni nazorat qilasiz:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Avtomatik Shovqin (Kesishmas):</strong> Yonma-yon va vertikal birlashtirish uchun standart rejim. Gorizontal joylashtirish uchun ikkita rasm bir xil piksel balandligiga proporsional kenkayadi; vertikal joylashtirish uchun ikkita rasm bir xil piksel kenglikka ega bo&#x27;ladi. Yuzlar, matn yoki opkadan bitta pikseldek kesilmasa.</li>
+        <li><strong>Asl O&#x27;lchamli Piksel:</strong> Rasmlarni o‘zgartirilmagan kenglik va balandlikda o‘rta joylashtirib chiroyliq qiladi. Pixel-art sprite-lar, o‘zaro teng ekran ekranchilari yoki interpolatsiyadan saqlanishi kerak bo‘lgan texnik xatolar uchun foydali.</li>
+        <li><strong>Teng Kesilgan Kafellar:</strong> Markazga qarab cover-cropping (to&#x27;ldirish kesimi) ishlatiladi, ikkala joy ham bir xil kenglik va balandlikga ega to&#x27;g&#x27;ri to&#x27;rtburchaklarni egallaydi. Keng 16:9 rasmini kvadrat 1:1 rasim bilan simmetrik Instagram yoki Oldin/Keyin kafellar sifatida birlashtirish uchun eng yaxshisi.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Shovqin-Moslash Misoli (4:3 Landshaft + 9:16 Telefon Portreti, Yanada):</strong><br>
+        Rasm 1 = 4000 x 3000 px (Aspect 1.333) | Rasm 2 = 1080 x 1920 px (Aspect 0.5625)<br>
+        Moslangan Balandlik (tezkor tezlik uchun maksimal 2000 px chegara bilan) = 2000 px<br>
+        <code>Rasm 1 O&#x27;lchami = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>Rasm 2 O&#x27;lchami = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>12 px bo&#x27;liq gap + 9 px tashqi to&#x27;ldirish: Jami Canvas = 3822 x 2018 px (tashqi va pastki chegaralar to&#x27;liq, boshlarni kesishsiz).</code>
       </div>
 
       <h2 id="sec-dpi">3. Birlashtirilgan rasmlarni 20 KB, 50 KB, 100 KB ga o‘lchamini o‘zgartirish va JPG, PNG, WebP yoki PDF tanlash</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Digital rasmlar chiroyliq bo‘lmaydilar, ularni chiroyliq kaqorga PDF ko‘rib chiquvchisi yoki chiroyliq chiroyliq o‘lchamini DPI (Nokta bo‘yicha inch) orqali o‘lchab, piksel kengligini 300 ga bo‘lib bo‘lsa, to‘liq chiroyliq rasmi chiroyliq inchlik hajmga aylantiriladi. Ekranni ulashish faqat piksel hajmlari va kompressiya formati asosida amalga oshiriladi.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Chirovchi hajf formula: Chirovchi kenglik (in) = Canvas kenglik (px) / Maqsad DPI</code><br>
+        <code>A4 To&#x27;liq sahifa @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>CR80 ID Kart (85.6 x 54 mm) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Chirovchi formati</th>
+              <th>Saralash turi</th>
+              <th>Alfa (Alfa kanali)</th>
+              <th>Eng yaxshi qo&#x27;llanilishi</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Yuritish (15% gacha 100% oqim)</td><td>Yo&#x27;q (asosiy fonni to&#x27;ldiradi)</td><td>Kamera rasmlari, sinfnomalar yuklash 50 KB dan kam, email qo&#x27;shimchalari</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>DEFLATE yuritishsiz</td><td>Ha (to&#x27;liq 8-bit alfa kanali)</td><td>Ssizniklar matnli, birlashtirilgan PNG logolar, shaffof stikerlar</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Zamonaviy yuritish yoki yuritishsiz</td><td>Ha (alfa qo&#x27;llaniladi)</td><td>Tezkor blog grafiklari, kam boyali web portfolyolari (JPG dan 25% gacha 35% kichik)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>A4, US Letter yoki 85.6 mm kartka hajmi bo‘yicha oldining yuzini chiroyit</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Mahalliy Canvas Rasm Birlashtiruvchi vs Serverga yuklash va kirish saytlari</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Eng yuqori reytingga ega onlayn rasm birlashtiruvchilar ikkita rasmingizni ImageMagick yoki PHP GD skriptlarini bulutda ishga tushirish uchun uzoq serverga yuklaydi. Bu tarmoq yuklash kechikishiga sabab bo‘ladi, shaxsiy oila rasmlar yoki davlat ID skanlarini uchinchi server loglariga ochadi va aksariyatda zamonaviy formatlar to‘lovli rejalarga yopilgan bo‘ladi.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
+              <th>Imkoniyat</th>
               <th>Join2Photos (Local Canvas)</th>
               <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
               <th>Account Suites (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Rasmlar qaysi joyda qayta ishlanadi</strong></td><td>100% local HTML5 Canvas brauzer RAM-da</td><td>Uzoq server saqlanishiga yuklanadi</td><td>Bulut ishchi joy serverlariga yuklanadi</td></tr>
+            <tr><td><strong>Akkaunt yoki kirish chegarasi</strong></td><td>Yo‘q (nol ro‘yxatdan o‘tish)</td><td>Yo‘q, lekin ko‘p reklama</td><td>Majburiy bepul yoki to‘lovli akkaunt kerak</td></tr>
+            <tr><td><strong>Filigran siyosati</strong></td><td>Hech qanday eksportda filigran yo‘q</td><td>Oddiy emas, eski 2018 interfeysi</td><td>Premium shablonlar/eksportlarda filigran bor</td></tr>
+            <tr><td><strong>Quriliq PDF va sinf KB vositalari</strong></td><td>Ha (A4/ID PDF + 20/50 KB binary search)</td><td>Ajratilgan sahifalar ajraldi</td><td>Binary-search sinf KB cheklovi yo&#x27;q</td></tr>
+            <tr><td><strong>Tez demo, o&#x27;zgartirish va Ctrl+V qo&#x27;shish</strong></td><td>Ha, yuklanishda soddalashtirib ishlaydi</td><td>Faqat manual fayl tanlash, yozilayotgan preview yo&#x27;q</td><td>Bo&#x27;sh proyekt kanvasini yaratish kerak</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. iPhone, Android, Samsung, WhatsApp va Windowsda 2 rasmani birlashtirish (Ilova shartsiz)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Ikki rasmini toza birlashtirish uchun sizga Photoshop, reklama bilan to‘ldirilgan uchinchi taraf Play Store kollaaj ilovalari yoki Microsoft Word jadvallari kerak emas. Har bir zamonaviy mobil va stol kompyuter brauzeri rasm kutubxonangiz yoki buferdan to‘g‘ridan-to‘g‘ri Canvas kompozitsiyasini qo‘llab-quvvatlaydi:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone va iPad (Safari / Apple Photos):</strong> Photo 1 ga bosing, Photo Library dan tanlang, birinchi rasmni tanlang, keyin Photo 2 ga bosing. iPhone HEIC rasmlari Safari ichida avtomatik ravishda Canvas pikseliga dekodlanadi, bu sababli siz ikki iPhone rasmini yanada joylashtirib, universal JPG yoki PDF formatida eksport qilishingiz mumkin, Shortcuts o&#x27;rnatish kerak emas.</li>
+        <li><strong>Android va Samsung Galaxy (Chrome):</strong> Har bir yuklash o&#x27;rniga bosib, Google Photos, Samsung Galeriyangiz yoki Yuklab olish papkasidan rasmlarni qo&#x27;shing. Samsung Galeriyasining changa qarab grid (qator) o&#x27;rniga, Join2Photos toliq sifatni saqlaydi va siz rotatsiya, aylantirish, o&#x27;rn o&#x27;zgartirish yoki kilobaytlar bo&#x27;yicha hajmni cheklash imkoniyatiga ega bo&#x27;lasiz.</li>
+        <li><strong>Windows 10 / 11 va macOS (Clipboard Paste):</strong> Windowsda Win + Shift + S yoki Macda Cmd + Ctrl + Shift + 4 bilan ikkita oynani yoki hujjat qismini qoring, Join2Photos istalgan joyiga bosing va Ctrl + V (yoki Cmd + V) ni ikki marta bosing. Har bir clipboard rasm keyingi bo‘sh joyga to‘g‘ri tushadi.</li>
       </ul>
 
       <h2 id="sec-exams">6. ID kartasi PDF birlashtirish, juft aralashtirish va imtihon rasm + imzo specifikatsiyalari</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Ishga qabul saytlari, universitet qabullarining va KYC bank shakllari tez-tevkeli ariza beruvchilardan ikkita alohida faylni bitta yuborishda birlashtirishni so‘radi: ya‘ni qatlaydigan kilobayt chegarasida bitta Rasm + Imzo tasviri yoki oldin-ortiq ID karta PDF. JPEG sifatini taxminan o‘rnatish o‘rniga, bizning maxsus ishlash usullarimizdan foydalaning:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Ishflow / Portallar talabati</th>
+              <th>Xususiy vositang yo&#x27;li</th>
+              <th>Hududimiy o&#x27;lchamlar / Qo&#x27;ng&#x27;iz</th>
+              <th>Quriliq avtomatlashtirish</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / Sinf rasmi + imzo</strong></td><td><a href="/photo-and-signature-joiner/">Rasm va Imzo Birlashtiruvchi</a></td><td>560 x 960 px yoki 500 x 650 px</td><td>Qo&#x27;ng&#x27;iz oqibi + binary-search 20 KB / 50 KB / 100 KB cheklovi</td></tr>
+            <tr><td><strong>ID kartasi Oldingi va Orqidan PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">2 Rasmlikni PDFga birlashtirish</a></td><td>A4 Portret, US Letter, yoki 85.6 x 54 mm</td><td>Toza JS PDF 1.4 yozuvchisi 0 / 10 / 20 mm chap qog‘oz bo‘sh joylari bilan</td></tr>
+            <tr><td><strong>Ijtimoiy / O‘zgarish bo‘lishi</strong></td><td><a href="/before-and-after-photo-maker/">Oldin va Keyin Rasm Tayyorlovchi</a></td><td>Avto, 1:1, 4:5 Instagram, 16:9</td><td>Interaktiv bo‘lish oldin-keyingi ko‘rinish + toza Oldin/Keyin belgilari</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Ikki rasmani birlashtirishda yuz xatolik: bulgan kinlar yoki rad etilish sabablari</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>300 px kichik rasmni 4000 px kamerada olingan rasm bilan birlashtirishda:</strong> Kichik ekran ekranga oshirish pikselik ko‘rinish yaratadi. Mumkin bo‘lsa ham avvalgi kamera yoki skaner fayllaridan boshlang.</li>
+        <li><strong>Shaffoflik bilan PNG logolarni JPGga aylantirish:</strong> JPG alfan kanali yo‘q va shaffoflik pikselini oq yoki qora solidga aylantiradi. Shaffoflik fon tanlaganda Output Format ni PNG ga o‘zgartiring.</li>
+        <li><strong>Rotatsiya qilingan telefon skanlarini unutish:</strong> Tashqi yoki imzo imzolar yonga chiqib chiqgan skanlar, tekshuvchilar va OCR skanlar uchun o‘rnatilgandan oldin Rotate 90 bosing.</li>
+        <li><strong>Imzolar orqali hazorfan gri kağız yuklash:</strong> Smartfon gölgeleri qo‘lqopka kağızni qora gri ga aylantiradi. Photo + Signature Joiningdagi Clean Gray Paper Background toggle papir pikselini #ffffff ga to‘liq tozalash uchun threshold qiladi. (<a href="/photo-and-signature-joiner/">Rasm va Imzo Birlashtiruvchi</a>)</li>
+        <li><strong>Cover Crop yordamida 4:3 rasmini qisqartirilgan 9:16 slotga qo‘yish:</strong> Cover crop sinflarini toza qo‘yadi, lekin ID kartlari yoki sertifikatlar uchun avtomatik moslashuvchan (No Cropping) rejimini faol tuting, chunki burchak raqamlari kesilmasligi kerak.</li>
+        <li><strong>Portal chekloviga 50 KB ga PNG fayllarni kompress qilish:</strong> PNG yo‘lmaslikka erkin bo‘lib, haqiqiy rasmlar uchun 150 KB ga tushib ketadi. Target Max Size (KB) yoqilgan bo‘lsa JPG (yoki web uchun WebP) ni tanlang.</li>
+        <li><strong>Aadhaar, yo‘l berish ijazatnamelarini yoki bank kartlarini bulut aylantiruvlariga yuborish:</strong> Browser-local Canvas aylantiruvlari teng yoki undan yuqori sifatli natija beradi, shu jumladan kimdirgi kimlik hujjatlari tashqarida xizmatlar serveriga yuklanmaydi.</li>
       </ol>
     </article>
 

@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">ඡායාරූප වෙන්නට PDF</a>
         <a href="/before-and-after-photo-maker/">පෙර හා පසු</a>
         <a href="/photo-and-signature-joiner/">ඡායාරූප + අකුරු</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">එකතු කිරීමේ ප්‍රකාශ</a>
         <a href="/contact/">සම්බන්ධ වන්න</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. ඡායාරූප දෙකක් තෝරන්න හෝ ඇතුළත් කරන්න</h2>
+            <h2 class="panel-title">1. දෙක චායාරූප තෝරන්න හෝ ඇතුලත් කරන්න</h2>
             <span class="privacy-badge">100% ස්වභාවික බ්‍රවුසර් Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">ඡායාරූප 1 (වම් හෝ ඉහළ)</span>
-              <span class="slot-hint">ටැප් කර, දෙන්න, හෝ Ctrl+V යෙදුම් ගන්න</span>
+              <span class="slot-hint">ක්ලික් කරන්න, ඇතුලත් කරන්න, හෝ Ctrl+V යෙදුම් කරන්න</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">ඡායාරූප 2 (දකුණු හෝ පහළ)</span>
-              <span class="slot-hint">ටැප් කර, දෙන්න, හෝ Ctrl+V භාවිතා කර බැලීමක්</span>
+              <span class="slot-hint">ක්ලික් කරන්න, ඇතුලත් කරන්න, හෝ Ctrl+V යෙදුම් කරන්න</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. පෙනුම් පිටුව තෝරන්න</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. පෙනුම් පිටුව තෝරන්න">
+              <span class="control-label">2. ප්‍රවර්ධන ප්‍රමාණය තෝරන්න</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. ප්‍රවර්ධන ප්‍රමාණය තෝරන්න">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">අග්‍රාමිල අග්‍රාමිල</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">පළමු සහ අවස්ථාව</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-in-1 වර්ගය (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">මිශ්‍රණය / අතුරු තැන්පත් කිරීම</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">මිශ්‍රණය / අඩවිය</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">ID පුවරුව ඉදිරි &amp; පසුබැසි</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">අතුරු තැන්පත් කිරීම විශාදය (%)</label>
+                  <label class="control-label" for="blend-mix-range">අඩවි මිශ්‍රණ ස්වභාවිකත්වය (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">මිශ්‍රණ ශිල්පිය</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>සාමාන්‍ය ද්විත්ව අවබෝධ</option>
-                  <option value="screen">ප්‍රභා වැඩි කිරීම / ස්ක්‍රීන් මිශ්‍රණය</option>
-                  <option value="multiply">ගැඹුරු ගුණ මිශ්‍රණය</option>
+                  <option value="source-over" selected>සුරක්ෂිත ද්විත්ව අනුභවය</option>
+                  <option value="screen">පහර දෙකක් මිශ්‍රණය</option>
+                  <option value="multiply">ගමන මිශ්‍රණය</option>
                   <option value="overlay">ඉහළ විරුද්ධතා අතුරු තැන්පත් කිරීම</option>
                 </select>
               </div>
@@ -230,9 +230,9 @@
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>මූලික සම්පූර්ණ HD (2000 px දක්වා)</option>
                       <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1200">1200 px (බ්ලොග් / සාමාජික)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (ලාවිත් වෙබ්)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">චිත්‍ර එකේ ලියාපදිංචි</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="කැප්සන් 1 (උදාහරණයක් වන්නේ යි) පෙර / ඉදිරි">
+                    <label class="control-label" for="label-a">චායාරූප 1 සිරසුම්</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="සිරසුම් 1 (උදා: Before / Front)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">චිත්‍රයක් 2 කැප්සන්</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="කැපී ලියා 2 (උදාහරණයක් වන්නේ කොහොමද කියන්නේ) පසුව / ආපසු">
+                    <label class="control-label" for="label-b">චායාරූප 2 සිරසුම්</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="සිරසුම් 2 (උදා: After / Back)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">වේග ප්‍රවාශ මාර්ගදරුව</h2>
+      <h2 class="toc-title">අරමුදල් අතර අදහස්</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. ඡායාරූප පාර්ශවයේ පාර්ශවයට, ඉහළ හා පහළ, 2-එක්සත්, හෝ මිශ්‍ර කරන්න</a></li>
         <li><a href="#sec-aspect">2. අස්පෙක්ට් මැතිවරණයක් නොකර හෝ ගුණය අහිමි නොකර ඡායාරූප සංයෝජනය කරන්න (Aspect Match Math)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>සම්පුර්ණ ෆෝටෝ ජොයිනර් මාර්ග්‍රද්‍ර්වය: සමාන්තරව, මිශ්‍රණය, ජංගම පුරවැසි &amp; ද්වාර ප්‍රමාණ</h2>
-      <p>දෙක් ඡායාරූප එක් ස්වච්ඡ ප්‍රතිමාවක් වශයෙන් එකතු කිරීම විනාඩි කිහිපයක් තුළ සිදු වේ, යම් යෙදුමක් ස්ථාපිත කිරීමක් හෝ ලියාපදිංචි වීමක් නැතිව. ඔබ Instagram හෝ WhatsApp DP සඳහා ඡායාරූප දෙක සම්බන්ධ කිරීමට, දම්පත් ඡායාරූප එක්ක කිරීමට, පෙර හා පසු හැඳුනුම්පත් එක් පෙඩීඑෆ් ලෙස එක්ක කිරීමට, හෝ ඡායාරූපයක් හා ස්වභාව චින්නයක් 20 KB හෝ 50 KB දක්වා ප්‍රමාණයෙන් වෙනස් කිරීමට අවශ්‍ය වුවද, Join2Photos සියලුම පික්සල් HTML5 Canvas තුළ ස්ථානීයව සකසයි. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple වෙතින් HTML5 Canvas 2D කොම්පොසිටිං, පුරවරු JavaScript binary-search KB කුමරුව, සහ ISO 216 / ID-1 මිලිමීටර PDF ජියෝමිට්‍රිය භාවිතා කර දෙන අතර මෙම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍ර See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>අනතරම් දෙකක් එකතු කිරීම් (පැරණි ප්‍රතිපත්ති, මිශ්‍රණය, PDF සහ පරීක්ෂා KB)</h2>
+      <p>දෙක් ඡායාරූප එක් ස්වච්ඡ ප්‍රතිමාවක් වශයෙන් එකතු කිරීම විනාඩි කිහිපයක් තුළ සිදු වේ, යම් යෙදුමක් ස්ථාපිත කිරීමක් හෝ ලියාපදිංචි වීමක් නැතිව. ඔබ Instagram හෝ WhatsApp DP සඳහා ඡායාරූප දෙක සම්බන්ධ කිරීමට, දම්පත් ඡායාරූප එක්ක කිරීමට, පෙර හා පසු හැඳුනුම්පත් එක් පෙඩීඑෆ් ලෙස එක්ක කිරීමට, හෝ ඡායාරූපයක් හා ස්වභාව චින්නයක් 20 KB හෝ 50 KB දක්වා ප්‍රමාණයෙන් වෙනස් කිරීමට අවශ්‍ය වුවද, Join2Photos සියලුම පික්සල් HTML5 Canvas තුළ ස්ථානීයව සකසයි. ගණත්ත්වය නොදරටලද රූපන් එකතු කරනවා නමුත්, දෙක් රූපන් පිටුවක් තිබේ, Instagram stories සඳහා දෙක් රූපන් පැහැදිලි කරනවා නමුත්, ලියාපදිංචි ප්‍රතිපත්තියක් 20 KB හෝ 50 KB ට කුඩනවා නමුත්, සියල්ල ආකෘතිය සහ නිර්යාතරණ වෙනත් ආකෘතියක් තවමත් ක්‍රියාත්මක වේ, ලියවනු ලැබෙන අවස්ථාවක් නොතරම්.</p>
+      <p><strong>ලියාපදිංචිකරු සහ තේරුම්:</strong> Akshay Pimple වෙතින් HTML5 Canvas 2D කොම්පොසිටිං, පුරවරු JavaScript binary-search KB කුමරුව, සහ ISO 216 / ID-1 මිලිමීටර PDF ජියෝමිට්‍රිය භාවිතා කර දෙන අතර මෙම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍රතික්‍ෂණය දැනුම් කර ඇති අතර එම ප්‍ර (<a href="/about/">පිළිබඳ හා කැන්වස් ක්‍රමවේදය</a>)</p>
 
       <h2 id="sec-layouts">1. ඡායාරූප පාර්ශවයේ පාර්ශවයට, ඉහළ හා පහළ, 2-එක්සත්, හෝ මිශ්‍ර කරන්න</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>දෙක් පොට්ට්ට් නිරූපණ හෝ අයිතිමත් රූපන් සඳහා Side by Side (horizontal) තෝරන්න, විශාල ස්ක්‍රීන් චිත්‍රයක් සහ දෙක් රහස් ලියාපදිංචි සඳහා Top &amp; Bottom (vertical stitch) තෝරන්න, Instagram සහ WhatsApp DP සඳහා 2-in-1 Square (1:1) තෝරන්න, දෙක් රූපන් එකතු කිරීම් හෝ එකක් රූපනයකට එකක් එකතු කරනවා නමුත් Blend / Overlay තෝරන්න, සහ ප්‍රමාණ පත්‍රයේ මුදුකාංග පිටුව සහ පැරණි පිටුව සඳහා ID Card Front &amp; Back තෝරන්න.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>නිත්‍යානුකූල ජ්‍යාමිතිය</th>
+              <th>ඉදිරිපත් රූප දෙකක්</th>
+              <th>ප්‍රතිපත්ති නිර්යාත සැකසීම</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>පළමු පළ සහ දෙවැනි පළ (තිරස්)</strong></td><td>උස සමාන දකුණු සහ දෙමළ ප්‍රස්තර</td><td>රූත්‍රකරු, අලංකාර, පෙර සහ පසු චිත්‍ර</td><td>8 සහ 16 px සුදු හෝ අයිවරි අන්තර</td></tr>
+            <tr><td><strong>ඉහළ සහ පහල (නිල්ලා)</strong></td><td>වැඩිපත් පළ සහ තුන් වන්දිය</td><td>විශාල දිගු දෘෂ්‍ය, කැට්ටු ස්ක්‍රීන් සැපිටුව, රැස් පිටි</td><td>10 සහ 20 px සුදු හෝ කාර්බොන්</td></tr>
+            <tr><td><strong>2-in-1 වර්ගය (1:1)</strong></td><td>1200 x 1200 px සමානත්ව ප්‍රමාණය</td><td>Instagram / WhatsApp DP සඳහා එකක් සැමරුම් තුන් රූප</td><td>16 සියල් 24 px අතර අන්තරය, 1080 හෝ 1200 px වැඩිපොල් ප්‍රස්තරය</td></tr>
+            <tr><td><strong>මිශ්‍රණය / ඔවුන්ලේ (දෙපතර ආරෝග්‍ය)</strong></td><td>අනුරූප පරාස්කරණ චිත්‍ර කොම්පොසිට්</td><td>දෙදෙනෙක් එක් කිරීම් පොට්ටුවක්, ලියාපදිංචි ලෝගෝ ඔවුන්දීම, සංද්‍රා මිශ්‍රණය</td><td>55% අවසරය, සුවිශේෂ මික්ස් කිරීමක් හෝ Screen වර්ගයක්</td></tr>
+            <tr><td><strong>අයිඩි කාඩ් මුදුකාංග සහ පළමු පිටුව</strong></td><td>1011 x 638 px CR80 ටයිල් (300 DPI අනුපාතය)</td><td>ආධාර, පැන්, දිවයින් ඉදිරිපත් පැමිණිල්ල, බීමා කැඩීම්</td><td>20 px අන්තරය + 1-ක්ලික් PDF හෝ A4 PDF මෙවලම් මෙවලම්</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>2 Photos in 1 Frame (1:1 Square) භාවිතා කිරීම් අවස්ථා</h3>
+          <p>සමාජ මාධ්‍ය ප්‍රවාහනයන් අතුරුවෙන් අඩුම් විස්තාරයක් ලෙස අලුතින් අලෙවින් අඩුම් පැතිරීමක් ලෙස ප්‍රකාශ කරයි. දෙක් සීමා පුරුදු පිටු පිටුවක් තුළ සමාන්තරයෙන් පිහිටුවීම මොබයිල් ස්ක්‍රීන් වලට සුවිශේෂී ලෙස පුරවයි, අසුරු ලෙටර්බොක්සිං නොවේ.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>පාරිසර් පිටියක් තුළ පාරිසර් පිටියක් යොදවීමේ අවස්ථාව්‍යාපීය PNG පිටිය භාවිතා කිරීමේ කොටස්</h3>
+          <p>දෙක අයිතමයින්, සහිතුවියා හෝ බ්‍රැන්ඩ් ලොගෝ එකතු කිරීමට? ප්‍රේම් පසුපස යටතේ හිස් තෝරන්න, හා නිර්යාත ආකෘතිය PNG (හානිරහිත / අල්පා) වෙනස් කරන්න, ඒකෙන් ඔබේ කලාව පසුව සාර්ථක කොටසක් පෙන්වන්නේ නැහැ.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. අස්පෙක්ට් මැතිවරණයක් නොකර හෝ ගුණය අහිමි නොකර ඡායාරූප සංයෝජනය කරන්න (Aspect Match Math)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>භින්න ප්‍රමාණයක් ඇති දෙක කොටස් එකතු කරනවා ද, අඩංගු එකතුකරුවන් එකක් එකම ප්‍රමාණයක් අලෙවියක් වෙන්න නොහැකි වෙනස්කමක් ඇති කරනවා හෝ එකතු කළ පොතේ අදහස් ප්‍රදේශ පිටුවන් එකක් සිදු කරනවා. Join2Photos ත්‍රි නිශ්චිත වැඩිකිරීම් මෝඩ්ස් ලබාදෙනවා, එය ඔබට සියලුම පික්සල් පිළිබඳව පාලනය තබා ගැනීමට සහාය කරයි.</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>ස්වයංක්‍රීය එක්සේම අත්පත් (කැටිකරන නොවේ):</strong> පැවැතූ මෝඩ් පැරණි ප්‍රතිපත්තියක් වේ. සමාන්තර වින්‍යාසවලට, දෙක් පින්තූරුවන් අනුපාතිකව වැඩිකිරීමෙන් සැමන් පින්තූරකම සමාන පික්සල් උස ලබා ගනී. තිරුම් ආකෘතින් සඳහා, දෙකම එකම පික්සල් පහර ගත් කරනු ඇත. මුහුදු, අක්ෂර හෝ සිරිම් රේඛාව අතරින් ඒවා කිසිම පිස්කල් කැටුණේ නැහැ.</li>
+        <li><strong>මුල පික්සල්:</strong> Photo 1 සහ Photo 2 එකම ප්‍රමාදයක් නොකරන් අරමුණ ප්‍රස්තර සහ උස අතරින් සමාන කරන ලද අතර සැඟවීමක් කරයි. Pixel-art sprites, UI screenshots of matching monitors, සහ technical bug reports වලදී අලුතින් interpolation එක sharp text එක ස්පර්ශ නොකරන්නේ පහසුවෙන් පවතී.</li>
+        <li><strong>සමාන කැටුම් ටයිල්:</strong> එකතු කිරීම් මධ්‍යයෙන් කළ කොළඹ ප්‍රතිපත්තියක් භාවිතා කරන්නේ දෙක ස්ලොට් දෙකම සමාන ප්‍රමාදය යෙදෙන වසක් සහ ඉරික්කුමක් ඇති කොන්ත්‍ර්යාවක් තුළ ස්ථානයක් ලබා ගැනීමටයි. විශාල 16:9 ඡායාරූපයක් සහ වර්ග 1:1 ඡායාරූපයක් සමාන්තර Instagram හෝ Before/After ටයිල් සඳහා සංයෝජනය කිරීමට හොඳයි.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>සේවා එක්කමින් එක්කතා උදාහරණය (4:3 ලැයිස්කේප් + 9:16 පොන් පොට්රේට්, පරදී පිටුව)</strong><br>
+        චිත්‍ර 1 = 4000 x 3000 px (අවම්බනය 1.333) | චිත්‍ර 2 = 1080 x 1920 px (අවම්බනය 0.5625)<br>
+        අදාළ උස අගය (අත්දැකීම් 2000 px අතර ප්‍රමාදවත් වේගය) = 2000 px<br>
+        <code>චිත්‍ර අලුතු ප්‍රමාණය = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>ඡායාරූප 2 පරිමාණයෙන් වෙනස් කළ = වර්ගකරණය(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>12 px අන්තර අකුරිය + 9 px බහිර් ප්‍රවර්ධනය: සම්පූර්ණ Canvas = 3822 x 2018 px (විශේෂව ඉහළ හා පහළ පැත්තු සමඟ සමාන්තර, ශීර්ෂ කිසිවක් අත්කර නැත).</code>
       </div>
 
       <h2 id="sec-dpi">3. සංයුක්ත ඡායාරූප විශාලත්වය 20 KB, 50 KB, 100 KB දක්වා වෙනස් කරන්න හා JPG, PNG, WebP, හෝ PDF තෝරන්න</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Digital images එකක් physical inches එකක් නොවේ අදහස් කරන්නේ printer හෝ PDF viewer එක pixels එක paper එකට Dots Per Inch (DPI) භාවිතා කර map කරන්නෙමි. Pixel width එක 300 DPI අතර අරමුදල් කරන්නේ crisp photo-lab print width inches එකක් තේරුම් කරන්නේ නම්, screen sharing එක pixel dimensions සහ compression format අතර අදහස් කරන්නේ.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>මුද්‍රණ ප්‍රමාණ සබැඳිය: මුද්‍රණ පළල (in) = කැන්වස් පළල (px) / ඉලක්ක දෙපි (DPI)</code><br>
+        <code>A4 පුරා පිටුව @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>CR80 ආයිඩි කාඩ් (85.6 x 54 මිලිමීටර්) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>එකතු වෙන්නේ ආකෘතිය</th>
+              <th>අන්තර්ගත වෙනස්කම</th>
+              <th>විස්තරය (Alpha)</th>
+              <th>ප්‍රමුඛ පර්යේෂණ අයිතිය</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>අලුතින් කිරීම (15% වන 100% ස්ලයිඩර්)</td><td>නැත (පහර පිළිබඳ ප්‍රශ්නාවක් නැත)</td><td>කැමරා රූපලාඛල, පරීත්තර උඩුගත් කිරීම් 50 KB කියන්නෙමි, ඊමේල් අතර අත්අඩංගුවාගේ ප්‍රවේශ</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>ඔව් (සම්පූර්ණ 8-බිට් අල්පා චැනල්)</td><td>පෙළ සමඟ ස්ක්‍රීන්ෂොට්, සංයුක්ත PNG ලෝගෝ, ස්පාෂ්ට ස්ටිකර්</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>නවීන හානිසහිත හෝ හානිරහිත</td><td>ඔව් (අල්පා සහාය)</td><td>වේගවත් බ්ලොග් ග්‍රැෆික්ස්, ලාවාගු වෙබ් පෝට්පෝලියෝ (JPG වටා 25% සිට 35% ක් කුඩා)</td></tr>
+            <tr><td><strong>PDF සංස්කරණය 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>අන්තර්ගත DCTDecode JPEG XObject</td><td>නැත (වෙක්ටර් පිටු MediaBox)</td><td>හැඳුනුම්පත් ඉදිරි හා පසු A4, US Letter, හෝ ස්ථිර 85.6 mm කාඩ් පරිමාණයේ මුද්‍රණය</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. ස්වදේශීය Canvas ඡායාරූප සංයෝජක සහ සෙවර්වරයා උඩුගත සහ පිවිසුම් තැන්පත්</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>ප්‍රථම ස්ථානයක් ලබාගැනීම් කරන අතරම අන්ලයින් චිත්‍ර එකතු කරන ප්‍රතිපත්තිවලයින් අනෙකුත් ඔබගේ දෙකක් චිත්‍රයන් රිමෝට් සේවාදායකයට උඩුගත් කරන අතර ImageMagick හෝ PHP GD ස්ක්‍රිප්ට් කරන අතර ක්‍ලවොඩ් තේමාවට ප්‍රවර්ධනය කරන්නේ නැත. එය ජාල උඩුගත කාල විලඹීමක් එක් කරයි, පුද්ගලික පවුල් ඡායාරූප හෝ රජයේ හැඳුනුම්පත් ස්කෑන් තීරු තෙරපුම් වෙන්කරුගේ සේවාදායක වැඩසටහන්වලට පෙන්වයි, සහ නවීන ආකෘති වෙන්කරුගේ සහන යොමු වැඩසටහන් අත්තේ සීමා කරයි.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
+              <th>හැකියාව</th>
               <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>පැරණි සර්වර් උඩුගත කිරීම් කරුවන් (PineTools / IMGonline)</th>
+              <th>ගිණුම් සූට්ස් (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>ප්‍රතිපත්ති කිරීම් අතර ප්‍රතික්ෂේප ස්ථානය</strong></td><td>100% ප්‍රදේශීය HTML5 Canvas බ්‍රව්සර් RAM එකේ</td><td>දුරකථන සේවාදායක සේවාස්ථානයට උඩුග්පොරොත්තු කරයි</td><td>ක්‍ලවුඩ් කාර්යාලය සේවාදායක සේවාස්ථානයට උඩුග්පොරොත්තු කරයි</td></tr>
+            <tr><td><strong>ගිණුම් පිළිබඳ කොටස් කළමනාකරණය</strong></td><td>කළමනාකරණය නොමැති (සුන්ය සේවාදායකයා)</td><td>කළමනාකරණය නොමැති, අදහස් ප්‍රකාශන අලුතින්</td><td>අයිතිකරඖ නිශ්චිත නිසුරු නො-පියවරයක් අයිතියක් අවශ්‍ය</td></tr>
+            <tr><td><strong>ජලදිය ප්‍රතිපත්තිය</strong></td><td>කොටස් ප්‍රතිපත්ති නැති නිර්යාතරණයක්</td><td>සාමාන්‍යයි නැති, පැරණි 2018 පිටුව</td><td>විලාසිතාමත් ආකෘති/නිර්යාතරණයේ ප්‍රතිපත්ති</td></tr>
+            <tr><td><strong>අත්දැකීම් PDF &amp; පරීක්ෂා KB මෙවලම්</strong></td><td>ඔව් (A4/ID PDF + 20/50 KB binary search)</td><td>විශ්මිත විකුණුම් පිටුවල</td><td>binary-search KB පරීක්ෂා සීමාකරණය නැත</td></tr>
+            <tr><td><strong>ක්ෂණික ප්‍රදර්ශනය, වෙන්වීම සහ Ctrl+V පේස්ට් කිරීම</strong></td><td>ඔව්, ප්‍රතිපත්ති ලැබීමේදී සුදුසුකම් කරයි</td><td>මනුවරයෙන් ගොනු තෝරනු පිළිබඳ තොරතුරු නැත</td><td>අලුතින් ප්‍රජාපත් කැනීමක් අවශ්‍ය</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. iPhone, Android, Samsung, WhatsApp සහ Windows මගින් ඡායාරූප 2ක් සමුදාවන්න (App නැත)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>ඔබට දෙක රූප සම්බන්ධ කිරීමට Photoshop, ජනප්‍රිය ජාල අඩවියේ ජාත්‍යන්තර කොලාජ් අයිතුරු සමග ප්‍රකාශයක් සහ Microsoft Word කොල්ලේ තිරස් තිබේ අවශ්‍ය නැහැ. සෑම නවීන ජංගම හා දෙස්ක්ටොප් බ්‍රව්සරයක්ම ඔබේ ඡායාරූප පුස්තකාලයෙන් හෝ ප්‍රතිපිටයෙන් ස්වයංක්‍රීයව කැන්වස් සංයෝජනය සහාය කරයි:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone සහ iPad (Safari / Apple Photos):</strong> චිත්‍ර 1 ට ටැප් කරන්න, චිත්‍ර ලිබ්‍රරි තෝරන්න, ඔබගේ පළමු චිත්‍රයක් තෝරන්න, තවත් චිත්‍ර 2 ට ටැප් කරන්න. iPhone HEIC චිත්‍රයන් Safari එකේ Canvas පිවිසුම් ලෙස ස්වායනය කරන්නේ නම්, ඔබ දෙක iPhone චිත්‍රයන් පළමු සහ දෙවන අගයේ එකට එක්වීමක් කරන්න සහ ඒක්වුණු JPG නියමිතයක් හෝ PDF ලෙස නිර්ඝත් කරන්න සහ Shortcuts ස්ථාපනය කරන අවස්ථාවක් අවශ්‍ය නැහැ.</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Google Photos, Samsung Gallery හෝ ඔබගේ Downloads ෆොල්ඩර් හිමිනිසුම් අපේක්ෂා කරන්න එකතු ස්ලොට් එකක් ටැප් කරන්න. Samsung Gallery ගැන නිර්මාණය කරන නිර්මාණයක් අඩංගු කොලාජ් ග්‍රිඩ් එකක් නිසි, Join2Photos ඔබගේ පුරා ගුණාංගය අරමුදන්න සහ ප්‍රතිරෝධය කරන්න, ප්‍රතිලෝම කරන්න, ස්ලොට් අපේක්ෂා කරන්න හෝ කිලෝබයිට් අඩංගුව සේක් කරන්න අවශ්‍ය නැහැ.</li>
+        <li><strong>Windows 10 / 11 හා macOS (පිටුව පිහිටුවීම):</strong> Windows එකේ Win + Shift + S හෝ Mac එකේ Cmd + Ctrl + Shift + 4 භාවිතා කර දෙක වින්ඩෝ හෝ ලිපියක් අලුතින් ගන්න, Join2Photos එකේ ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍රියාත්මක කර ක්‍ ප්‍රතික්ෂේප රූපයක් ප්‍රතික්ෂේපයේ අවසාන රික්ත ස්ලොට් එකට සිරුරේ පැමිණි.</li>
       </ul>
 
       <h2 id="sec-exams">6. ID පානය PDF සම්බන්ධකරණය, දම්පත් මිශ්‍රණය හා විභාග ඡායාරූපය + ස්වභාව විශේෂීකරණ</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>ජෝබ් රික්රුටමේන්තු පිළිබඳ වෙබ් අඩවියන්, විශ්වවිද්‍යාලය ඇමතීම් සහ බැංකු කො-යාගේ ආයතන අරමුදල් අධිකාරියන් අතින් දැකීම් කරන ප්‍රවර්තකයින් දෙකක් එකතු කරන ලෙස අදහස් කරන්නේ එකම රූපයක් හෝ ප්‍රතිස්ථාපනයක් ලෙසයි. එම අතරින් එකම රූපයක් සහ සින්දු රූපයක් එකතු කරන ලෙස අදහස් කරන්නේ එකම කිලෝබයිට් මිතුමාවක් අතර හෝ එක්ස් එක් පිටුවක් ලෙස අදහස් කරන්නේ එකම අයිඩි කැඩීම් පිටුවක් ලෙසයි. JPEG ගුණත්වය ස්ලයිඩර් අනුමානය කිරීම වෙනුවට, අපේ විශේෂ වර්ක්ෆ්ලෝ භාවිතා කරන්න:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>ව්‍ර්ක්‌ෆ්‌ලෝ / පිළිබඳ අයිතිය</th>
+              <th>විශේෂ මෙවලයක් මාර්ගය</th>
+              <th>ලකුණු පරිමාණ / ප්‍රතිපත්ති කාර්ය</th>
+              <th>අත්දැකීම් ස්වයංක්‍රීයය</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / පරීක්ෂා රූපය + සහිත කළමනවා</strong></td><td><a href="/photo-and-signature-joiner/">චිත්‍ර සහ ලියන එකතුකරනය</a></td><td>560 x 960 px හෝ 500 x 650 px</td><td>පිරිස් සුදුකරන්න + 20 KB / 50 KB / 100 KB මිතුර දිවියුරු ප්‍රතිසොවීම</td></tr>
+            <tr><td><strong>ID කැඩ් මුදු පිටුව &amp; පළමු පිටුව PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">දෙක රූපයක් එකතු කර PDF එකක් තිබේ</a></td><td>A4 Portrait, US Letter, හෝ 85.6 x 54 mm</td><td>ශුද්ධ JS PDF 1.4 ලිව්වා 0 / 10 / 20 mm මුද්‍රණ මාර්ග</td></tr>
+            <tr><td><strong>සමාජ / රූපාපොදු විබිත්තරය</strong></td><td><a href="/before-and-after-photo-maker/">පෙර සහ පසු චිත්‍ර දැක්ම</a></td><td>ස්වයංක්‍රීය, 1:1, 4:5 Instagram, 16:9</td><td>ප්‍රතික්‍රිය split-slider ප්‍රතික්‍ෂණය + ස්වච්ඡ පුරා / අදහසේ badges</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. දෙකක් එකතු කිරීමේදී පින්තූර මත පැත්තු පිළිබඳ වැරදි හත්</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>300 px කුඩා thumbnail එකක් 4000 px camera photo එකක් සමග එකතු කරන්නේ:</strong> කුඩා screenshot එකක් විශාල කරන්න pixelation වෙනවා. සැමට original camera හෝ scanner files එකක් වෙනුවෙන්ද ආරම්භ කරන්න.</li>
+        <li><strong>Transparent PNG logos එක JPG ලෙස export කරන්නේ:</strong> JPG එකට අල්පා චැනල් එකක් නැහැ. ඒ නිසා පාරදර්ශක පික්සල් ස්ථිර සුදු හෝ කළු වෙනවා. හිස් පසුබිම තෝරා ගැනීමේදී උත්සාහ කරන්න PNG ආකෘතියට වෙනස් කරන්න.</li>
+        <li><strong>Rotated phone scans තොරතුරු මඟින් අරමුණු කරන්නේ:</strong> පැරණි අයිඩ් හෝ සිග්නචර් පිටුවන් තිරිමින් තිබේ නම් එකම ක්ලික් එකක් Rotate 90 එකක් කරන්න එකතු කරන්න පහලින් පරීක්ෂකයින් සහ OCR ස්කැනර් යෙදෙන අකුරු සිරිම් තිරස් වෙන්න පුළුල්.</li>
+        <li><strong>Shadowy gray paper එකක් behind signatures තෝරන්නට උත්පාදනය කරන්නේ:</strong> ස්මාර්ට්ෆෝන් චායා සුදු පොත් කැමැත්තට දරුණු ගුරු කරයි. Photo + Signature Joiner හි Clean Gray Paper Background ටොගල් භාවිතා කර පෙර පික්සල් ස්වභාවිකව #ffffff දක්වා අවසීමානය කරන්න. (<a href="/photo-and-signature-joiner/">චිත්‍ර සහ ලියන එකතුකරනය</a>)</li>
+        <li><strong>4:3 ආකෘතියක් අඩු 9:16 ස්ලොට් එකට Cover Crop භාවිතා කර බලන්න:</strong> කොවර් ප්‍රවෘත්ති කලාත්මක ටයිල් සඳහා අත්දැකීම් සහායයෙන් අත්දැකීම් කරන ලදි. නිදහස් කැඩීම් නොකරන්නේ අයිඩි කැඩීම් සඳහා නිදහස් කැඩීම් කරන ලදි.</li>
+        <li><strong>50 KB පොරොන්තෝම් සීමාවට අදාළ PNG ගොනු ප්‍රසංක්‍ෂිප්ත කිරීමට:</strong> PNG අලුතින් අල්ලෙන් නොවේ සහ ප්‍රාග්ඣාත්‍රික රූපනය සඳහා 150 KB පහර අතර කොටස් කළ හැකි නොහොත්. Target Max Size (KB) සක්‍රීය කර ඇති විට JPG හෝ WebP භාවිතා කරන්න.</li>
+        <li><strong>ප්‍රාදේශීය Aadhaar, දෘයාරෝපණ අයිඩි කැඩීම්, හෝ බැංක් කැඩීම් ඇමතින් ක්‍ලවුරු මෙවලම් ප්‍රවර්තන ප්‍රතිපත්තියට යොදවීමට:</strong> Browser-local Canvas මෙන්ම අපේක්ෂා කරන ලද ප්‍රතිපත්තියක් ලෙස අත්දැකීම් කරන ලදි. අයිඩි කැඩීම් අතර ප්‍රතිපත්තියක් අත්දැකීම් කරන ලදි.</li>
       </ol>
     </article>
 

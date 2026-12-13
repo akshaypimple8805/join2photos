@@ -324,10 +324,10 @@ def home_workbench_html(t):
                     <label class="control-label" for="output-max-width">{html_lib.escape(t['lbl_max_width'])}</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>{html_lib.escape(t['opt_width_native'])}</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
-                      <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="1920">{html_lib.escape(t.get('opt_mw_1920', '1920 px (Full HD)'))}</option>
+                      <option value="1200">{html_lib.escape(t.get('opt_mw_1200', '1200 px (Blog / Social)'))}</option>
+                      <option value="1080">{html_lib.escape(t.get('opt_mw_1080', '1080 px (Instagram / WhatsApp)'))}</option>
+                      <option value="800">{html_lib.escape(t.get('opt_mw_800', '800 px (Lightweight Web)'))}</option>
                     </select>
                   </div>
                 </div>
@@ -535,148 +535,148 @@ def home_editorial_and_faqs_html(t):
 
     <article id="join-guide" class="editorial-article">
       <h2>{html_lib.escape(t['guide_h2'])}</h2>
-      <p>{html_lib.escape(t['intro_p'])} Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> {html_lib.escape(t['author_bio'])} See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <p>{html_lib.escape(t['intro_p'])} {html_lib.escape(t['intro_p2'])}</p>
+      <p><strong>{html_lib.escape(t['author_lbl'])}</strong> {html_lib.escape(t['author_bio'])} (<a href="/about/">{html_lib.escape(t['author_link'])}</a>)</p>
 
       <h2 id="sec-layouts">{html_lib.escape(t['guide_s1_h2'])}</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>{html_lib.escape(t['s1_p1'])}</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>{html_lib.escape(t['t1_h1'])}</th>
+              <th>{html_lib.escape(t['t1_h2'])}</th>
+              <th>{html_lib.escape(t['t1_h3'])}</th>
+              <th>{html_lib.escape(t['t1_h4'])}</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t1_r1_1'])}</strong></td><td>{html_lib.escape(t['t1_r1_2'])}</td><td>{html_lib.escape(t['t1_r1_3'])}</td><td>{html_lib.escape(t['t1_r1_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t1_r2_1'])}</strong></td><td>{html_lib.escape(t['t1_r2_2'])}</td><td>{html_lib.escape(t['t1_r2_3'])}</td><td>{html_lib.escape(t['t1_r2_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t1_r3_1'])}</strong></td><td>{html_lib.escape(t['t1_r3_2'])}</td><td>{html_lib.escape(t['t1_r3_3'])}</td><td>{html_lib.escape(t['t1_r3_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t1_r4_1'])}</strong></td><td>{html_lib.escape(t['t1_r4_2'])}</td><td>{html_lib.escape(t['t1_r4_3'])}</td><td>{html_lib.escape(t['t1_r4_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t1_r5_1'])}</strong></td><td>{html_lib.escape(t['t1_r5_2'])}</td><td>{html_lib.escape(t['t1_r5_3'])}</td><td>{html_lib.escape(t['t1_r5_4'])}</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>{html_lib.escape(t['s1_b1_h3'])}</h3>
+          <p>{html_lib.escape(t['s1_b1_p'])}</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>{html_lib.escape(t['s1_b2_h3'])}</h3>
+          <p>{html_lib.escape(t['s1_b2_p'])}</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">{html_lib.escape(t['guide_s2_h2'])}</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>{html_lib.escape(t['s2_p1'])}</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>{html_lib.escape(t['s2_li1_t'])}</strong> {html_lib.escape(t['s2_li1_b'])}</li>
+        <li><strong>{html_lib.escape(t['s2_li2_t'])}</strong> {html_lib.escape(t['s2_li2_b'])}</li>
+        <li><strong>{html_lib.escape(t['s2_li3_t'])}</strong> {html_lib.escape(t['s2_li3_b'])}</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>{html_lib.escape(t['s2_f_t'])}</strong><br>
+        {html_lib.escape(t['s2_f_1'])}<br>
+        {html_lib.escape(t['s2_f_2'])}<br>
+        <code>{html_lib.escape(t['s2_f_3'])}</code><br>
+        <code>{html_lib.escape(t['s2_f_4'])}</code><br>
+        <code>{html_lib.escape(t['s2_f_5'])}</code>
       </div>
 
       <h2 id="sec-dpi">{html_lib.escape(t['guide_s3_h2'])}</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>{html_lib.escape(t['s3_p1'])}</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>{html_lib.escape(t['s3_f_1'])}</code><br>
+        <code>{html_lib.escape(t['s3_f_2'])}</code><br>
+        <code>{html_lib.escape(t['s3_f_3'])}</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>{html_lib.escape(t['t3_h1'])}</th>
+              <th>{html_lib.escape(t['t3_h2'])}</th>
+              <th>{html_lib.escape(t['t3_h3'])}</th>
+              <th>{html_lib.escape(t['t3_h4'])}</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t3_r1_1'])}</strong></td><td>{html_lib.escape(t['t3_r1_2'])}</td><td>{html_lib.escape(t['t3_r1_3'])}</td><td>{html_lib.escape(t['t3_r1_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t3_r2_1'])}</strong></td><td>{html_lib.escape(t['t3_r2_2'])}</td><td>{html_lib.escape(t['t3_r2_3'])}</td><td>{html_lib.escape(t['t3_r2_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t3_r3_1'])}</strong></td><td>{html_lib.escape(t['t3_r3_2'])}</td><td>{html_lib.escape(t['t3_r3_3'])}</td><td>{html_lib.escape(t['t3_r3_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t3_r4_1'])}</strong></td><td>{html_lib.escape(t['t3_r4_2'])}</td><td>{html_lib.escape(t['t3_r4_3'])}</td><td>{html_lib.escape(t['t3_r4_4'])}</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">{html_lib.escape(t['guide_s4_h2'])}</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>{html_lib.escape(t['s4_p1'])}</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>{html_lib.escape(t['t4_h1'])}</th>
+              <th>{html_lib.escape(t['t4_h2'])}</th>
+              <th>{html_lib.escape(t['t4_h3'])}</th>
+              <th>{html_lib.escape(t['t4_h4'])}</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t4_r1_1'])}</strong></td><td>{html_lib.escape(t['t4_r1_2'])}</td><td>{html_lib.escape(t['t4_r1_3'])}</td><td>{html_lib.escape(t['t4_r1_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t4_r2_1'])}</strong></td><td>{html_lib.escape(t['t4_r2_2'])}</td><td>{html_lib.escape(t['t4_r2_3'])}</td><td>{html_lib.escape(t['t4_r2_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t4_r3_1'])}</strong></td><td>{html_lib.escape(t['t4_r3_2'])}</td><td>{html_lib.escape(t['t4_r3_3'])}</td><td>{html_lib.escape(t['t4_r3_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t4_r4_1'])}</strong></td><td>{html_lib.escape(t['t4_r4_2'])}</td><td>{html_lib.escape(t['t4_r4_3'])}</td><td>{html_lib.escape(t['t4_r4_4'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t4_r5_1'])}</strong></td><td>{html_lib.escape(t['t4_r5_2'])}</td><td>{html_lib.escape(t['t4_r5_3'])}</td><td>{html_lib.escape(t['t4_r5_4'])}</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">{html_lib.escape(t['guide_s5_h2'])}</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>{html_lib.escape(t['s5_p1'])}</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>{html_lib.escape(t['s5_li1_t'])}</strong> {html_lib.escape(t['s5_li1_b'])}</li>
+        <li><strong>{html_lib.escape(t['s5_li2_t'])}</strong> {html_lib.escape(t['s5_li2_b'])}</li>
+        <li><strong>{html_lib.escape(t['s5_li3_t'])}</strong> {html_lib.escape(t['s5_li3_b'])}</li>
       </ul>
 
       <h2 id="sec-exams">{html_lib.escape(t['guide_s6_h2'])}</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>{html_lib.escape(t['s6_p1'])}</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>{html_lib.escape(t['t6_h1'])}</th>
+              <th>{html_lib.escape(t['t6_h2'])}</th>
+              <th>{html_lib.escape(t['t6_h3'])}</th>
+              <th>{html_lib.escape(t['t6_h4'])}</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t6_r1_1'])}</strong></td><td><a href="/photo-and-signature-joiner/">{html_lib.escape(t['card_sig_title'])}</a></td><td>{html_lib.escape(t['t6_r1_2'])}</td><td>{html_lib.escape(t['t6_r1_3'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t6_r2_1'])}</strong></td><td><a href="/combine-2-photos-to-pdf/">{html_lib.escape(t['card_pdf_title'])}</a></td><td>{html_lib.escape(t['t6_r2_2'])}</td><td>{html_lib.escape(t['t6_r2_3'])}</td></tr>
+            <tr><td><strong>{html_lib.escape(t['t6_r3_1'])}</strong></td><td><a href="/before-and-after-photo-maker/">{html_lib.escape(t['card_ba_title'])}</a></td><td>{html_lib.escape(t['t6_r3_2'])}</td><td>{html_lib.escape(t['t6_r3_3'])}</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">{html_lib.escape(t['guide_s7_h2'])}</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>{html_lib.escape(t['s7_li1_t'])}</strong> {html_lib.escape(t['s7_li1_b'])}</li>
+        <li><strong>{html_lib.escape(t['s7_li2_t'])}</strong> {html_lib.escape(t['s7_li2_b'])}</li>
+        <li><strong>{html_lib.escape(t['s7_li3_t'])}</strong> {html_lib.escape(t['s7_li3_b'])}</li>
+        <li><strong>{html_lib.escape(t['s7_li4_t'])}</strong> {html_lib.escape(t['s7_li4_b'])} (<a href="/photo-and-signature-joiner/">{html_lib.escape(t['card_sig_title'])}</a>)</li>
+        <li><strong>{html_lib.escape(t['s7_li5_t'])}</strong> {html_lib.escape(t['s7_li5_b'])}</li>
+        <li><strong>{html_lib.escape(t['s7_li6_t'])}</strong> {html_lib.escape(t['s7_li6_b'])}</li>
+        <li><strong>{html_lib.escape(t['s7_li7_t'])}</strong> {html_lib.escape(t['s7_li6_safe'])}</li>
       </ol>
     </article>
 

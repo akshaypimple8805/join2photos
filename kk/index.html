@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">Рәсімді PDF-ға</a>
         <a href="/before-and-after-photo-maker/">Бұрыннаннаннан және Соңғынаннан</a>
         <a href="/photo-and-signature-joiner/">Рәсім + Қол Қосымы</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">Қайтару қалай жұмыс істеуі</a>
         <a href="/contact/">Байланыс</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. 2 фотоны таңдау немесе жою</h2>
+            <h2 class="panel-title">1. Сәтті таңдау немесе төшіру</h2>
             <span class="privacy-badge">100% Локал Browser Canvas</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">Рәсім 1 (Жоғарғы немесе Сол)</span>
-              <span class="slot-hint">Тап, төсе, немесе Ctrl+V қою</span>
+              <span class="slot-hint">Тас, төсіп, Ctrl+V же басып</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">Фото 2 (Оң немесе Төмен)</span>
-              <span class="slot-hint">Тап, төсе, немесе Ctrl+V қою</span>
+              <span class="slot-hint">Тас, төсіп, Ctrl+V же басып</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -184,12 +184,12 @@
 
           <div class="control-section">
             <div class="control-block">
-              <span class="control-label">2. Фрейм макетты таңдау</span>
-              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Фрейм макетты таңдау">
+              <span class="control-label">2. Кадр форматтарын таңдау</span>
+              <div id="layout-pills" class="pill-group" role="group" aria-label="2. Кадр форматтарын таңдау">
                 <button type="button" class="pill-btn active" data-layout="horizontal" aria-pressed="true">Жаңбырда</button>
                 <button type="button" class="pill-btn" data-layout="vertical" aria-pressed="false">Өстінен және төменнен</button>
                 <button type="button" class="pill-btn" data-layout="square-frame" aria-pressed="false">2-бірлік квадрат (1:1)</button>
-                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Бөлүп түсу / Оверлей</button>
+                <button type="button" class="pill-btn" data-layout="blend" aria-pressed="false">Қыстық / Қыстықты қою</button>
                 <button type="button" class="pill-btn" data-layout="id-card" aria-pressed="false">ID карта алдыңғы және артқы</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">Көптеу орталығыOpacity (%)</label>
+                  <label class="control-label" for="blend-mix-range">Қыстықтық қосу (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -205,9 +205,9 @@
               <div class="control-block">
                 <label class="control-label" for="blend-mode-select">Бlend Style</label>
                 <select id="blend-mode-select" class="studio-select">
-                  <option value="source-over" selected>Бәліктілі көшірме</option>
-                  <option value="screen">Жасып түсіру / Сәңгіру әдісі</option>
-                  <option value="multiply">Дөмнөлік көбінесеу</option>
+                  <option value="source-over" selected>Тәтті көптегендік</option>
+                  <option value="screen">Жарық / Жарықты қосу</option>
+                  <option value="multiply">Қырықша / Қырықша қосу</option>
                   <option value="overlay">Жақсылықты қорғау overlay</option>
                 </select>
               </div>
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">Өлшемдің артықшылығы (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>Төтенше Full HD (2000 px дейін)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
+                      <option value="1920">1920 px (Толық HD)</option>
+                      <option value="1200">1200 px (Блог / Социалдық тілдер)</option>
                       <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="800">800 px (Көңілдік веб)</option>
                     </select>
                   </div>
                 </div>
@@ -300,12 +300,12 @@
 
                 <div class="controls-2col">
                   <div class="control-block">
-                    <label class="control-label" for="label-a">Фото 1 подписи</label>
-                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Сәлем, әлем! Алдыңғы / Мұндағы)">
+                    <label class="control-label" for="label-a">Сәт 1 аты</label>
+                    <input id="label-a" class="studio-input" type="text" value="" placeholder="Аты 1 (мысалы, Бұрын / Терең)">
                   </div>
                   <div class="control-block">
-                    <label class="control-label" for="label-b">Фото 2Caption</label>
-                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Сәлем, әлем! (Hello, world!) Келесі / Артқа)">
+                    <label class="control-label" for="label-b">Сәт 2 аты</label>
+                    <input id="label-b" class="studio-input" type="text" value="" placeholder="Аты 2 (мысалы, Ақпарат / Өңіру)">
                   </div>
                 </div>
 
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">Төменгі Қосымша</h2>
+      <h2 class="toc-title">Қолданылған мәселелер</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. Сыртқы Фотоларды Тараптық, Топ және Топқа Төмен, 2-Фото Каркасқа Қосу</a></li>
         <li><a href="#sec-aspect">2. Қырыққондыққа немесе сапа жоqsızлығының жоqsızлығысыз (Aspect Match Math) фотоларды қосу</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>Күпті Фото Құрылғысы Кеңесі: Тараптық, Қылу, Mobile Tips &amp; Portal Ölçулер</h2>
-      <p>Келесі сүртерді бірге біріктіріп, таза кадрға айналдыру секундқа дейін жасалады, әппен қолдану қосылмауы немесе тіркеу шектері жоqs. Instagram немесе WhatsApp DP үшін бірлеген сүртпейіндікті жасауға, үйікті портреттерді қосуға, алдыңғы және соңғы ID карталарды бір PDF-ға қосуға, немесе сүртпейіндікті 20 KB немесе 50 KBға қысқартуға Join2Photos HTML5 Canvas-ті ішінде әр биттікті жерде өңдеді. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple инженерлік етіп, HTML5 Canvas 2D композициясы, сәптес JavaScript binary-search KB сжату және ISO 216 / ID-1 миллиметр PDF геометриясы арқылы тексерді. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>Келесі сәттерді онлайн тәуелсіздікпен қыстыққа қосу (Тартып, Қыстық, PDF және KB)</h2>
+      <p>Келесі сүртерді бірге біріктіріп, таза кадрға айналдыру секундқа дейін жасалады, әппен қолдану қосылмауы немесе тіркеу шектері жоqs. Instagram немесе WhatsApp DP үшін бірлеген сүртпейіндікті жасауға, үйікті портреттерді қосуға, алдыңғы және соңғы ID карталарды бір PDF-ға қосуға, немесе сүртпейіндікті 20 KB немесе 50 KBға қысқартуға Join2Photos HTML5 Canvas-ті ішінде әр биттікті жерде өңдеді. Сыпа сақталмаса сүрөттерді бірігізге қосу, екі сүрөтті инстаграм сөздері үшін тарауға қою немесе құжатты 20 КБ немесе 50 КБға кемейту керек болса, барлық макет және экспорт форматы тіркелмесеңіз де тезірек жұмыс істейді.</p>
+      <p><strong>Автор және тексеру:</strong> Akshay Pimple инженерлік етіп, HTML5 Canvas 2D композициясы, сәптес JavaScript binary-search KB сжату және ISO 216 / ID-1 миллиметр PDF геометриясы арқылы тексерді. (<a href="/about/">Бәсекеге және Холмол әдісі туралы</a>)</p>
 
       <h2 id="sec-layouts">1. Сыртқы Фотоларды Тараптық, Топ және Топқа Төмен, 2-Фото Каркасқа Қосу</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>Екі портрет немесе өнім сүрөтін салыстыру үшін Тарауға қою (горизонталь), кең скриншоттар мен екі чек үшін Төменгі және жоғары (вертикальді қосу), инстаграм және WhatsApp профил сүрөті үшін 2-бір Квадрат (1:1), екі сүрөтті біріктіру немесе бір сүрөтті басқасына қосу үшін Бlend / Overlay, және құжаттар үшін ID картасы алдыңғы және артқы тарап.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Join2Photos Фрейм режимі</th>
+              <th>Чыққа шығу геометрисі</th>
+              <th>Идеалik фото үйлестіру</th>
+              <th>Таңдауға болатын экспорт аймағы</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>Тек бұрыш (түстікпен)</strong></td><td>Әйіптің төменіне қосылған сол және оң бұрыштар</td><td>Фото, киymes, алдыңғы/соғығыш сөйлемелер</td><td>8-16 px ақ немесе иворий аралық</td></tr>
+            <tr><td><strong>Топ және төмен (түстікпен)</strong></td><td>Әйіптің сол және оң бұрыштарының төменіне қосылған жабдық</td><td>Қырыққа түсу ландшафты, чат скриншоты, төлеу бланкеті</td><td>10-20 px ақ немесе қарқын аралық</td></tr>
+            <tr><td><strong>2-1 Төртбұрыш (1:1)</strong></td><td>1200 x 1200 px теңкеленген фрейм</td><td>Instagram / WhatsApp DP үшін бір кадрда 2 фото</td><td>16-24 px аралық, 1080 немесе 1200 px көлемі</td></tr>
+            <tr><td><strong>Қызығушылық / Қырыққою (Артықша түсіру)</strong></td><td>Түйіндіктің ортақшатына қосылған фото композициясы</td><td>Екі сұрақтың бірілесімі, суық логотип орындысы, күн бұлуы</td><td>55% шәffeс, Түсінікті Mix немесе Screen стилі</td></tr>
+            <tr><td><strong>Тәжірибе картасы Алдыңғы және Артқы тарап</strong></td><td>1011 x 638 px CR80 тармақтары (300 DPI)</td><td>Аадар, ПАН, шоферлік лицензия,sigorta карталары</td><td>20 px бос орын + 1-тірмек PDF немесе A4 PDF құралы</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>2 сұрақты 1 қырыға қосу (1:1 Квадрат) неге пайдаланылуы керек</h3>
+          <p>Әлеуметтік тағылымдар ultra-wide горизонтальды біріктірілгендерді терең сыртқа қысады. 1200 x 1200 px квадратты қырыға екі тікбұрыш портретті жаңырақпен орналастыру мобіль экрандарға теріссіз сәйкес келеді.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>Transparent PNG Padding неге пайдаланылуы керек</h3>
+          <p>Екі мазалық түсіндіру, қол қоюларды немесе бренд логотиптерін біріктіру қажет? Кадрдың артқа түсінің ортасына &quot;Тұстық&quot;ты таңда және Экспорт форматын PNG (Қатесіз / Алфа) болгаруын таңдаңыз, сонымен қатар орын алмайтын қосымды түс ортаңыздың жоқ екенін қамтамасыз етеңіз.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. Қырыққондыққа немесе сапа жоqsızлығының жоqsızлығысыз (Aspect Match Math) фотоларды қосу</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>Қатардағы фотograflar әлдебеле айырмашылыққа ие болса, әдепкі біріктірушілер бірінен бірініңізге күшті ұзындыққа ұзындығын ұзартып жатыр немесе түстіктің арасындағы ортаққа артықтырғызын қалдырғыштар. Join2Photos үш қауіпсіз ölçekтеу әділін ұсына, әліне әр пиксельдегі үлгерімді басқаруға мүмкіндік береді:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>Автоматтық Тұя (Кесілмейді):</strong> Түсті-түсті және төмен-тіркеу үшін әділетті режим. Ұзындықты орналастыру жағдайында, әрқайсысы фотографияның бірдей пиксельдік ұзындыққа ұзындығын ұзындығындарыз. Түстіктің ортаққа артықтырғызын қалдырғыштар жоқ.</li>
+        <li><strong>Оригиналдықnative Піксельдер:</strong> Фото 1-ді және Фото 2-ні олардың өзгертілмеген ені мен биігімен фреймнің ортасына салады. Пиксель-арт спрайттер, бірдей мониторлардың UI скриншоттары немесе оңтайлы мәтінге интерполяцияның тартылмауы керек техникалық bug-жазбалар үшін ыңғайлы.</li>
+        <li><strong>Тең Кесілген Тіркелгілер:</strong> Орталықталған қаптау-кесуден пайдаланылады, екі slots тең ені және биіктігі бар тікбұрыштарды қабылдайды. 16:9 кең сұрақты 1:1 квадратты сұрақтың symmetrical Instagram немесе Before/After тармақтарына біріктіру үшін ең жақсы.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>Тұя-Тәйлесу Мысалы (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
+        Фото 1 = 4000 x 3000 піксель (Аспект 1.333) | Фото 2 = 1080 x 1920 піксель (Аспект 0.5625)<br>
+        Қосымша ортақ биіктілік (максимал 2000 піксель тік ені үшін төзімді жылдамдық) = 2000 піксель<br>
+        <code>Фото 1нің өлшемді түсіндіру = round(2000 * 4000 / 3000) = 2667 x 2000 піксель</code><br>
+        <code>Фото 2нің өлшемді түсіндіру = round(2000 * 1080 / 1920) = 1125 x 2000 піксель</code><br>
+        <code>12 px аралық + 9 px сыртқы салмақ: Жалпы канвас = 3822 x 2018 px (төменгі және жоғары таңбалардың тоқырық жабылуы, бастықтар кесілмеген).</code>
       </div>
 
       <h2 id="sec-dpi">3. Қосуш Фотоларды 20 KB, 50 KB, 100 KB-ға Қайта Өлшемдеу, JPG, PNG, WebP немесе PDF-ны Таңдау</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>Цифрлық суреттерге басып шығарушы немесе PDF қараушы Dots Per Inch (DPI) арқылы пиксельдерді қағазға сәйкестенгізгенде ғана физикалық дюймдері болады. Пиксель енін 300 DPI-ге бөлу crisp photo-lab басылу енін дюймда көрсетеді, ал экранмен бөлісу пиксель өлшемдеріне және сжату форматына ғана сәйкес болады.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>Баспа өлшемі формуласы: Баспа кеңістігі (in) = Канвас кеңістігі (px) / Тапсырма DPI</code><br>
+        <code>A4 толук бет @ 300 DPI: 8.27 in x 11.69 in = 2480 x 3508 px</code><br>
+        <code>CR80 ID карта (85.6 x 54 мм) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 px</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>Экспорт форматы</th>
+              <th>Сжату түрі</th>
+              <th>Шәкілділік (Альфа)</th>
+              <th>Ұсынылатын қолдану жағдайы</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Жабық сжату (15%ден 100%ге slider)</td><td>Жоқ (тұяу фонды толтырады)</td><td>Камера фотосуреттері, 50 KB-тен аз сınaқ жүктеулері, электрон пошта қосымшалары</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>Жабықпай сжату DEFLATE</td><td>Иә (толық 8-бит альфа каналы)</td><td>Мәтін бар скриншоттар, біріктірілген PNG логотиптер, шәкілді стелдер</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>Жаңаданғы жабық немесе жабықпай</td><td>Иә (альфа қолданылады)</td><td>Жылдам блог графикасы, жеңіл веб-портфолио (JPG-ден 25%ден 35%ге дейін кіші)</td></tr>
+            <tr><td><strong>PDF 1.4 (/комbine-2-photos-to-pdf/)</strong></td><td>Ішкі DCTDecode JPEG XObject</td><td>Үздік (vector page MediaBox)</td><td>A4, US Letter немесе 85.6 мм картының дәл ölçekінде бэкені және қарсысын басып шығару</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. Local Canvas Фото Қосуы vs. Сервер Жіберу және Кіру Сайттары</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>Жақсы ортаңдағы онлайн фото қосушылар, сіздің әкімшілік картинжерлеріңізді халқынан тыс серверге жүктеп, оларда ImageMagick немесе PHP GD скрипттерін ақпараттық технологияларда жұмыс істеп отырады. Бұл жеке кішкіздік санаттамаларының немесе мемлекеттік ID сканныңызды үшінші сервер логиқалдарына түсіруіне әкелуіне, сондықтан әрқашан төлемдік жоспарлар ортақ форматтарды қорғауына әкеледі.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
+              <th>Күмек</th>
               <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>Мұрағат серверлеріне жүктеп салушылар (PineTools / IMGonline)</th>
+              <th>Аккаунт наборлары (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>Зурғalar Қайда Құрылған</strong></td><td>100% local HTML5 Canvas браузер RAM-інде</td><td>Алдыменді сервер сақтауға орналастырылған</td><td>Облақ сервер жұмысқорларына орналастырылған</td></tr>
+            <tr><td><strong>Аккаунт немесе Кіру Қорғанысы</strong></td><td>Жоқ (zero signup)</td><td>Жоқ, бірақ көп рекламалық қырық үйі</td><td>Қосымша ақылы немесе төлемді аккаунт қажет</td></tr>
+            <tr><td><strong>Водкама Политика</strong></td><td>Экспорттегі кез келген файlde vodkaма жок</td><td>Қолданылмаzy, 2018 жылғы жаңартылған UI</td><td>Premium шаблондар/экспортына vodkaма</td></tr>
+            <tr><td><strong>Қосуға болатын PDF &amp; Exam KB Ақпараттық құралдар</strong></td><td>Иә (A4/ID PDF + 20/50 KB binary search)</td><td>Бөлекке бөлінген беттерді бөлу</td><td>Binary-search KB сınaқ шектеуі жоқ</td></tr>
+            <tr><td><strong>Әртүрлі демо, алмастыру және Ctrl+V қосу</strong></td><td>Иә, жүктелген соң толық істейді</td><td>Тек қолмен файл таңдау, онлайн алдын ала көру жоқ</td><td>Бланк проектты құру қажет</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. iPhone, Android, Samsung-да 2-Фото Қосу (Қолданмасыз)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Сіз Photoshop-ты, ойын орталығына толықтырылған Google Play Store-дағы коллаж апплеринді, немесе Microsoft Word жекелемелерін пайдаланып енгізетін жоғарыда, екі санаттаманы тиімді түрде қосуға тыйым салыңыз. Әрхәрір мобиль және десктоп браузерлері сіздің санаттамаңызды немесе клипбордыңызды жергілікті Canvas композиттік әдістерімен қосуды қолдауды бастап отырады:</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>iPhone және iPad (Safari / Apple Photos):</strong> Photo 1-ні таңдаңыз, Photo Library-ны таңдаңыз, бірінші сүрөтін таңдаңыз, содан кейін Photo 2-ні басыңыз. iPhone HEIC сүрөттері Safari ішінде Canvas пиксельдеріне автоматты түрде_decode_ болғандықтан, екі iPhone сүрөтінін бірге қойып, Shortcuts орнатуға шұғылданбайды universal JPG немесе PDF форматына экспорт жасауға болады.</li>
+        <li><strong>Android және Samsung Galaxy (Chrome):</strong> Әрбір жүктеу слотын басып Google Photos, Samsung Gallery немесе Downloads папкасынан сүрөттерді таңдаңыз. Samsung Gallery-ның тіктеулі коллаж схемасына қарамастан, Join2Photos толық ресольюцияңызды сақтайды және сізге сүрөттерді айнату, тіктеу, слоттарды алмастыру немесе файлының өлшемін килобайтта шектеу мүмкіндігін береді.</li>
+        <li><strong>Windows 10 / 11 және macOS (Clipboard Paste):</strong> Windows-та Win + Shift + S, Mac-та Cmd + Ctrl + Shift + 4 түймелерімен екі терезе немесе құжат бөлігін сүртетіңіз, Join2Photos-тың кездегі орындына басыңыз, содан кейін Ctrl + V (немесе Cmd + V) түймелерін екі рет басыңыз. Әрбір clipboard суреті келесі бос жеріне тік қойылады.</li>
       </ul>
 
       <h2 id="sec-exams">6. ID Card PDF Қосу, үй Фото Қылуы және Сынып Фото + Қол қолтаптамасы Спецификациясы</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>Бұрынұлы порталы, университетке кіру және KYC банк шарттары өтінішшілерге екі бөлек файлды бір жіберу үшін сұратуға болады, мысалы, рәсім + қолтаңба суретіне кәтіп килобайт шектеуімен немесе жекелік картасының алдыңғы және артқы тарты PDF форматында. JPEG сапасын таңбауға тырыспаңыз, біздің арнайы процестерді қолданыңыз:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>Жұмыс akışı / Портал талабы</th>
+              <th>Түлекті құрал жолы</th>
+              <th>Келесі өлшемдер / қағаз</th>
+              <th>Ішкі автоматтандыру</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / сınaқ фотосуреті + қолтаңба</strong></td><td><a href="/photo-and-signature-joiner/">Фото және қол қызығушылығы құрамы</a></td><td>560 x 960 px немесе 500 x 650 px</td><td>Қағаз ақпайды + binary-search 20 KB / 50 KB / 100 KB шектеуі</td></tr>
+            <tr><td><strong>ID карта алдыңғы және артқы беті PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">2 Фотоны PDF-ге бірігу</a></td><td>A4 портрет, US Letter немесе 85.6 x 54 мм</td><td>Pure JS PDF 1.4 жазыушысы 0 / 10 / 20 мм басу шетімен</td></tr>
+            <tr><td><strong>Әлеуметтік / Трансформация бөлінісі</strong></td><td><a href="/before-and-after-photo-maker/">Бұрын және соңғы фото құрамы</a></td><td>Авто, 1:1, 4:5 Instagram, 16:9</td><td>Интерактивті бөлің-сырмау алдын-ғына қарау + таза Алдын/Кеңінен белгілері</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. Фото қосу кезіндегі 7 Ақатынас, Қызыл түсті Тілдеу немесе Қырыққондыққа әкелу</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>300 px өлшемді миниатюраны 4000 px камера фотосуретпен біріктіру:</strong> Кішкі скриншотты өлшемін арттыруда көрінетін пикселдену пайда болады. Мүмкін болса, әрі қарай орынды камера немесе сканер файлдарынан бастаңыз.</li>
+        <li><strong>Шафақты PNG логотиплирді JPG ретінде экспорттау:</strong> JPG алфа каналына ие емес және шафақты пиксельдерді түсікті ақ немесе қара түспен ауыстырады. Шафақты фонды таңдағанда Çıktı Format-ын PNG-ге ауыстырыңыз.</li>
+        <li><strong>Буылған телефон сканерлерді елеусіз деп қалдыру:</strong> Буылған сүрттегі ID-лер немесе қол қоюларды біріктіруден алдыңғы Rotate 90-ны басу керек, бұл сınaқ шолушылары мен OCR сканерлерінің тік мәтінді оқыуына мүмкіндік береді.</li>
+        <li><strong>Қол қоюлардың арkasындаңы сары қоңыр қоғалыс қағазын жүктеу:</strong> Ақ телефон сүртінің қара түсті қоңыр қағазына сенімді. Photo + Signature Joiner-дегі Clean Gray Paper Background-ды қосу арқылы қағаз пиксельдерін #ffffff-ге тазалауға болады. (<a href="/photo-and-signature-joiner/">Фото және қол қызығушылығы құрамы</a>)</li>
+        <li><strong>4:3 фотосуретті 9:16 кенгіш орынға Cover Crop арқылы зорлау:</strong> Cover cropping өрттік тайлолар үшін жақсы, бірақ ID карталары немесе сертификаттар үшін Auto-Match Seam (No Cropping) қосу керек, бұл көнектегі сандарды kesip alмайды.</li>
+        <li><strong>PNG файлдарын 50 KB портал шектеуіне сұқыту:</strong> PNG зиянсыз және рәсімдер үшін 150 KB-ден аз болмайды. Target Max Size (KB) қосылғанда JPG (немесе веб үшін WebP) таңдаңыз.</li>
+        <li><strong>Жеке Aadhaar, жүргізу рұхсаты немесе банк карталарын бұлтты конвертерлерге жіберу:</strong> Браузер-мекендегі Canvas құралдары жеке құжаттарды сырттай серверлерге жүктеусіз, оңай немесе оңайрақ нәтиже береді.</li>
       </ol>
     </article>
 

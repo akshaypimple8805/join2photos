@@ -113,7 +113,7 @@
         <a href="/combine-2-photos-to-pdf/">사진을 PDF로</a>
         <a href="/before-and-after-photo-maker/">전후</a>
         <a href="/photo-and-signature-joiner/">사진 + 서명</a>
-        <a href="#join-guide">Guide</a>
+        <a href="#join-guide">작동 원리</a>
         <a href="/contact/">연락하다</a>
       </nav>
       <div class="header-controls">
@@ -139,7 +139,7 @@
       <div class="studio-grid">
         <div class="controls-panel">
           <div class="panel-title-row">
-            <h2 class="panel-title">1. 사진 2장 선택 또는 삭제</h2>
+            <h2 class="panel-title">1. 사진 2장 선택 또는 드롭</h2>
             <span class="privacy-badge">100% 로컬 브라우저 캔버스</span>
           </div>
 
@@ -150,7 +150,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-a" class="slot-thumb" hidden alt="Photo 1 thumbnail">
               <span class="slot-title">사진 1 (왼쪽 또는 상단)</span>
-              <span class="slot-hint">탭, 드롭, 또는 Ctrl+V 붙여넣기</span>
+              <span class="slot-hint">탭, 드롭 또는 Ctrl+V 붙여넣기</span>
               <span id="meta-a" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -165,7 +165,7 @@
               <span class="slot-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
               <img id="thumb-b" class="slot-thumb" hidden alt="Photo 2 thumbnail">
               <span class="slot-title">사진 2 (오른쪽 또는 아래)</span>
-              <span class="slot-hint">탭, 드롭, 또는 Ctrl+V 붙여넣기</span>
+              <span class="slot-hint">탭, 드롭 또는 Ctrl+V 붙여넣기</span>
               <span id="meta-b" class="slot-meta" hidden></span>
             </label>
             <div class="slot-actions">
@@ -197,7 +197,7 @@
             <div id="blend-controls-wrap" class="controls-2col" hidden>
               <div class="control-block">
                 <div class="control-label-row">
-                  <label class="control-label" for="blend-mix-range">오버레이 혼합 투명도 (%)</label>
+                  <label class="control-label" for="blend-mix-range">오버레이 혼합 opacity (%)</label>
                   <span id="blend-mix-val" class="range-val">55%</span>
                 </div>
                 <input id="blend-mix-range" class="studio-range" type="range" min="10" max="100" step="1" value="55">
@@ -229,10 +229,10 @@
                     <label class="control-label" for="output-max-width">최대 너비 조정 (px)</label>
                     <select id="output-max-width" class="studio-select">
                       <option value="0" selected>네이티브 풀 HD (최대 2000 px)</option>
-                      <option value="1920">1920 px (Full HD)</option>
-                      <option value="1200">1200 px (Blog / Social)</option>
-                      <option value="1080">1080 px (Instagram / WhatsApp)</option>
-                      <option value="800">800 px (Lightweight Web)</option>
+                      <option value="1920">1920 px (풀 HD)</option>
+                      <option value="1200">1200 px (블로그 / SNS)</option>
+                      <option value="1080">1080 px (인스타그램 / 카카오톡)</option>
+                      <option value="800">800 px (가벼운 웹)</option>
                     </select>
                   </div>
                 </div>
@@ -411,7 +411,7 @@
     </section>
 
     <nav class="toc-card" aria-label="Table of contents">
-      <h2 class="toc-title">퀵 점프 가이드</h2>
+      <h2 class="toc-title">다루는 주제</h2>
       <ul class="toc-list">
         <li><a href="#sec-layouts">1. 이미지를 나란히, 위아래, 2-in-1 프레임 또는 블렌드 합치기</a></li>
         <li><a href="#sec-aspect">2. 자르거나 화질을 손상시키지 않고 사진 합치기 (종횡비 일치 수학)</a></li>
@@ -425,149 +425,149 @@
     </nav>
 
     <article id="join-guide" class="editorial-article">
-      <h2>완전 사진 합치기 가이드: 나란히, 겹치기, 2-in-1 프레임 및 모바일 팁 &amp; 포털 크기</h2>
-      <p>두 장의 사진을 하나의 깔끔한 프레임으로 합치는 데 몇 초면 충분하며, 앱 설치나 회원 가입 장벽이 전혀 없습니다. 인스타그램이나 왓츠앱 프로필 사진용으로 두 장의 사진을 나란히 합치거나, 커플 사진을 합성하거나, 신분증 앞뒷면을 하나의 PDF로 합치거나, 사진과 서명을 20KB 또는 50KB로 크기 조정하려는 경우, Join2Photos는 모든 픽셀을 HTML5 Canvas 내에서 로컬로 처리합니다. Whether you are trying to combine pictures without losing quality, make a couple photo joiner frame, put two images side by side for Instagram stories, or shrink a document merge into 20 KB or 50 KB, every layout and export format works instantly with no sign up.</p>
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple에 의해 엔지니어링 및 검증되었습니다. HTML5 Canvas 2D 복합, 순수 JavaScript 이진 검색 KB 압축, ISO 216 / ID-1 밀리미터 PDF 기하학. See our <a href="/about/">About &amp; Canvas Methodology</a> page for browser math specs.</p>
+      <h2>무료 온라인 사진 결합 (옆으로 나란히, 블렌드, PDF &amp; KB)</h2>
+      <p>두 장의 사진을 하나의 깔끔한 프레임으로 합치는 데 몇 초면 충분하며, 앱 설치나 회원 가입 장벽이 전혀 없습니다. 인스타그램이나 왓츠앱 프로필 사진용으로 두 장의 사진을 나란히 합치거나, 커플 사진을 합성하거나, 신분증 앞뒷면을 하나의 PDF로 합치거나, 사진과 서명을 20KB 또는 50KB로 크기 조정하려는 경우, Join2Photos는 모든 픽셀을 HTML5 Canvas 내에서 로컬로 처리합니다. 사진을 결합해 화질 저하 없이, 사진 합성 프레임을 만들거나 인스타그램 스토리용으로 두 이미지를 나란히 배치하거나, 문서를 20KB 또는 50KB로 압축하든, 모든 레이아웃 및 내보내기 형식은 즉시 가입 없이 작동합니다.</p>
+      <p><strong>작성자 및 검증:</strong> Akshay Pimple에 의해 엔지니어링 및 검증되었습니다. HTML5 Canvas 2D 복합, 순수 JavaScript 이진 검색 KB 압축, ISO 216 / ID-1 밀리미터 PDF 기하학. (<a href="/about/">정보 및 캔버스 방법론</a>)</p>
 
       <h2 id="sec-layouts">1. 이미지를 나란히, 위아래, 2-in-1 프레임 또는 블렌드 합치기</h2>
-      <p>Pick Side by Side (horizontal) when comparing two portraits or product shots, Top &amp; Bottom (vertical stitch) for wide screenshots and dual receipts, 2-in-1 Square (1:1) for Instagram and WhatsApp DP, Blend / Overlay for couple double-exposure mixes or adding one photo onto another, and ID Card Front &amp; Back for clean document sheets.</p>
+      <p>두 장의 초상화나 제품 사진을 비교할 때는 옆으로 나란히(horizontal), 넓은 스크린샷이나 이중 영수증에는 위아래(vertical stitch), 인스타그램 및 왓츠앱 프로필 사진용 정사각형(2-in-1 Square 1:1), 블렌드/오버레이는 커플 더블 익스포저 혼합이나 한 사진을 다른 사진 위에 올리는 용도, 신분증 앞면과 뒷면은 깔끔한 문서 용지로 사용하세요.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Join2Photos Frame Mode</th>
-              <th>Output Geometry</th>
-              <th>Ideal Photo Pair</th>
-              <th>Recommended Export Setting</th>
+              <th>Join2Photos 프레임 모드</th>
+              <th>출력 기하</th>
+              <th>적합한 사진 쌍</th>
+              <th>권장 내보내기 설정</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Side by Side (Horizontal)</strong></td><td>Height-matched left + right strip</td><td>Portraits, outfits, before/after shots</td><td>8 to 16 px white or ivory gap</td></tr>
-            <tr><td><strong>Top &amp; Bottom (Vertical)</strong></td><td>Width-matched upper + lower stack</td><td>Wide landscapes, chat screenshots, receipts</td><td>10 to 20 px white or charcoal</td></tr>
-            <tr><td><strong>2-in-1 Square (1:1)</strong></td><td>1200 x 1200 px balanced frame</td><td>2 photos in 1 frame for Instagram / WhatsApp DP</td><td>16 to 24 px gap, 1080 or 1200 px width</td></tr>
-            <tr><td><strong>Blend / Overlay (Double Exposure)</strong></td><td>Aligned layered photo composite</td><td>Couple photo joiner, watermark logo overlay, sunset mix</td><td>55% opacity, Smooth Mix or Screen style</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back</strong></td><td>1011 x 638 px CR80 tiles (300 DPI ratio)</td><td>Aadhaar, PAN, driver license, insurance cards</td><td>20 px gap + 1-Click PDF or A4 PDF tool</td></tr>
+            <tr><td><strong>좌우 배치 (가로)</strong></td><td>높이 일치 왼쪽 + 오른쪽 스트립</td><td>인물 사진, 의상, 전후 사진</td><td>8~16px 흰색 또는 아이보리 간격</td></tr>
+            <tr><td><strong>상하 배치 (세로)</strong></td><td>너비 일치 위 + 아래 스택</td><td>광각 풍경, 채팅 스크린샷, 영수증</td><td>10~20px 흰색 또는 차콜</td></tr>
+            <tr><td><strong>2-in-1 정사각형 (1:1)</strong></td><td>1200 x 1200px 균형 잡힌 프레임</td><td>인스타그램 / 왓츠앱 DP용 프레임 1개에 사진 2장</td><td>16~24px 간격, 1080 또는 1200px 너비</td></tr>
+            <tr><td><strong>블렌드 / 오버레이 (더블 노출)</strong></td><td>정렬된 레이어드 사진 합성</td><td>커플 사진 합성, 워터마크 로고 오버레이, 석양 혼합</td><td>55% 불투명도, 부드러운 혼합 또는 스크린 스타일</td></tr>
+            <tr><td><strong>ID 카드 앞면 &amp; 뒷면</strong></td><td>1011 x 638 px CR80 타일 (300 DPI 비율)</td><td>아드haar, PAN, 운전면허증, 보험 카드</td><td>20px 간격 + 1클릭 PDF 또는 A4 PDF 도구</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="eave-grid">
         <div class="eave-box">
-          <h3>When to Use 2 Photos in 1 Frame (1:1 Square)</h3>
-          <p>Social feeds crop ultra-wide horizontal joins down to narrow strips. Placing two vertical portraits side by side inside a <strong>1200 x 1200 px</strong> square frame fills mobile screens cleanly without awkward letterboxing.</p>
+          <h3>2장 사진을 1프레임에 사용할 때 (1:1 정사각형)</h3>
+          <p>소셜 피드는 초광각 수평 합성을 좁은 스트립으로 자릅니다. 세로 초상화를 1200 x 1200 px 정사각형 프레임에 나란히 배치하면 모바일 화면에서 깔끔하게 채워지며 어색한 레터박싱이 발생하지 않습니다.</p>
         </div>
         <div class="eave-box">
-          <h3>When to Use Transparent PNG Padding</h3>
-          <p>Joining two product cutouts, signatures, or brand logos? Select <strong>Transparent</strong> under Frame Background and switch Export Format to <strong>PNG (Lossless / Alpha)</strong> so zero solid box appears behind your artwork.</p>
+          <h3>투명 PNG 여백 사용 시</h3>
+          <p>제품 커트아웃, 서명, 또는 브랜드 로고를 합성할 때? 프레임 배경에서 투명 선택 후 내보내기 형식을 PNG(무손실/알파)로 전환하면 artwork 뒤에 고체 박스가 나타나지 않습니다.</p>
         </div>
       </div>
 
       <h2 id="sec-aspect">2. 자르거나 화질을 손상시키지 않고 사진 합치기 (종횡비 일치 수학)</h2>
-      <p>When you merge two photos that have different dimensions, naive combiners either stretch one photo unnaturally or leave giant blank steps along the seam. Join2Photos offers three deterministic scaling modes so you stay in control of every pixel:</p>
+      <p>두 사진이 다른 크기를 가질 때, 단순한 합성기는 한쪽 사진을 비정상적으로 늘리거나 이음새에 거대한 빈 공간을 남깁니다. Join2Photos는 사용자가 모든 픽셀을 제어할 수 있도록 3가지 결정적인 스케일링 모드를 제공합니다:</p>
       <ul>
-        <li><strong>Auto-Match Seam (No Cropping):</strong> The default mode for side by side and vertical joins. For horizontal layouts, both images scale proportionally to share the exact same pixel height; for vertical layouts, both share the exact same pixel width. Zero pixels are cropped off faces, text, or horizons.</li>
-        <li><strong>Original Native Pixels:</strong> Draws Photo 1 and Photo 2 at their exact unmodified width and height centered inside the frame. Useful for pixel-art sprites, UI screenshots of matching monitors, or technical bug reports where interpolation must not touch sharp text.</li>
-        <li><strong>Equal Cropped Tiles:</strong> Uses centered cover-cropping so both slots occupy identical width and height rectangles. Best when combining a wide 16:9 photo with a square 1:1 photo into symmetrical Instagram or Before/After tiles.</li>
+        <li><strong>자동 매칭 간격 (자동 크롭 없음):</strong> 가로 및 세로 합성의 기본 모드입니다. 가로 레이아웃에서는 두 이미지가 동일한 픽셀 높이를 공유하도록 비율에 따라 축소됩니다. 세로 레이아웃에서는 두 이미지가 동일한 픽셀 너비를 공유하도록 비율에 따라 축소됩니다. 얼굴, 텍스트, 지평선 등에서 픽셀이 잘리지 않습니다.</li>
+        <li><strong>원본 네이티브 픽셀:</strong> 사진 1과 사진 2를 원본 너비와 높이 그대로 중앙에 배치합니다. 픽셀 아트 스프라이트, 동일한 모니터의 UI 스크린샷, 보간 처리가 선명한 텍스트에 영향을 주지 않아야 하는 기술적 버그 보고서에 유용합니다.</li>
+        <li><strong>등간격 크롭 타일:</strong> 양쪽 슬롯이 동일한 너비와 높이 직사각형을 차지하도록 중앙 커버 크롭을 사용합니다. 16:9 와이드 사진과 1:1 정사각 사진을 결합하여 대칭적인 인스타그램 또는 전후 타일을 만들기에 가장 적합합니다.</li>
       </ul>
 
       <div class="formula-box">
-        <strong>Worked Seam-Match Example (4:3 Landscape + 9:16 Phone Portrait, Side by Side):</strong><br>
-        Photo 1 = 4000 x 3000 px (Aspect 1.333) | Photo 2 = 1080 x 1920 px (Aspect 0.5625)<br>
-        Target Matched Height (capped at 2000 px max edge for crisp speed) = 2000 px<br>
-        Photo 1 Scaled = <code>round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
-        Photo 2 Scaled = <code>round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
-        With 12 px gap + 9 px outer padding: Total Canvas = <code>(2667 + 12 + 1125 + 18) x (2000 + 18) = 3822 x 2018 px</code> (exact flush top and bottom edges, zero cropped heads).
+        <strong>작동하는 간격 매칭 예시 (4:3 풍경 + 9:16 세로 휴대폰 초상화, 나란히):</strong><br>
+        사진 1 = 4000 x 3000 px (비율 1.333) | 사진 2 = 1080 x 1920 px (비율 0.5625)<br>
+        대상 매칭 높이 (속도 향상을 위해 최대 2000px 캡) = 2000 px<br>
+        <code>사진 1 스케일 = round(2000 * 4000 / 3000) = 2667 x 2000 px</code><br>
+        <code>사진 2 스케일 = round(2000 * 1080 / 1920) = 1125 x 2000 px</code><br>
+        <code>12px 간격 + 9px 외부 여백: 총 캔버스 = 3822 x 2018 px (정확한 상단 및 하단 가장자리 플러시, 자른 머리 0개)</code>
       </div>
 
       <h2 id="sec-dpi">3. 합쳐진 사진을 20 KB, 50 KB, 100 KB로 리사이즈 및 JPG, PNG, WebP, PDF 선택</h2>
-      <p>Digital images do not have physical inches until a printer or PDF viewer maps pixels onto paper using Dots Per Inch (DPI). Dividing pixel width by 300 DPI tells you the crisp photo-lab print width in inches, while screen sharing relies purely on pixel dimensions and compression format.</p>
+      <p>디지털 이미지는 프린터나 PDF 뷰어가 인치당 도트 수(DPI)를 사용하여 픽셀을 종이에 매핑할 때까지 물리적인 인치를 가지지 않습니다. 픽셀 너비를 300 DPI로 나누면 선명한 사진 실험실 인쇄 너비를 인치로 알 수 있으며, 화면 공유는 순수하게 픽셀 크기와 압축 형식에 의존합니다.</p>
       <div class="formula-box">
-        <strong>Print Size Formula:</strong> <code>Print Width (in) = Canvas Width (px) / Target DPI</code><br>
-        <strong>A4 Full Page @ 300 DPI:</strong> <code>8.27 in x 11.69 in = 2480 x 3508 px</code><br>
-        <strong>CR80 ID Card (85.6 x 54 mm) @ 300 DPI:</strong> <code>(85.6 / 25.4) * 300 = 1011 x 638 px</code>
+        <code>인쇄 크기 공식: 인쇄 너비(인치) = 캔버스 너비(픽셀) / 목표 DPI</code><br>
+        <code>A4 전체 페이지 @ 300 DPI: 8.27 인치 x 11.69 인치 = 2480 x 3508 픽셀</code><br>
+        <code>CR80 ID 카드 (85.6 x 54 mm) @ 300 DPI: (85.6 / 25.4) * 300 = 1011 x 638 픽셀</code>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Export Format</th>
-              <th>Compression Type</th>
-              <th>Transparency (Alpha)</th>
-              <th>Best Use Case</th>
+              <th>내보내기 형식</th>
+              <th>압축 유형</th>
+              <th>투명도 (알파)</th>
+              <th>최적 사용 사례</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>JPG (image/jpeg)</strong></td><td>Lossy (15% to 100% slider)</td><td>No (fills solid background)</td><td>Camera photos, exam uploads under 50 KB, email attachments</td></tr>
-            <tr><td><strong>PNG (image/png)</strong></td><td>Lossless DEFLATE</td><td>Yes (full 8-bit alpha channel)</td><td>Screenshots with text, combined PNG logos, transparent stickers</td></tr>
-            <tr><td><strong>WebP (image/webp)</strong></td><td>Modern lossy or lossless</td><td>Yes (alpha supported)</td><td>Fast blog graphics, lightweight web portfolios (25% to 35% smaller than JPG)</td></tr>
-            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>Embedded DCTDecode JPEG XObject</td><td>No (vector page MediaBox)</td><td>Printing ID front and back on A4, US Letter, or exact 85.6 mm card scale</td></tr>
+            <tr><td><strong>JPG (image/jpeg)</strong></td><td>손실 압축 (15% ~ 100% 슬라이더)</td><td>아니요 (단색 배경 채움)</td><td>카메라 사진, 50 KB 미만 시험 업로드, 이메일 첨부 파일</td></tr>
+            <tr><td><strong>PNG (image/png)</strong></td><td>무손실 DEFLATE</td><td>예 (전체 8비트 알파 채널)</td><td>텍스트가 포함된 스크린샷, 결합된 PNG 로고, 투명 스티커</td></tr>
+            <tr><td><strong>WebP (image/webp)</strong></td><td>최신 손실 또는 무손실</td><td>예 (알파 지원)</td><td>빠른 블로그 그래픽, 가벼운 웹 포트폴리오 (JPG보다 25% ~ 35% 더 작음)</td></tr>
+            <tr><td><strong>PDF 1.4 (/combine-2-photos-to-pdf/)</strong></td><td>내장된 DCTDecode JPEG XObject</td><td>아니요 (벡터 페이지 MediaBox)</td><td>A4, US Letter, 또는 정확히 85.6 mm 카드 규모로 전면 및 후면 인쇄</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-privacy">4. 로컬 캔버스 사진 합치기 vs. 서버 업로드 및 로그인 사이트</h2>
-      <p>Most top-ranking online photo joiners upload both of your pictures to a remote server in order to run ImageMagick or PHP GD scripts in the cloud. That adds network upload latency, exposes personal family photos or government ID scans to third-party server logs, and often gates modern formats behind paid plans.</p>
+      <p>가장 상위권의 온라인 사진 합성 도구는 두 사진을 원격 서버에 업로드하여 클라우드에서 ImageMagick 또는 PHP GD 스크립트를 실행하게 합니다. 이는 네트워크 업로드 지연을 추가하고, 개인적인 가족 사진이나 정부 신분증 스캔을 제3자 서버 로그에 노출시키며, 종종 현대 형식들을 유료 플랜 뒤에 가두는 경향이 있습니다.</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Join2Photos (Local Canvas)</th>
-              <th>Legacy Server Uploaders (PineTools / IMGonline)</th>
-              <th>Account Suites (Canva / Adobe Express)</th>
+              <th>기능</th>
+              <th>Join2Photos (로컬 Canvas)</th>
+              <th>레거시 서버 업로더 (PineTools / IMGonline)</th>
+              <th>계정 모음 (Canva / Adobe Express)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Where Images Are Processed</strong></td><td>100% local HTML5 Canvas in browser RAM</td><td>Uploaded to remote server storage</td><td>Uploaded to cloud workspace servers</td></tr>
-            <tr><td><strong>Account or Login Wall</strong></td><td>None (zero signup)</td><td>None, but heavy ad clutter</td><td>Mandatory free or paid account required</td></tr>
-            <tr><td><strong>Watermark Policy</strong></td><td>Zero watermarks on any export</td><td>Usually none, outdated 2018 UI</td><td>Watermarks on premium templates/exports</td></tr>
-            <tr><td><strong>Built-In PDF &amp; Exam KB Tools</strong></td><td>Yes (A4/ID PDF + 20/50 KB binary search)</td><td>Separate disconnected pages</td><td>No binary-search KB exam limiter</td></tr>
-            <tr><td><strong>Instant Demo, Swap &amp; Ctrl+V Paste</strong></td><td>Yes, works immediately on load</td><td>Manual file pick only, no live preview</td><td>Requires creating a blank project canvas</td></tr>
+            <tr><td><strong>이미지가 처리되는 위치</strong></td><td>100% 로컬 HTML5 Canvas 브라우저 RAM</td><td>원격 서버 스토리지에 업로드</td><td>클라우드 워크스페이스 서버에 업로드</td></tr>
+            <tr><td><strong>계정 또는 로그인 벽</strong></td><td>아니요 (가입 불필요)</td><td>아니요, 하지만 무거운 광고 혼잡</td><td>필수 무료 또는 유료 계정 필요</td></tr>
+            <tr><td><strong>워터마크 정책</strong></td><td>내보내기 시 어떠한 워터마크도 없음</td><td>보통 없음, 구형 2018 UI</td><td>프리미엄 템플릿/내보내기용 워터마크</td></tr>
+            <tr><td><strong>내장 PDF 및 시험 KB 도구</strong></td><td>A4/ID PDF + 20/50 KB 이진 탐색</td><td>연결된 페이지 분리</td><td>이진 검색 KB 제한 없음</td></tr>
+            <tr><td><strong>인스턴트 데모, 교체 및 Ctrl+V 붙여넣기</strong></td><td>로드 즉시 즉시 작동</td><td>수동 파일 선택만 가능, 라이브 미리보기 없음</td><td>빈 프로젝트 캔버스 생성 필요</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-devices">5. iPhone, Android, Samsung에서 2장 사진 합치기 (앱 없음)</h2>
-      <p>You do not need Photoshop, third-party Play Store collage apps packed with ads, or Microsoft Word tables to merge two pictures cleanly. Every modern mobile and desktop browser supports local Canvas compositing directly from your photo library or clipboard:</p>
+      <p>Photoshop, 광고가 가득한 Play Store 콜라주 앱, 또는 Microsoft Word 표를 사용해 두 사진을 깔끔하게 합칠 필요가 없습니다. 모든 현대 모바일 및 데스크톱 브라우저는 사진 라이브러리나 클립보드에서 로컬 Canvas 합성을 직접 지원합니다.</p>
       <ul>
-        <li><strong>iPhone &amp; iPad (Safari / Apple Photos):</strong> Tap Photo 1, pick <em>Photo Library</em>, select your first picture, then tap Photo 2. Because iPhone HEIC photos automatically decode inside Safari into Canvas pixels, you can combine two iPhone photos side by side and export a universal JPG or PDF without installing Shortcuts.</li>
-        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> Tap each upload slot to pull photos from Google Photos, Samsung Gallery, or your Downloads folder. Unlike Samsung Gallery's fixed collage grid, Join2Photos keeps your full resolution and lets you rotate, flip, swap slots, or cap file size in kilobytes.</li>
-        <li><strong>Windows 10 / 11 &amp; macOS (Clipboard Paste):</strong> Capture two windows or document snippets with <code>Win + Shift + S</code> on Windows or <code>Cmd + Ctrl + Shift + 4</code> on Mac, click anywhere on Join2Photos, and press <code>Ctrl + V</code> (or <code>Cmd + V</code>) twice. Each clipboard image drops straight into the next empty slot.</li>
+        <li><strong>아이폰 &amp; 아이패드 (사파리 / 애플 사진)</strong> 사진 1을 탭하고 사진 라이브러리를 선택한 후 첫 번째 사진을 고르고 사진 2를 탭하세요. iPhone HEIC 사진은 Safari 내에서 캔버스 픽셀로 자동 디코딩되므로, 단축어를 설치하지 않고도 두 iPhone 사진을 나란히 결합하여 범용 JPG 또는 PDF로 내보낼 수 있습니다.</li>
+        <li><strong>Android &amp; Samsung Galaxy (Chrome):</strong> 각 업로드 슬롯을 탭하여 Google Photos, Samsung 갤러리 또는 다운로드 폴더에서 사진을 가져오세요. Samsung 갤러리의 고정 콜라주 그리드와 달리 Join2Photos는 전체 해상도를 유지하며 슬롯 회전, 뒤집기, 교환 또는 킬로바이트 단위 파일 크기 제한을 지원합니다.</li>
+        <li><strong>Windows 10 / 11 &amp; macOS (클립보드 붙여넣기):</strong> Windows에서는 Win + Shift + S, Mac에서는 Cmd + Ctrl + Shift + 4를 눌러 두 개의 창이나 문서 스니핑을 캡처하고, Join2Photos를 클릭한 뒤 Ctrl + V (또는 Cmd + V)를 두 번 누릅니다. 각 클립보드 이미지가 바로 다음 빈 슬롯에 바로 들어갑니다.</li>
       </ul>
 
       <h2 id="sec-exams">6. ID 카드 PDF 병합, 커플 블렌딩 및 시험 사진 + 서명 사양</h2>
-      <p>Recruitment portals, university admissions, and KYC banking forms frequently ask applicants to combine two separate files into one submission, either as a single Photo + Signature image under a strict kilobyte cap or as a front-and-back ID card PDF. Instead of guessing JPEG quality sliders by trial and error, use our dedicated workflows:</p>
+      <p>채용 포털, 대학 입학, KYC 은행 양식은 지원자가 두 개의 별도 파일을 하나의 제출 파일로 결합하도록 자주 요청합니다. 단일 사진 + 서명 이미지(엄격한 킬로바이트 제한 내) 또는 전면 및 후면 신분증 PDF로요. JPEG 품질 슬라이더를 시행착오로 추측하는 대신, 저희 전용 워크플로우를 사용하세요:</p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Workflow / Portal Requirement</th>
-              <th>Dedicated Tool Route</th>
-              <th>Target Dimensions / Paper</th>
-              <th>Built-In Automation</th>
+              <th>워크플로우 / 포털 요구사항</th>
+              <th>전용 도구 경로</th>
+              <th>목표 치수 / 용지</th>
+              <th>내장 자동화</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>SSC / UPSC / Exam Photo + Sign</strong></td><td><a href="/photo-and-signature-joiner/">Photo &amp; Signature Joiner</a></td><td>560 x 960 px or 500 x 650 px</td><td>Paper whitener + binary-search 20 KB / 50 KB / 100 KB cap</td></tr>
-            <tr><td><strong>ID Card Front &amp; Back PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">Combine 2 Photos to PDF</a></td><td>A4 Portrait, US Letter, or 85.6 x 54 mm</td><td>Pure JS PDF 1.4 writer with 0 / 10 / 20 mm print margins</td></tr>
-            <tr><td><strong>Social / Transformation Split</strong></td><td><a href="/before-and-after-photo-maker/">Before &amp; After Photo Maker</a></td><td>Auto, 1:1, 4:5 Instagram, 16:9</td><td>Interactive split-slider preview + clean Before/After badges</td></tr>
+            <tr><td><strong>SSC / UPSC / 시험 사진 + 서명</strong></td><td><a href="/photo-and-signature-joiner/">사진 및 서명 합치기</a></td><td>560 x 960 px 또는 500 x 650 px</td><td>용지 백색화 + 이진 검색 20 KB / 50 KB / 100 KB 제한</td></tr>
+            <tr><td><strong>ID 카드 앞면 &amp; 뒤면 PDF</strong></td><td><a href="/combine-2-photos-to-pdf/">2사진 결합 PDF</a></td><td>A4 세로, US Letter, 또는 85.6 x 54 mm</td><td>0 / 10 / 20 mm 인쇄 여백이 있는 순수 JS PDF 1.4 작성기</td></tr>
+            <tr><td><strong>사회/전환 분할</strong></td><td><a href="/before-and-after-photo-maker/">전후 사진 메이커</a></td><td>자동, 1:1, 4:5 인스타그램, 16:9</td><td>인터랙티브 슬라이더 미리보기 + 깨끗한 전후 배지</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="sec-mistakes">7. 두 사진을 합칠 때 뿌옇게 흐려지거나 거절되는 7가지 실수</h2>
       <ol>
-        <li><strong>Pairing a tiny 300 px thumbnail with a 4000 px camera photo:</strong> Scaling up a small screenshot causes visible pixelation. Always start from original camera or scanner files when possible.</li>
-        <li><strong>Exporting transparent PNG logos as JPG:</strong> JPG lacks an alpha channel and converts transparent pixels into solid white or black. Switch Output Format to PNG whenever you choose Transparent background.</li>
-        <li><strong>Forgetting rotated phone scans:</strong> Scanned IDs or signatures shot sideways need a quick click on <strong>Rotate 90&deg;</strong> before merging so exam reviewers and OCR scanners read upright text.</li>
-        <li><strong>Uploading shadowy gray paper behind signatures:</strong> Smartphone shadows turn white notebook paper dark gray. Use the <strong>Clean Gray Paper Background</strong> toggle in our <a href="/photo-and-signature-joiner/">Photo + Signature Joiner</a> to threshold paper pixels cleanly to #ffffff.</li>
-        <li><strong>Forcing a 4:3 photo into a narrow 9:16 slot with Cover Crop:</strong> Cover cropping trims edges cleanly for artistic tiles, but for ID cards or certificates always keep <strong>Auto-Match Seam (No Cropping)</strong> active so corner numbers never get sliced off.</li>
-        <li><strong>Compressing PNG files to hit a 50 KB portal limit:</strong> PNG is lossless and rarely shrinks below 150 KB for real photographs. Select JPG (or WebP for web) whenever Target Max Size (KB) is enabled.</li>
-        <li><strong>Sending private Aadhaar, driver licenses, or bank cards to cloud converters:</strong> Browser-local Canvas tools give identical or sharper output without uploading identity documents across external servers.</li>
+        <li><strong>300px 썸네일과 4000px 카메라 사진 결합:</strong> 작은 스크린샷을 확대하면 화소가 선명하게 보입니다. 가능한 경우 원본 카메라 또는 스캐너 파일에서 시작하세요.</li>
+        <li><strong>투명 PNG 로고를 JPG로 내보내기:</strong> JPG는 알파 채널이 없어 투명 픽셀이 고체 흰색 또는 검은색으로 변환됩니다. 투명 배경을 선택할 때마다 출력 형식을 PNG로 전환하세요.</li>
+        <li><strong>회전된 전화 스캔 잊기:</strong> 사이드로 촬영된 신분증이나 서명은 병합하기 전에 회전 90도 클릭이 필요하여 시험 심사관과 OCR 스캐너가 똑바로 텍스트를 읽을 수 있습니다.</li>
+        <li><strong>그림자 있는 회색 종이 서명 업로드:</strong> 스마트폰 그림자는 흰색 노트북 종이를 어두운 회색으로 변게 합니다. 사진 + 서명 결합기에서 Clean Gray Paper Background 토글을 사용하여 종이 픽셀을 깨끗하게 #ffffff로 임계값 처리하세요. (<a href="/photo-and-signature-joiner/">사진 및 서명 합치기</a>)</li>
+        <li><strong>Cover Crop으로 4:3 사진을 좁은 9:16 슬롯에 강제:</strong> Cover cropping은 아트적 타일을 위해 가장자리를 깨끗하게 잘라냅니다. ID 카드나 증명서의 경우 모서리 숫자가 잘리지 않도록 항상 Auto-Match Seam(크롭 없음)을 활성화하세요.</li>
+        <li><strong>50 KB 포털 제한에 맞춰 PNG 파일 압축:</strong> PNG는 무손실이며 실제 사진의 경우 150 KB 아래로 줄어들기 드뭅니다. Target Max Size (KB)가 활성화된 경우 JPG(또는 웹용 WebP)를 선택하세요.</li>
+        <li><strong>비밀스러운 아드haar, 운전면허증, 또는 은행 카드를 클라우드 변환기에 보내기:</strong> 브라우저 로컬 캔버스 도구는 외부 서버에 신분증 문서를 업로드하지 않고도 동일한 화질 또는 더 선명한 출력을 제공합니다.</li>
       </ol>
     </article>
 
