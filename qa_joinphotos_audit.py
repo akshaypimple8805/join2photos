@@ -268,7 +268,7 @@ def main():
                     errors.append(f"MISSING_LEGAL_ID:{rel}:{req_id}")
             if 'href="/#calculator"' not in txt:
                 errors.append(f"LEGAL_START_LINK_BAD:{rel}")
-            if folder == "contact" and ("marathijosh143@gmail.com" not in txt or not has_id(txt, "contact-form")):
+            if folder == "contact" and ("kpimple234+join@gmail.com" not in txt or not has_id(txt, "contact-form")):
                 errors.append("CONTACT_MISSING_EMAIL_OR_FORM")
             if folder == "privacy-policy" and ("policies.google.com/technologies/partner-sites" not in txt or "google.com/settings/ads" not in txt):
                 errors.append("PRIVACY_MISSING_GOOGLE_LINKS")
