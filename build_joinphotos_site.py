@@ -1403,8 +1403,14 @@ def build_legal_pages(en):
                 "@id": f"{BASE}/#organization",
                 "name": en["brand_name"],
                 "url": f"{BASE}/",
+                "logo": f"{BASE}/assets/img/icon-512.png",
                 "email": CONTACT_EMAIL,
                 "founder": {"@id": f"{BASE}/#person"},
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "contactType": "editorial support",
+                    "email": CONTACT_EMAIL,
+                },
             },
             {
                 "@type": "AboutPage",
@@ -1415,7 +1421,7 @@ def build_legal_pages(en):
                 "mainEntity": {"@id": f"{BASE}/#person"},
                 "about": {"@id": f"{BASE}/#organization"},
                 "datePublished": LAST_UPDATED_ISO,
-                "dateModified": LAST_UPDATED_ISO,
+                "dateModified": "2026-12-16",
                 "description": "Meet Akshay Pimple, creator of Join2Photos. Learn how our client-side HTML5 Canvas image combiner, PDF writer, and KB compressor protect your privacy.",
             },
             {
@@ -1429,21 +1435,21 @@ def build_legal_pages(en):
         ],
     }
     about_body = f"""      <h1>About {en["brand_name"]} Darkroom Studio &amp; Creator</h1>
-      <p><em>Last updated: {LAST_UPDATED}</em></p>
-      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) was created by independent web developer <strong>Akshay Pimple</strong> so families, exam candidates, and sellers can stitch two photos cleanly in seconds without shipping private ID documents, wedding frames, or Before/After shots across unknown third-party servers.</p>
+      <p><em>Last updated: December 16, 2026</em> &middot; Engineer: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a></p>
+      <p><strong>{en["brand_name"]}</strong> (<code>{BASE}/</code>) was created by independent web developer <strong>Akshay Pimple</strong> so families, exam candidates, and sellers can stitch two photos cleanly in seconds without shipping private ID cards, passport portraits, or Before/After frames across unknown remote upload queues.</p>
 
       <div class="studio-metrics-bar">
         <div class="studio-metric">
-          <strong>Local Canvas Memory</strong>
-          <span>Zero server queues, zero cloud retention, zero account sign-ups</span>
+          <strong>100% Browser Canvas RAM</strong>
+          <span>Zero server uploads, zero watermark overlays, zero signup walls</span>
         </div>
         <div class="studio-metric">
-          <strong>4 Specialized Tools</strong>
-          <span>Photo Joiner, 2-to-PDF, Before/After Frame, Exam Photo+Sign</span>
+          <strong>4 Specialized Workflows</strong>
+          <span>Photo Joiner, 2-to-PDF, Before/After Studio, Exam Photo+Signature</span>
         </div>
         <div class="studio-metric">
-          <strong>Worldwide SLA</strong>
-          <span>Remote developer support within 24 to 48 hours</span>
+          <strong>24 to 48h Corrections SLA</strong>
+          <span>Worldwide developer support via {CONTACT_EMAIL}</span>
         </div>
       </div>
 
@@ -1452,22 +1458,25 @@ def build_legal_pages(en):
         <div class="pipeline-step">
           <span class="pipeline-tag">Stage 01</span>
           <h3>Proportional Seam Matching</h3>
-          <p><code>computeLayout()</code> scales two photos to matched heights, matched widths, equal-tile 1:1 covers, or native pixel resolution so portraits and front/back cards align cleanly without face stretching.</p>
+          <p>Inside <code>canvas-engine.js</code>, <code>computeLayout()</code> scales two uploaded frames to matched heights, matched widths, equal 1:1 tiles, or native resolution so front/back IDs and dual portraits align seamlessly without stretching.</p>
         </div>
         <div class="pipeline-step">
           <span class="pipeline-tag">Stage 02</span>
-          <h3>Paper Whitening &amp; Framing</h3>
-          <p>Notebook shadow suppression turns dingy cream or gray signature scans crisp white before exporting exam sheets, rounded collage frames, or split Before/After comparisons.</p>
+          <h3>Signature Paper Whitening</h3>
+          <p>Threshold cleanup helpers (<code>applySignatureCleaner</code>, <code>cleanSignatureSource</code>) neutralize cream or gray shadows on handwritten signatures before rendering clean exam sheets, rounded frames, or labeled Before/After shots.</p>
         </div>
         <div class="pipeline-step">
           <span class="pipeline-tag">Stage 03</span>
-          <h3>PDF 1.4 &amp; Exact KB Writer</h3>
-          <p>Our pure JavaScript PDF generator lays out A4, US Letter, and actual 85.6 x 54 mm CR80 ID cards while binary-search JPG encoding keeps files safely beneath strict 20 KB or 50 KB portal caps.</p>
+          <h3>Native PDF 1.4 &amp; Exact KB Targeting</h3>
+          <p>Pure JavaScript builds multi-page A4, US Letter, and CR80 (85.6 &times; 54 mm) PDF files offline while binary-search JPEG encoding aims outputs safely beneath strict 20 KB or 50 KB portal upload caps.</p>
         </div>
       </div>
 
-      <h2>Why No-Watermark Independence Matters</h2>
-      <p>Every utility runs free of charge with zero overlays or subscription locks. Hosting, maintenance, and 72-language coverage are sustained through clearly labeled Google AdSense placements. Reach Akshay Pimple via <a href="/contact/">Contact Us</a>, email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>, or connect on <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, and <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>"""
+      <h2>Creator Philosophy &amp; Automated Pre-Release QA</h2>
+      <p>Built by independent developer <strong>Akshay Pimple</strong>, every engine release is verified against automated unit tests covering aspect matching, EXIF orientation handling, canvas memory bounds, and binary-search JPEG KB sizing before deployment. Whether merging front-and-back documents, creating side-by-side milestone comparisons, or formatting exam photo-and-signature uploads, sensitive personal images stay strictly inside your local browser tab with zero remote server exposure.</p>
+      <h2>Known Portal Boundaries, AdSense &amp; Legal Transparency</h2>
+      <p>Because individual government recruitment boards and visa portals enforce unique lighting, DPI, and pixel aspect rules, always verify downloaded sheets against your official application PDF before final submission. Join2Photos runs free globally through non-intrusive Google AdSense ads (<code>ca-pub-9331729140178091</code>) kept away from editing buttons.</p>
+      <p>Review full policies on <a href="/privacy-policy/">Privacy Policy</a>, <a href="/disclaimer/">Disclaimer</a>, and <a href="/terms/">Terms &amp; Conditions</a>. Report bugs or translation fixes via <a href="/contact/">Contact Us</a> or <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>. Profiles: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>"""
     sanity_check_text(about_body, "about", is_html=True)
     write_file("about/index.html", legal_shell("about", "", "About Us", f'About {en["brand_name"]} | Canvas Photo Combiner & Studio Specs', "Meet Akshay Pimple and explore the 3-stage browser HTML5 Canvas pipeline powering Join2Photos.", about_schema, about_body))
 
