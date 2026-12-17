@@ -208,7 +208,7 @@
     var copyEmailBtn = $('btn-copy-email') || qs(document, '[data-copy-email]');
     if (copyEmailBtn) {
       copyEmailBtn.addEventListener('click', function () {
-        var email = copyEmailBtn.getAttribute('data-copy-email') || 'kpimple234+join@gmail.com';
+        var email = copyEmailBtn.getAttribute('data-copy-email') || 'marathijosh143@gmail.com';
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(email).then(function () {
             if (!copyEmailBtn.dataset.origText) {
